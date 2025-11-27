@@ -1,0 +1,174 @@
+[0.000000] (-) TimerEvent: {}
+[0.001190] (my_first_package) JobQueued: {'identifier': 'my_first_package', 'dependencies': OrderedDict()}
+[0.001226] (my_first_package) JobStarted: {'identifier': 'my_first_package'}
+[0.097418] (-) TimerEvent: {}
+[0.198052] (-) TimerEvent: {}
+[0.300318] (-) TimerEvent: {}
+[0.402088] (-) TimerEvent: {}
+[0.502497] (-) TimerEvent: {}
+[0.604908] (-) TimerEvent: {}
+[0.710779] (-) TimerEvent: {}
+[0.819089] (-) TimerEvent: {}
+[0.922678] (-) TimerEvent: {}
+[1.023995] (-) TimerEvent: {}
+[1.124688] (-) TimerEvent: {}
+[1.226145] (-) TimerEvent: {}
+[1.331217] (-) TimerEvent: {}
+[1.437874] (-) TimerEvent: {}
+[1.542667] (-) TimerEvent: {}
+[1.691287] (-) TimerEvent: {}
+[1.794591] (-) TimerEvent: {}
+[1.932929] (-) TimerEvent: {}
+[2.035600] (-) TimerEvent: {}
+[2.136031] (-) TimerEvent: {}
+[2.253299] (-) TimerEvent: {}
+[2.356190] (-) TimerEvent: {}
+[2.456806] (-) TimerEvent: {}
+[2.558226] (-) TimerEvent: {}
+[2.659837] (-) TimerEvent: {}
+[2.763731] (-) TimerEvent: {}
+[2.866325] (-) TimerEvent: {}
+[2.967979] (-) TimerEvent: {}
+[3.091995] (-) TimerEvent: {}
+[3.194025] (-) TimerEvent: {}
+[3.299225] (-) TimerEvent: {}
+[3.408151] (-) TimerEvent: {}
+[3.509522] (-) TimerEvent: {}
+[3.613214] (-) TimerEvent: {}
+[3.715205] (-) TimerEvent: {}
+[3.817076] (-) TimerEvent: {}
+[3.917780] (-) TimerEvent: {}
+[4.020184] (-) TimerEvent: {}
+[4.123164] (-) TimerEvent: {}
+[4.225244] (-) TimerEvent: {}
+[4.325713] (-) TimerEvent: {}
+[4.427117] (-) TimerEvent: {}
+[4.528847] (-) TimerEvent: {}
+[4.629592] (-) TimerEvent: {}
+[4.730149] (-) TimerEvent: {}
+[4.830913] (-) TimerEvent: {}
+[4.934628] (-) TimerEvent: {}
+[5.035169] (-) TimerEvent: {}
+[5.136104] (-) TimerEvent: {}
+[5.239374] (-) TimerEvent: {}
+[5.339852] (-) TimerEvent: {}
+[5.442115] (-) TimerEvent: {}
+[5.543941] (-) TimerEvent: {}
+[5.644994] (-) TimerEvent: {}
+[5.745715] (-) TimerEvent: {}
+[5.846813] (-) TimerEvent: {}
+[5.947602] (-) TimerEvent: {}
+[6.049936] (-) TimerEvent: {}
+[6.153420] (-) TimerEvent: {}
+[6.254420] (-) TimerEvent: {}
+[6.355753] (-) TimerEvent: {}
+[6.457992] (-) TimerEvent: {}
+[6.564520] (-) TimerEvent: {}
+[6.668904] (-) TimerEvent: {}
+[6.769395] (-) TimerEvent: {}
+[6.869809] (-) TimerEvent: {}
+[6.971505] (-) TimerEvent: {}
+[7.073652] (-) TimerEvent: {}
+[7.175337] (-) TimerEvent: {}
+[7.276669] (-) TimerEvent: {}
+[7.377351] (-) TimerEvent: {}
+[7.477711] (-) TimerEvent: {}
+[7.582895] (-) TimerEvent: {}
+[7.687739] (-) TimerEvent: {}
+[7.788113] (-) TimerEvent: {}
+[7.888799] (-) TimerEvent: {}
+[8.011495] (-) TimerEvent: {}
+[8.114809] (-) TimerEvent: {}
+[8.222773] (-) TimerEvent: {}
+[8.323505] (-) TimerEvent: {}
+[8.425708] (-) TimerEvent: {}
+[8.526226] (-) TimerEvent: {}
+[8.627666] (-) TimerEvent: {}
+[8.728842] (-) TimerEvent: {}
+[8.829371] (-) TimerEvent: {}
+[8.929955] (-) TimerEvent: {}
+[9.030910] (-) TimerEvent: {}
+[9.134636] (-) TimerEvent: {}
+[9.235801] (-) TimerEvent: {}
+[9.338767] (-) TimerEvent: {}
+[9.439861] (-) TimerEvent: {}
+[9.544656] (-) TimerEvent: {}
+[9.646158] (-) TimerEvent: {}
+[9.746678] (-) TimerEvent: {}
+[9.847052] (-) TimerEvent: {}
+[9.947707] (-) TimerEvent: {}
+[10.048180] (-) TimerEvent: {}
+[10.148622] (-) TimerEvent: {}
+[10.249184] (-) TimerEvent: {}
+[10.350260] (-) TimerEvent: {}
+[10.452129] (-) TimerEvent: {}
+[10.552568] (-) TimerEvent: {}
+[10.653928] (-) TimerEvent: {}
+[10.754642] (-) TimerEvent: {}
+[10.855141] (-) TimerEvent: {}
+[10.955887] (-) TimerEvent: {}
+[11.056597] (-) TimerEvent: {}
+[11.157441] (-) TimerEvent: {}
+[11.260972] (-) TimerEvent: {}
+[11.362708] (-) TimerEvent: {}
+[11.470421] (-) TimerEvent: {}
+[11.574286] (-) TimerEvent: {}
+[11.679767] (-) TimerEvent: {}
+[11.782679] (-) TimerEvent: {}
+[11.885105] (-) TimerEvent: {}
+[11.986772] (-) TimerEvent: {}
+[12.087797] (-) TimerEvent: {}
+[12.192348] (-) TimerEvent: {}
+[12.293091] (-) TimerEvent: {}
+[12.393657] (-) TimerEvent: {}
+[12.495326] (-) TimerEvent: {}
+[12.596661] (-) TimerEvent: {}
+[12.699792] (-) TimerEvent: {}
+[13.007889] (-) TimerEvent: {}
+[13.047744] (my_first_package) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/my_first_package', 'build', '--build-base', '/home/abdelghafour/ros2_ws/build/my_first_package/build', 'install', '--record', '/home/abdelghafour/ros2_ws/build/my_first_package/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/abdelghafour/ros2_ws/src/my_first_package', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'abdelghafour', 'LC_TIME': 'ar_MA.UTF-8', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/abdelghafour', 'OLDPWD': '/home/abdelghafour/ros2_ws', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'LC_MONETARY': 'ar_MA.UTF-8', 'SYSTEMD_EXEC_PID': '2771', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/abdelghafour/ros2_ws/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'abdelghafour', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'abdelghafour', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/abdelghafour-VirtualBox:@/tmp/.ICE-unix/2016,unix/abdelghafour-VirtualBox:/tmp/.ICE-unix/2016', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'ar_MA.UTF-8', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/5526f1b9_cdd3_40e4_94ee_b3a93c2cd641', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'LC_TELEPHONE': 'ar_MA.UTF-8', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.WOFIG3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'GNOME_TERMINAL_SERVICE': ':1.96', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/humble', 'SHELL': '/bin/bash', 'LC_NAME': 'ar_MA.UTF-8', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'ar_MA.UTF-8', 'LC_IDENTIFICATION': 'ar_MA.UTF-8', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/abdelghafour/ros2_ws/build/my_first_package', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/abdelghafour/ros2_ws/build/my_first_package/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abdelghafour/ros2_ws/install/my_first_package/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'LC_NUMERIC': 'ar_MA.UTF-8', 'LC_PAPER': 'ar_MA.UTF-8', 'COLCON': '1', 'VTE_VERSION': '6800'}, 'shell': False}
+[13.111165] (-) TimerEvent: {}
+[13.211946] (-) TimerEvent: {}
+[13.302861] (my_first_package) StdoutLine: {'line': b'running egg_info\n'}
+[13.303684] (my_first_package) StdoutLine: {'line': b'creating ../../build/my_first_package/my_first_package.egg-info\n'}
+[13.304226] (my_first_package) StdoutLine: {'line': b'writing ../../build/my_first_package/my_first_package.egg-info/PKG-INFO\n'}
+[13.304878] (my_first_package) StdoutLine: {'line': b'writing dependency_links to ../../build/my_first_package/my_first_package.egg-info/dependency_links.txt\n'}
+[13.305325] (my_first_package) StdoutLine: {'line': b'writing entry points to ../../build/my_first_package/my_first_package.egg-info/entry_points.txt\n'}
+[13.305973] (my_first_package) StdoutLine: {'line': b'writing requirements to ../../build/my_first_package/my_first_package.egg-info/requires.txt\n'}
+[13.307787] (my_first_package) StdoutLine: {'line': b'writing top-level names to ../../build/my_first_package/my_first_package.egg-info/top_level.txt\n'}
+[13.307910] (my_first_package) StdoutLine: {'line': b"writing manifest file '../../build/my_first_package/my_first_package.egg-info/SOURCES.txt'\n"}
+[13.310737] (my_first_package) StdoutLine: {'line': b"reading manifest file '../../build/my_first_package/my_first_package.egg-info/SOURCES.txt'\n"}
+[13.310882] (my_first_package) StdoutLine: {'line': b"writing manifest file '../../build/my_first_package/my_first_package.egg-info/SOURCES.txt'\n"}
+[13.310927] (my_first_package) StdoutLine: {'line': b'running build\n'}
+[13.310966] (my_first_package) StdoutLine: {'line': b'running build_py\n'}
+[13.311003] (my_first_package) StdoutLine: {'line': b'creating /home/abdelghafour/ros2_ws/build/my_first_package/build\n'}
+[13.311041] (my_first_package) StdoutLine: {'line': b'creating /home/abdelghafour/ros2_ws/build/my_first_package/build/lib\n'}
+[13.311076] (my_first_package) StdoutLine: {'line': b'creating /home/abdelghafour/ros2_ws/build/my_first_package/build/lib/my_first_package\n'}
+[13.311112] (my_first_package) StdoutLine: {'line': b'copying my_first_package/__init__.py -> /home/abdelghafour/ros2_ws/build/my_first_package/build/lib/my_first_package\n'}
+[13.312016] (my_first_package) StdoutLine: {'line': b'copying my_first_package/simple_subscriber.py -> /home/abdelghafour/ros2_ws/build/my_first_package/build/lib/my_first_package\n'}
+[13.312123] (-) TimerEvent: {}
+[13.312304] (my_first_package) StdoutLine: {'line': b'copying my_first_package/simple_publisher.py -> /home/abdelghafour/ros2_ws/build/my_first_package/build/lib/my_first_package\n'}
+[13.313625] (my_first_package) StdoutLine: {'line': b'running install\n'}
+[13.313738] (my_first_package) StdoutLine: {'line': b'running install_lib\n'}
+[13.314846] (my_first_package) StdoutLine: {'line': b'creating /home/abdelghafour/ros2_ws/install/my_first_package/lib/python3.10/site-packages/my_first_package\n'}
+[13.314945] (my_first_package) StdoutLine: {'line': b'copying /home/abdelghafour/ros2_ws/build/my_first_package/build/lib/my_first_package/__init__.py -> /home/abdelghafour/ros2_ws/install/my_first_package/lib/python3.10/site-packages/my_first_package\n'}
+[13.314989] (my_first_package) StdoutLine: {'line': b'copying /home/abdelghafour/ros2_ws/build/my_first_package/build/lib/my_first_package/simple_subscriber.py -> /home/abdelghafour/ros2_ws/install/my_first_package/lib/python3.10/site-packages/my_first_package\n'}
+[13.315030] (my_first_package) StdoutLine: {'line': b'copying /home/abdelghafour/ros2_ws/build/my_first_package/build/lib/my_first_package/simple_publisher.py -> /home/abdelghafour/ros2_ws/install/my_first_package/lib/python3.10/site-packages/my_first_package\n'}
+[13.316318] (my_first_package) StdoutLine: {'line': b'byte-compiling /home/abdelghafour/ros2_ws/install/my_first_package/lib/python3.10/site-packages/my_first_package/__init__.py to __init__.cpython-310.pyc\n'}
+[13.317179] (my_first_package) StdoutLine: {'line': b'byte-compiling /home/abdelghafour/ros2_ws/install/my_first_package/lib/python3.10/site-packages/my_first_package/simple_subscriber.py to simple_subscriber.cpython-310.pyc\n'}
+[13.317524] (my_first_package) StdoutLine: {'line': b'byte-compiling /home/abdelghafour/ros2_ws/install/my_first_package/lib/python3.10/site-packages/my_first_package/simple_publisher.py to simple_publisher.cpython-310.pyc\n'}
+[13.318684] (my_first_package) StdoutLine: {'line': b'running install_data\n'}
+[13.319084] (my_first_package) StdoutLine: {'line': b'creating /home/abdelghafour/ros2_ws/install/my_first_package/share/ament_index\n'}
+[13.319225] (my_first_package) StdoutLine: {'line': b'creating /home/abdelghafour/ros2_ws/install/my_first_package/share/ament_index/resource_index\n'}
+[13.319302] (my_first_package) StdoutLine: {'line': b'creating /home/abdelghafour/ros2_ws/install/my_first_package/share/ament_index/resource_index/packages\n'}
+[13.319372] (my_first_package) StdoutLine: {'line': b'copying resource/my_first_package -> /home/abdelghafour/ros2_ws/install/my_first_package/share/ament_index/resource_index/packages\n'}
+[13.319465] (my_first_package) StdoutLine: {'line': b'copying package.xml -> /home/abdelghafour/ros2_ws/install/my_first_package/share/my_first_package\n'}
+[13.319538] (my_first_package) StdoutLine: {'line': b'running install_egg_info\n'}
+[13.321592] (my_first_package) StdoutLine: {'line': b'Copying ../../build/my_first_package/my_first_package.egg-info to /home/abdelghafour/ros2_ws/install/my_first_package/lib/python3.10/site-packages/my_first_package-0.0.0-py3.10.egg-info\n'}
+[13.322395] (my_first_package) StdoutLine: {'line': b'running install_scripts\n'}
+[13.344553] (my_first_package) StdoutLine: {'line': b'Installing publisher script to /home/abdelghafour/ros2_ws/install/my_first_package/lib/my_first_package\n'}
+[13.345021] (my_first_package) StdoutLine: {'line': b'Installing subscriber script to /home/abdelghafour/ros2_ws/install/my_first_package/lib/my_first_package\n'}
+[13.351370] (my_first_package) StdoutLine: {'line': b"writing list of installed files to '/home/abdelghafour/ros2_ws/build/my_first_package/install.log'\n"}
+[13.388147] (my_first_package) CommandEnded: {'returncode': 0}
+[13.412547] (-) TimerEvent: {}
+[13.492003] (my_first_package) JobEnded: {'identifier': 'my_first_package', 'rc': 0}
+[13.494188] (-) EventReactorShutdown: {}

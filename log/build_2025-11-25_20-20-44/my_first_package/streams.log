@@ -1,0 +1,41 @@
+[13.048s] Invoking command in '/home/abdelghafour/ros2_ws/src/my_first_package': PYTHONPATH=/home/abdelghafour/ros2_ws/build/my_first_package/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abdelghafour/ros2_ws/install/my_first_package/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_first_package build --build-base /home/abdelghafour/ros2_ws/build/my_first_package/build install --record /home/abdelghafour/ros2_ws/build/my_first_package/install.log --single-version-externally-managed install_data
+[13.302s] running egg_info
+[13.303s] creating ../../build/my_first_package/my_first_package.egg-info
+[13.303s] writing ../../build/my_first_package/my_first_package.egg-info/PKG-INFO
+[13.304s] writing dependency_links to ../../build/my_first_package/my_first_package.egg-info/dependency_links.txt
+[13.304s] writing entry points to ../../build/my_first_package/my_first_package.egg-info/entry_points.txt
+[13.305s] writing requirements to ../../build/my_first_package/my_first_package.egg-info/requires.txt
+[13.307s] writing top-level names to ../../build/my_first_package/my_first_package.egg-info/top_level.txt
+[13.307s] writing manifest file '../../build/my_first_package/my_first_package.egg-info/SOURCES.txt'
+[13.310s] reading manifest file '../../build/my_first_package/my_first_package.egg-info/SOURCES.txt'
+[13.310s] writing manifest file '../../build/my_first_package/my_first_package.egg-info/SOURCES.txt'
+[13.310s] running build
+[13.310s] running build_py
+[13.310s] creating /home/abdelghafour/ros2_ws/build/my_first_package/build
+[13.310s] creating /home/abdelghafour/ros2_ws/build/my_first_package/build/lib
+[13.310s] creating /home/abdelghafour/ros2_ws/build/my_first_package/build/lib/my_first_package
+[13.310s] copying my_first_package/__init__.py -> /home/abdelghafour/ros2_ws/build/my_first_package/build/lib/my_first_package
+[13.311s] copying my_first_package/simple_subscriber.py -> /home/abdelghafour/ros2_ws/build/my_first_package/build/lib/my_first_package
+[13.311s] copying my_first_package/simple_publisher.py -> /home/abdelghafour/ros2_ws/build/my_first_package/build/lib/my_first_package
+[13.312s] running install
+[13.313s] running install_lib
+[13.314s] creating /home/abdelghafour/ros2_ws/install/my_first_package/lib/python3.10/site-packages/my_first_package
+[13.314s] copying /home/abdelghafour/ros2_ws/build/my_first_package/build/lib/my_first_package/__init__.py -> /home/abdelghafour/ros2_ws/install/my_first_package/lib/python3.10/site-packages/my_first_package
+[13.314s] copying /home/abdelghafour/ros2_ws/build/my_first_package/build/lib/my_first_package/simple_subscriber.py -> /home/abdelghafour/ros2_ws/install/my_first_package/lib/python3.10/site-packages/my_first_package
+[13.314s] copying /home/abdelghafour/ros2_ws/build/my_first_package/build/lib/my_first_package/simple_publisher.py -> /home/abdelghafour/ros2_ws/install/my_first_package/lib/python3.10/site-packages/my_first_package
+[13.315s] byte-compiling /home/abdelghafour/ros2_ws/install/my_first_package/lib/python3.10/site-packages/my_first_package/__init__.py to __init__.cpython-310.pyc
+[13.316s] byte-compiling /home/abdelghafour/ros2_ws/install/my_first_package/lib/python3.10/site-packages/my_first_package/simple_subscriber.py to simple_subscriber.cpython-310.pyc
+[13.316s] byte-compiling /home/abdelghafour/ros2_ws/install/my_first_package/lib/python3.10/site-packages/my_first_package/simple_publisher.py to simple_publisher.cpython-310.pyc
+[13.318s] running install_data
+[13.318s] creating /home/abdelghafour/ros2_ws/install/my_first_package/share/ament_index
+[13.318s] creating /home/abdelghafour/ros2_ws/install/my_first_package/share/ament_index/resource_index
+[13.318s] creating /home/abdelghafour/ros2_ws/install/my_first_package/share/ament_index/resource_index/packages
+[13.318s] copying resource/my_first_package -> /home/abdelghafour/ros2_ws/install/my_first_package/share/ament_index/resource_index/packages
+[13.318s] copying package.xml -> /home/abdelghafour/ros2_ws/install/my_first_package/share/my_first_package
+[13.318s] running install_egg_info
+[13.320s] Copying ../../build/my_first_package/my_first_package.egg-info to /home/abdelghafour/ros2_ws/install/my_first_package/lib/python3.10/site-packages/my_first_package-0.0.0-py3.10.egg-info
+[13.321s] running install_scripts
+[13.343s] Installing publisher script to /home/abdelghafour/ros2_ws/install/my_first_package/lib/my_first_package
+[13.344s] Installing subscriber script to /home/abdelghafour/ros2_ws/install/my_first_package/lib/my_first_package
+[13.350s] writing list of installed files to '/home/abdelghafour/ros2_ws/build/my_first_package/install.log'
+[13.388s] Invoked command in '/home/abdelghafour/ros2_ws/src/my_first_package' returned '0': PYTHONPATH=/home/abdelghafour/ros2_ws/build/my_first_package/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abdelghafour/ros2_ws/install/my_first_package/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_first_package build --build-base /home/abdelghafour/ros2_ws/build/my_first_package/build install --record /home/abdelghafour/ros2_ws/build/my_first_package/install.log --single-version-externally-managed install_data

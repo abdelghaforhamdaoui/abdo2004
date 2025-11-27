@@ -1,0 +1,2086 @@
+[0.000000] (-) TimerEvent: {}
+[0.000386] (-) JobUnselected: {'identifier': 'my_first_package'}
+[0.000417] (-) JobUnselected: {'identifier': 'service_practice'}
+[0.000433] (-) JobUnselected: {'identifier': 'simple_interfaces'}
+[0.000447] (-) JobUnselected: {'identifier': 'simple_params'}
+[0.000465] (fleet_interfaces) JobQueued: {'identifier': 'fleet_interfaces', 'dependencies': OrderedDict()}
+[0.000482] (fleet_interfaces) JobStarted: {'identifier': 'fleet_interfaces'}
+[0.094152] (-) TimerEvent: {}
+[0.195652] (-) TimerEvent: {}
+[0.299740] (-) TimerEvent: {}
+[0.400919] (-) TimerEvent: {}
+[0.502039] (-) TimerEvent: {}
+[0.605886] (-) TimerEvent: {}
+[0.707013] (-) TimerEvent: {}
+[0.808711] (-) TimerEvent: {}
+[0.920393] (-) TimerEvent: {}
+[1.022428] (-) TimerEvent: {}
+[1.126418] (-) TimerEvent: {}
+[1.228259] (-) TimerEvent: {}
+[1.331387] (-) TimerEvent: {}
+[1.432371] (-) TimerEvent: {}
+[1.533789] (-) TimerEvent: {}
+[1.634750] (-) TimerEvent: {}
+[1.735644] (-) TimerEvent: {}
+[1.837706] (-) TimerEvent: {}
+[1.940715] (-) TimerEvent: {}
+[2.044584] (-) TimerEvent: {}
+[2.148702] (-) TimerEvent: {}
+[2.250234] (-) TimerEvent: {}
+[2.354493] (-) TimerEvent: {}
+[2.455760] (-) TimerEvent: {}
+[2.556977] (-) TimerEvent: {}
+[2.659719] (-) TimerEvent: {}
+[2.760866] (-) TimerEvent: {}
+[2.862764] (-) TimerEvent: {}
+[2.964561] (-) TimerEvent: {}
+[3.069736] (-) TimerEvent: {}
+[3.121887] (fleet_interfaces) JobProgress: {'identifier': 'fleet_interfaces', 'progress': 'cmake'}
+[3.123569] (fleet_interfaces) Command: {'cmd': ['/usr/bin/cmake', '/home/abdelghafour/ros2_ws/src/fleet_interfaces', '-DCMAKE_INSTALL_PREFIX=/home/abdelghafour/ros2_ws/install/fleet_interfaces'], 'cwd': '/home/abdelghafour/ros2_ws/build/fleet_interfaces', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'abdelghafour'), ('LC_TIME', 'ar_MA.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/abdelghafour/ros2_ws/install/simple_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/abdelghafour'), ('CHROME_DESKTOP', 'code.desktop'), ('OLDPWD', '/home/abdelghafour/ros2_ws/src/fleet_interfaces'), ('TERM_PROGRAM_VERSION', '1.106.2'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'ar_MA.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '1878'), ('SYSTEMD_EXEC_PID', '2052'), ('IM_CONFIG_CHECK_ENV', '1'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '33529'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/abdelghafour/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'abdelghafour'), ('JOURNAL_STREAM', '8:11495'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'abdelghafour'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/abdelghafour-VirtualBox:@/tmp/.ICE-unix/2016,unix/abdelghafour-VirtualBox:/tmp/.ICE-unix/2016'), ('INVOCATION_ID', '70648188017a447a85c0250860bc4504'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'ar_MA.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('PYTHONSTARTUP', '/home/abdelghafour/.config/Code/User/workspaceStorage/dcf6afce1def585993a336c6adafd703/ms-python.python/pythonrc.py'), ('LC_TELEPHONE', 'ar_MA.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.WOFIG3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-58d3029bef.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/abdelghafour/ros2_ws/install/simple_params:/home/abdelghafour/ros2_ws/install/simple_interfaces:/home/abdelghafour/ros2_ws/install/service_practice:/home/abdelghafour/ros2_ws/install/my_first_package:/opt/ros/humble'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('LC_NAME', 'ar_MA.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'ar_MA.UTF-8'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'ar_MA.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/abdelghafour/ros2_ws/build/fleet_interfaces'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/abdelghafour/ros2_ws/install/simple_params/lib/python3.10/site-packages:/home/abdelghafour/ros2_ws/install/simple_interfaces/local/lib/python3.10/dist-packages:/home/abdelghafour/ros2_ws/install/service_practice/lib/python3.10/site-packages:/home/abdelghafour/ros2_ws/install/my_first_package/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'ar_MA.UTF-8'), ('LC_PAPER', 'ar_MA.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/abdelghafour/ros2_ws/install/simple_interfaces:/home/abdelghafour/ros2_ws/install/simple_params:/home/abdelghafour/ros2_ws/install/service_practice:/home/abdelghafour/ros2_ws/install/my_first_package:/opt/ros/humble')]), 'shell': False}
+[3.171263] (-) TimerEvent: {}
+[3.272087] (-) TimerEvent: {}
+[3.372896] (-) TimerEvent: {}
+[3.452447] (fleet_interfaces) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[3.475801] (-) TimerEvent: {}
+[3.578969] (-) TimerEvent: {}
+[3.687867] (-) TimerEvent: {}
+[3.789013] (-) TimerEvent: {}
+[3.889950] (-) TimerEvent: {}
+[3.993595] (-) TimerEvent: {}
+[4.095385] (-) TimerEvent: {}
+[4.196174] (-) TimerEvent: {}
+[4.297126] (-) TimerEvent: {}
+[4.398397] (-) TimerEvent: {}
+[4.499793] (-) TimerEvent: {}
+[4.602292] (-) TimerEvent: {}
+[4.672144] (fleet_interfaces) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[4.698065] (fleet_interfaces) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[4.702303] (-) TimerEvent: {}
+[4.804341] (-) TimerEvent: {}
+[4.915058] (-) TimerEvent: {}
+[5.018611] (-) TimerEvent: {}
+[5.122971] (-) TimerEvent: {}
+[5.224955] (-) TimerEvent: {}
+[5.283241] (fleet_interfaces) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[5.321704] (fleet_interfaces) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[5.324644] (fleet_interfaces) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[5.324998] (-) TimerEvent: {}
+[5.326833] (fleet_interfaces) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[5.340027] (fleet_interfaces) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[5.425956] (-) TimerEvent: {}
+[5.529147] (-) TimerEvent: {}
+[5.630557] (-) TimerEvent: {}
+[5.732839] (-) TimerEvent: {}
+[5.845952] (-) TimerEvent: {}
+[5.850001] (fleet_interfaces) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[5.851096] (fleet_interfaces) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[5.851317] (fleet_interfaces) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[5.851430] (fleet_interfaces) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[5.950059] (-) TimerEvent: {}
+[6.051125] (-) TimerEvent: {}
+[6.073489] (fleet_interfaces) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[6.153889] (-) TimerEvent: {}
+[6.255305] (-) TimerEvent: {}
+[6.360091] (-) TimerEvent: {}
+[6.462108] (-) TimerEvent: {}
+[6.562991] (-) TimerEvent: {}
+[6.667835] (-) TimerEvent: {}
+[6.749601] (fleet_interfaces) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[6.771595] (-) TimerEvent: {}
+[6.872189] (-) TimerEvent: {}
+[6.972706] (-) TimerEvent: {}
+[7.015056] (fleet_interfaces) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[7.021025] (fleet_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[7.035733] (fleet_interfaces) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[7.074735] (-) TimerEvent: {}
+[7.122114] (fleet_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[7.175021] (-) TimerEvent: {}
+[7.236978] (fleet_interfaces) StdoutLine: {'line': b'-- Found std_msgs: 4.9.0 (/opt/ros/humble/share/std_msgs/cmake)\n'}
+[7.276236] (-) TimerEvent: {}
+[7.379033] (-) TimerEvent: {}
+[7.483263] (-) TimerEvent: {}
+[7.539329] (fleet_interfaces) StdoutLine: {'line': b'-- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)\n'}
+[7.584084] (-) TimerEvent: {}
+[7.687027] (-) TimerEvent: {}
+[7.794649] (-) TimerEvent: {}
+[7.895763] (-) TimerEvent: {}
+[7.999056] (-) TimerEvent: {}
+[8.102783] (-) TimerEvent: {}
+[8.203193] (-) TimerEvent: {}
+[8.306810] (-) TimerEvent: {}
+[8.408997] (-) TimerEvent: {}
+[8.511826] (-) TimerEvent: {}
+[8.614169] (-) TimerEvent: {}
+[8.719372] (-) TimerEvent: {}
+[8.823077] (-) TimerEvent: {}
+[8.927023] (-) TimerEvent: {}
+[8.955065] (fleet_interfaces) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[9.028751] (-) TimerEvent: {}
+[9.147476] (-) TimerEvent: {}
+[9.249752] (-) TimerEvent: {}
+[9.351779] (-) TimerEvent: {}
+[9.455219] (-) TimerEvent: {}
+[9.557631] (-) TimerEvent: {}
+[9.659019] (-) TimerEvent: {}
+[9.762370] (-) TimerEvent: {}
+[9.864942] (-) TimerEvent: {}
+[9.903005] (fleet_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[9.966936] (-) TimerEvent: {}
+[10.068662] (-) TimerEvent: {}
+[10.172940] (-) TimerEvent: {}
+[10.283631] (-) TimerEvent: {}
+[10.434430] (-) TimerEvent: {}
+[10.535556] (-) TimerEvent: {}
+[10.636670] (-) TimerEvent: {}
+[10.737999] (-) TimerEvent: {}
+[10.839814] (-) TimerEvent: {}
+[10.943169] (-) TimerEvent: {}
+[11.046184] (-) TimerEvent: {}
+[11.080138] (fleet_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[11.148013] (-) TimerEvent: {}
+[11.172285] (fleet_interfaces) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") \n'}
+[11.186380] (fleet_interfaces) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[11.249672] (-) TimerEvent: {}
+[11.262596] (fleet_interfaces) StdoutLine: {'line': b'-- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") \n'}
+[11.263516] (fleet_interfaces) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[11.263775] (fleet_interfaces) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[11.263948] (fleet_interfaces) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so\n'}
+[11.324071] (fleet_interfaces) StdoutLine: {'line': b'-- Found PythonExtra: .so  \n'}
+[11.351712] (-) TimerEvent: {}
+[11.453902] (-) TimerEvent: {}
+[11.554592] (-) TimerEvent: {}
+[11.574517] (fleet_interfaces) StdoutLine: {'line': b'-- Configuring done\n'}
+[11.655577] (-) TimerEvent: {}
+[11.740387] (fleet_interfaces) StdoutLine: {'line': b'-- Generating done\n'}
+[11.756458] (-) TimerEvent: {}
+[11.859742] (-) TimerEvent: {}
+[11.963041] (-) TimerEvent: {}
+[12.064774] (-) TimerEvent: {}
+[12.131580] (fleet_interfaces) StdoutLine: {'line': b'-- Build files have been written to: /home/abdelghafour/ros2_ws/build/fleet_interfaces\n'}
+[12.169110] (-) TimerEvent: {}
+[12.238100] (fleet_interfaces) CommandEnded: {'returncode': 0}
+[12.239810] (fleet_interfaces) JobProgress: {'identifier': 'fleet_interfaces', 'progress': 'build'}
+[12.250121] (fleet_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/abdelghafour/ros2_ws/build/fleet_interfaces', '--', '-j5', '-l5'], 'cwd': '/home/abdelghafour/ros2_ws/build/fleet_interfaces', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'abdelghafour'), ('LC_TIME', 'ar_MA.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/abdelghafour/ros2_ws/install/simple_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/abdelghafour'), ('CHROME_DESKTOP', 'code.desktop'), ('OLDPWD', '/home/abdelghafour/ros2_ws/src/fleet_interfaces'), ('TERM_PROGRAM_VERSION', '1.106.2'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'ar_MA.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '1878'), ('SYSTEMD_EXEC_PID', '2052'), ('IM_CONFIG_CHECK_ENV', '1'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '33529'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/abdelghafour/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'abdelghafour'), ('JOURNAL_STREAM', '8:11495'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'abdelghafour'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/abdelghafour-VirtualBox:@/tmp/.ICE-unix/2016,unix/abdelghafour-VirtualBox:/tmp/.ICE-unix/2016'), ('INVOCATION_ID', '70648188017a447a85c0250860bc4504'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'ar_MA.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('PYTHONSTARTUP', '/home/abdelghafour/.config/Code/User/workspaceStorage/dcf6afce1def585993a336c6adafd703/ms-python.python/pythonrc.py'), ('LC_TELEPHONE', 'ar_MA.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.WOFIG3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-58d3029bef.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/abdelghafour/ros2_ws/install/simple_params:/home/abdelghafour/ros2_ws/install/simple_interfaces:/home/abdelghafour/ros2_ws/install/service_practice:/home/abdelghafour/ros2_ws/install/my_first_package:/opt/ros/humble'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('LC_NAME', 'ar_MA.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'ar_MA.UTF-8'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'ar_MA.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/abdelghafour/ros2_ws/build/fleet_interfaces'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/abdelghafour/ros2_ws/install/simple_params/lib/python3.10/site-packages:/home/abdelghafour/ros2_ws/install/simple_interfaces/local/lib/python3.10/dist-packages:/home/abdelghafour/ros2_ws/install/service_practice/lib/python3.10/site-packages:/home/abdelghafour/ros2_ws/install/my_first_package/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'ar_MA.UTF-8'), ('LC_PAPER', 'ar_MA.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/abdelghafour/ros2_ws/install/simple_interfaces:/home/abdelghafour/ros2_ws/install/simple_params:/home/abdelghafour/ros2_ws/install/service_practice:/home/abdelghafour/ros2_ws/install/my_first_package:/opt/ros/humble')]), 'shell': False}
+[12.273914] (-) TimerEvent: {}
+[12.377128] (-) TimerEvent: {}
+[12.482672] (-) TimerEvent: {}
+[12.499586] (fleet_interfaces) StdoutLine: {'line': b'[  1%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[12.559198] (fleet_interfaces) StdoutLine: {'line': b'[  3%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[12.585074] (-) TimerEvent: {}
+[12.688737] (-) TimerEvent: {}
+[12.795237] (-) TimerEvent: {}
+[12.907217] (-) TimerEvent: {}
+[13.017099] (-) TimerEvent: {}
+[13.120314] (-) TimerEvent: {}
+[13.223915] (-) TimerEvent: {}
+[13.328932] (-) TimerEvent: {}
+[13.443385] (-) TimerEvent: {}
+[13.547912] (-) TimerEvent: {}
+[13.665089] (-) TimerEvent: {}
+[13.828958] (-) TimerEvent: {}
+[13.935237] (-) TimerEvent: {}
+[14.054254] (-) TimerEvent: {}
+[14.156250] (-) TimerEvent: {}
+[14.354055] (-) TimerEvent: {}
+[14.564728] (-) TimerEvent: {}
+[14.665788] (-) TimerEvent: {}
+[14.785112] (-) TimerEvent: {}
+[14.888280] (-) TimerEvent: {}
+[14.989368] (-) TimerEvent: {}
+[15.091410] (-) TimerEvent: {}
+[15.194976] (-) TimerEvent: {}
+[15.297113] (-) TimerEvent: {}
+[15.406248] (-) TimerEvent: {}
+[15.507408] (-) TimerEvent: {}
+[15.609517] (-) TimerEvent: {}
+[15.710875] (-) TimerEvent: {}
+[15.814781] (-) TimerEvent: {}
+[15.921950] (-) TimerEvent: {}
+[16.024781] (-) TimerEvent: {}
+[16.130022] (-) TimerEvent: {}
+[16.235399] (-) TimerEvent: {}
+[16.337693] (-) TimerEvent: {}
+[16.447194] (-) TimerEvent: {}
+[16.550139] (-) TimerEvent: {}
+[16.651401] (-) TimerEvent: {}
+[16.752855] (-) TimerEvent: {}
+[16.855247] (-) TimerEvent: {}
+[16.957084] (-) TimerEvent: {}
+[17.057858] (-) TimerEvent: {}
+[17.158980] (-) TimerEvent: {}
+[17.260919] (-) TimerEvent: {}
+[17.363130] (-) TimerEvent: {}
+[17.467745] (-) TimerEvent: {}
+[17.568727] (-) TimerEvent: {}
+[17.670186] (-) TimerEvent: {}
+[17.771615] (-) TimerEvent: {}
+[17.873242] (-) TimerEvent: {}
+[17.981385] (-) TimerEvent: {}
+[18.083972] (-) TimerEvent: {}
+[18.192124] (-) TimerEvent: {}
+[18.295110] (-) TimerEvent: {}
+[18.401973] (-) TimerEvent: {}
+[18.506348] (-) TimerEvent: {}
+[18.608740] (-) TimerEvent: {}
+[18.716269] (-) TimerEvent: {}
+[18.751614] (fleet_interfaces) StdoutLine: {'line': b'[  5%] \x1b[32mBuilding C object CMakeFiles/fleet_interfaces__rosidl_generator_c.dir/rosidl_generator_c/fleet_interfaces/msg/detail/robot_status__functions.c.o\x1b[0m\n'}
+[18.817354] (-) TimerEvent: {}
+[18.920935] (-) TimerEvent: {}
+[19.021939] (-) TimerEvent: {}
+[19.122586] (-) TimerEvent: {}
+[19.224896] (-) TimerEvent: {}
+[19.325574] (-) TimerEvent: {}
+[19.430220] (-) TimerEvent: {}
+[19.613955] (-) TimerEvent: {}
+[19.715885] (-) TimerEvent: {}
+[19.738490] (fleet_interfaces) StdoutLine: {'line': b'[  7%] \x1b[32mBuilding C object CMakeFiles/fleet_interfaces__rosidl_generator_c.dir/rosidl_generator_c/fleet_interfaces/srv/detail/assign_task__functions.c.o\x1b[0m\n'}
+[19.817402] (-) TimerEvent: {}
+[19.920446] (-) TimerEvent: {}
+[20.022342] (-) TimerEvent: {}
+[20.124087] (-) TimerEvent: {}
+[20.224862] (-) TimerEvent: {}
+[20.231827] (fleet_interfaces) StdoutLine: {'line': b'[  9%] \x1b[32mBuilding C object CMakeFiles/fleet_interfaces__rosidl_generator_c.dir/rosidl_generator_c/fleet_interfaces/srv/detail/get_fleet_status__functions.c.o\x1b[0m\n'}
+[20.329938] (-) TimerEvent: {}
+[20.441366] (-) TimerEvent: {}
+[20.541218] (fleet_interfaces) StdoutLine: {'line': b'[ 10%] \x1b[32mBuilding C object CMakeFiles/fleet_interfaces__rosidl_generator_c.dir/rosidl_generator_c/fleet_interfaces/msg/detail/fleet_command__functions.c.o\x1b[0m\n'}
+[20.541980] (-) TimerEvent: {}
+[20.653126] (-) TimerEvent: {}
+[20.755867] (-) TimerEvent: {}
+[20.863096] (-) TimerEvent: {}
+[20.971178] (-) TimerEvent: {}
+[21.072566] (-) TimerEvent: {}
+[21.175754] (-) TimerEvent: {}
+[21.277455] (-) TimerEvent: {}
+[21.379213] (-) TimerEvent: {}
+[21.482841] (-) TimerEvent: {}
+[21.587070] (-) TimerEvent: {}
+[21.688892] (-) TimerEvent: {}
+[21.791746] (-) TimerEvent: {}
+[21.895165] (-) TimerEvent: {}
+[21.998094] (-) TimerEvent: {}
+[22.047033] (fleet_interfaces) StdoutLine: {'line': b'[ 12%] \x1b[32m\x1b[1mLinking C shared library libfleet_interfaces__rosidl_generator_c.so\x1b[0m\n'}
+[22.053997] (fleet_interfaces) StdoutLine: {'line': b'[ 12%] Built target fleet_interfaces__cpp\n'}
+[22.099556] (-) TimerEvent: {}
+[22.202999] (-) TimerEvent: {}
+[22.304424] (-) TimerEvent: {}
+[22.407846] (-) TimerEvent: {}
+[22.511535] (-) TimerEvent: {}
+[22.613209] (-) TimerEvent: {}
+[22.714769] (-) TimerEvent: {}
+[22.817016] (-) TimerEvent: {}
+[22.920006] (-) TimerEvent: {}
+[23.021400] (-) TimerEvent: {}
+[23.122680] (-) TimerEvent: {}
+[23.224143] (-) TimerEvent: {}
+[23.347095] (-) TimerEvent: {}
+[23.447633] (-) TimerEvent: {}
+[23.548736] (-) TimerEvent: {}
+[23.649907] (-) TimerEvent: {}
+[23.751521] (-) TimerEvent: {}
+[23.852485] (-) TimerEvent: {}
+[23.953720] (-) TimerEvent: {}
+[24.054560] (-) TimerEvent: {}
+[24.155124] (-) TimerEvent: {}
+[24.257678] (-) TimerEvent: {}
+[24.359162] (-) TimerEvent: {}
+[24.461872] (-) TimerEvent: {}
+[24.565246] (-) TimerEvent: {}
+[24.672729] (-) TimerEvent: {}
+[24.774008] (-) TimerEvent: {}
+[24.941573] (-) TimerEvent: {}
+[25.042712] (-) TimerEvent: {}
+[25.172243] (-) TimerEvent: {}
+[25.285683] (-) TimerEvent: {}
+[25.393339] (-) TimerEvent: {}
+[25.394594] (fleet_interfaces) StdoutLine: {'line': b'[ 12%] Built target fleet_interfaces__rosidl_generator_c\n'}
+[25.444678] (fleet_interfaces) StdoutLine: {'line': b'[ 14%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[25.524325] (-) TimerEvent: {}
+[25.627010] (-) TimerEvent: {}
+[25.730743] (-) TimerEvent: {}
+[25.836945] (-) TimerEvent: {}
+[25.938987] (-) TimerEvent: {}
+[26.070473] (-) TimerEvent: {}
+[26.171807] (-) TimerEvent: {}
+[26.278984] (-) TimerEvent: {}
+[26.387941] (-) TimerEvent: {}
+[26.489633] (-) TimerEvent: {}
+[26.591890] (-) TimerEvent: {}
+[26.725550] (-) TimerEvent: {}
+[26.829649] (-) TimerEvent: {}
+[26.930787] (-) TimerEvent: {}
+[27.037165] (-) TimerEvent: {}
+[27.140650] (-) TimerEvent: {}
+[27.244243] (-) TimerEvent: {}
+[27.346577] (-) TimerEvent: {}
+[27.448694] (-) TimerEvent: {}
+[27.549603] (-) TimerEvent: {}
+[27.652953] (-) TimerEvent: {}
+[27.755607] (-) TimerEvent: {}
+[27.857418] (-) TimerEvent: {}
+[27.958264] (-) TimerEvent: {}
+[28.060791] (-) TimerEvent: {}
+[28.161675] (-) TimerEvent: {}
+[28.262539] (-) TimerEvent: {}
+[28.364237] (-) TimerEvent: {}
+[28.474614] (-) TimerEvent: {}
+[28.578106] (-) TimerEvent: {}
+[28.683536] (-) TimerEvent: {}
+[28.786987] (-) TimerEvent: {}
+[28.890306] (-) TimerEvent: {}
+[28.995291] (-) TimerEvent: {}
+[29.100478] (-) TimerEvent: {}
+[29.204762] (-) TimerEvent: {}
+[29.309112] (-) TimerEvent: {}
+[29.414060] (fleet_interfaces) StdoutLine: {'line': b'[ 16%] \x1b[32mBuilding CXX object CMakeFiles/fleet_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/fleet_interfaces/msg/detail/robot_status__type_support.cpp.o\x1b[0m\n'}
+[29.418605] (-) TimerEvent: {}
+[29.519414] (-) TimerEvent: {}
+[29.622199] (-) TimerEvent: {}
+[29.723817] (-) TimerEvent: {}
+[29.825848] (-) TimerEvent: {}
+[29.928376] (-) TimerEvent: {}
+[30.039868] (-) TimerEvent: {}
+[30.140728] (-) TimerEvent: {}
+[30.242174] (-) TimerEvent: {}
+[30.344973] (-) TimerEvent: {}
+[30.448069] (-) TimerEvent: {}
+[30.553612] (-) TimerEvent: {}
+[30.659657] (-) TimerEvent: {}
+[30.772248] (-) TimerEvent: {}
+[30.874193] (-) TimerEvent: {}
+[30.978092] (-) TimerEvent: {}
+[31.080223] (-) TimerEvent: {}
+[31.185621] (-) TimerEvent: {}
+[31.254973] (fleet_interfaces) StdoutLine: {'line': b'[ 18%] \x1b[32mBuilding CXX object CMakeFiles/fleet_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/fleet_interfaces/msg/detail/fleet_command__type_support.cpp.o\x1b[0m\n'}
+[31.286277] (-) TimerEvent: {}
+[31.387502] (-) TimerEvent: {}
+[31.489290] (-) TimerEvent: {}
+[31.591225] (-) TimerEvent: {}
+[31.692872] (-) TimerEvent: {}
+[31.797452] (-) TimerEvent: {}
+[32.131295] (-) TimerEvent: {}
+[32.233183] (-) TimerEvent: {}
+[32.340208] (-) TimerEvent: {}
+[32.442275] (-) TimerEvent: {}
+[32.547404] (-) TimerEvent: {}
+[32.654374] (-) TimerEvent: {}
+[32.757656] (-) TimerEvent: {}
+[32.859062] (-) TimerEvent: {}
+[32.960606] (-) TimerEvent: {}
+[33.062298] (-) TimerEvent: {}
+[33.164865] (-) TimerEvent: {}
+[33.270669] (-) TimerEvent: {}
+[33.373252] (-) TimerEvent: {}
+[33.474923] (-) TimerEvent: {}
+[33.579126] (-) TimerEvent: {}
+[33.673042] (fleet_interfaces) StdoutLine: {'line': b'[ 20%] \x1b[32mBuilding CXX object CMakeFiles/fleet_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/fleet_interfaces/srv/detail/assign_task__type_support.cpp.o\x1b[0m\n'}
+[33.679764] (-) TimerEvent: {}
+[34.237795] (-) TimerEvent: {}
+[34.339106] (-) TimerEvent: {}
+[34.441741] (-) TimerEvent: {}
+[34.546844] (-) TimerEvent: {}
+[34.650732] (-) TimerEvent: {}
+[34.752722] (-) TimerEvent: {}
+[34.855686] (-) TimerEvent: {}
+[34.956872] (-) TimerEvent: {}
+[35.059364] (-) TimerEvent: {}
+[35.162050] (-) TimerEvent: {}
+[35.264449] (-) TimerEvent: {}
+[35.366016] (-) TimerEvent: {}
+[35.467423] (-) TimerEvent: {}
+[35.574354] (-) TimerEvent: {}
+[35.677487] (-) TimerEvent: {}
+[35.780396] (-) TimerEvent: {}
+[35.882543] (-) TimerEvent: {}
+[35.983857] (-) TimerEvent: {}
+[36.085470] (-) TimerEvent: {}
+[36.187957] (-) TimerEvent: {}
+[36.289214] (fleet_interfaces) StdoutLine: {'line': b'[ 21%] \x1b[32mBuilding CXX object CMakeFiles/fleet_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/fleet_interfaces/srv/detail/get_fleet_status__type_support.cpp.o\x1b[0m\n'}
+[36.289544] (-) TimerEvent: {}
+[36.724738] (-) TimerEvent: {}
+[36.829596] (-) TimerEvent: {}
+[36.969929] (-) TimerEvent: {}
+[37.171001] (-) TimerEvent: {}
+[37.277945] (-) TimerEvent: {}
+[37.379436] (-) TimerEvent: {}
+[37.484428] (-) TimerEvent: {}
+[37.586801] (-) TimerEvent: {}
+[37.690395] (-) TimerEvent: {}
+[37.793895] (fleet_interfaces) StdoutLine: {'line': b'[ 23%] \x1b[32m\x1b[1mLinking CXX shared library libfleet_interfaces__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[37.795121] (-) TimerEvent: {}
+[37.897587] (-) TimerEvent: {}
+[37.999380] (-) TimerEvent: {}
+[38.120133] (-) TimerEvent: {}
+[38.221671] (-) TimerEvent: {}
+[38.323784] (-) TimerEvent: {}
+[38.424708] (-) TimerEvent: {}
+[38.526559] (-) TimerEvent: {}
+[38.627864] (-) TimerEvent: {}
+[38.729304] (-) TimerEvent: {}
+[38.830572] (-) TimerEvent: {}
+[38.931835] (-) TimerEvent: {}
+[39.038799] (-) TimerEvent: {}
+[39.141441] (-) TimerEvent: {}
+[39.245318] (-) TimerEvent: {}
+[39.346828] (-) TimerEvent: {}
+[39.393979] (fleet_interfaces) StdoutLine: {'line': b'[ 23%] Built target fleet_interfaces__rosidl_typesupport_introspection_cpp\n'}
+[39.447279] (-) TimerEvent: {}
+[39.464311] (fleet_interfaces) StdoutLine: {'line': b'[ 25%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[39.547905] (-) TimerEvent: {}
+[39.648897] (-) TimerEvent: {}
+[39.750016] (-) TimerEvent: {}
+[39.854002] (-) TimerEvent: {}
+[39.956554] (-) TimerEvent: {}
+[40.057872] (-) TimerEvent: {}
+[40.162465] (-) TimerEvent: {}
+[40.263912] (-) TimerEvent: {}
+[40.365504] (-) TimerEvent: {}
+[40.467265] (-) TimerEvent: {}
+[40.568728] (-) TimerEvent: {}
+[40.670307] (-) TimerEvent: {}
+[40.772364] (-) TimerEvent: {}
+[40.875168] (-) TimerEvent: {}
+[40.983630] (-) TimerEvent: {}
+[41.085926] (-) TimerEvent: {}
+[41.261435] (-) TimerEvent: {}
+[41.364919] (-) TimerEvent: {}
+[41.467515] (-) TimerEvent: {}
+[41.614410] (-) TimerEvent: {}
+[41.720355] (-) TimerEvent: {}
+[41.823721] (-) TimerEvent: {}
+[41.929984] (-) TimerEvent: {}
+[42.030730] (-) TimerEvent: {}
+[42.143054] (-) TimerEvent: {}
+[42.250817] (-) TimerEvent: {}
+[42.354610] (-) TimerEvent: {}
+[42.456357] (-) TimerEvent: {}
+[42.558651] (-) TimerEvent: {}
+[42.660961] (-) TimerEvent: {}
+[42.795488] (-) TimerEvent: {}
+[42.898802] (-) TimerEvent: {}
+[42.999754] (-) TimerEvent: {}
+[43.101659] (-) TimerEvent: {}
+[43.203921] (-) TimerEvent: {}
+[43.309826] (-) TimerEvent: {}
+[43.411705] (-) TimerEvent: {}
+[43.513504] (-) TimerEvent: {}
+[43.616795] (-) TimerEvent: {}
+[43.717626] (-) TimerEvent: {}
+[43.818730] (-) TimerEvent: {}
+[43.920092] (-) TimerEvent: {}
+[44.021830] (-) TimerEvent: {}
+[44.134242] (-) TimerEvent: {}
+[44.236368] (-) TimerEvent: {}
+[44.343442] (-) TimerEvent: {}
+[44.449782] (-) TimerEvent: {}
+[44.552787] (-) TimerEvent: {}
+[44.655275] (-) TimerEvent: {}
+[44.764867] (-) TimerEvent: {}
+[44.867181] (-) TimerEvent: {}
+[44.971364] (-) TimerEvent: {}
+[45.075355] (-) TimerEvent: {}
+[45.187396] (-) TimerEvent: {}
+[45.291994] (-) TimerEvent: {}
+[45.405858] (-) TimerEvent: {}
+[45.516850] (-) TimerEvent: {}
+[45.619397] (-) TimerEvent: {}
+[45.724296] (-) TimerEvent: {}
+[45.834453] (-) TimerEvent: {}
+[45.936481] (-) TimerEvent: {}
+[46.046800] (-) TimerEvent: {}
+[46.160414] (-) TimerEvent: {}
+[46.261992] (-) TimerEvent: {}
+[46.378326] (-) TimerEvent: {}
+[46.482801] (-) TimerEvent: {}
+[46.586459] (-) TimerEvent: {}
+[46.689766] (-) TimerEvent: {}
+[46.790947] (-) TimerEvent: {}
+[46.901154] (-) TimerEvent: {}
+[47.002427] (-) TimerEvent: {}
+[47.119966] (-) TimerEvent: {}
+[47.224298] (-) TimerEvent: {}
+[47.326766] (-) TimerEvent: {}
+[47.392909] (fleet_interfaces) StdoutLine: {'line': b'[ 27%] \x1b[32mBuilding CXX object CMakeFiles/fleet_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/fleet_interfaces/msg/detail/robot_status__type_support_c.cpp.o\x1b[0m\n'}
+[47.430088] (-) TimerEvent: {}
+[47.551225] (-) TimerEvent: {}
+[47.743386] (-) TimerEvent: {}
+[47.848694] (-) TimerEvent: {}
+[48.229651] (-) TimerEvent: {}
+[48.553030] (-) TimerEvent: {}
+[48.667645] (-) TimerEvent: {}
+[48.771261] (-) TimerEvent: {}
+[49.095043] (-) TimerEvent: {}
+[49.208140] (-) TimerEvent: {}
+[49.320103] (-) TimerEvent: {}
+[49.422041] (-) TimerEvent: {}
+[49.522995] (-) TimerEvent: {}
+[49.634018] (-) TimerEvent: {}
+[49.755079] (-) TimerEvent: {}
+[49.858072] (-) TimerEvent: {}
+[49.964287] (-) TimerEvent: {}
+[50.069106] (-) TimerEvent: {}
+[50.172736] (-) TimerEvent: {}
+[50.284700] (-) TimerEvent: {}
+[50.385812] (-) TimerEvent: {}
+[50.488620] (-) TimerEvent: {}
+[50.589842] (-) TimerEvent: {}
+[50.598631] (fleet_interfaces) StdoutLine: {'line': b'[ 29%] \x1b[32mBuilding CXX object CMakeFiles/fleet_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/fleet_interfaces/msg/detail/fleet_command__type_support_c.cpp.o\x1b[0m\n'}
+[50.691111] (-) TimerEvent: {}
+[50.795157] (-) TimerEvent: {}
+[50.898296] (-) TimerEvent: {}
+[51.003699] (-) TimerEvent: {}
+[51.105199] (-) TimerEvent: {}
+[51.211329] (-) TimerEvent: {}
+[51.312788] (-) TimerEvent: {}
+[51.420151] (-) TimerEvent: {}
+[51.561209] (-) TimerEvent: {}
+[51.705167] (-) TimerEvent: {}
+[51.830622] (-) TimerEvent: {}
+[51.937837] (-) TimerEvent: {}
+[52.040313] (-) TimerEvent: {}
+[52.729322] (-) TimerEvent: {}
+[52.833863] (-) TimerEvent: {}
+[52.940772] (-) TimerEvent: {}
+[53.042469] (-) TimerEvent: {}
+[53.146024] (-) TimerEvent: {}
+[53.249283] (-) TimerEvent: {}
+[53.319713] (fleet_interfaces) StdoutLine: {'line': b'[ 30%] \x1b[32mBuilding CXX object CMakeFiles/fleet_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/fleet_interfaces/srv/detail/assign_task__type_support_c.cpp.o\x1b[0m\n'}
+[53.349796] (-) TimerEvent: {}
+[53.454446] (-) TimerEvent: {}
+[53.555482] (-) TimerEvent: {}
+[53.661382] (-) TimerEvent: {}
+[53.764907] (-) TimerEvent: {}
+[53.867023] (-) TimerEvent: {}
+[53.971024] (-) TimerEvent: {}
+[54.078652] (-) TimerEvent: {}
+[54.179919] (-) TimerEvent: {}
+[54.283197] (-) TimerEvent: {}
+[54.385724] (-) TimerEvent: {}
+[54.488687] (-) TimerEvent: {}
+[54.589892] (-) TimerEvent: {}
+[54.691161] (-) TimerEvent: {}
+[54.802271] (-) TimerEvent: {}
+[54.935258] (-) TimerEvent: {}
+[55.053153] (-) TimerEvent: {}
+[55.154952] (-) TimerEvent: {}
+[55.258797] (-) TimerEvent: {}
+[55.360422] (-) TimerEvent: {}
+[55.462289] (-) TimerEvent: {}
+[55.563617] (-) TimerEvent: {}
+[55.732387] (-) TimerEvent: {}
+[55.884022] (-) TimerEvent: {}
+[55.987911] (-) TimerEvent: {}
+[56.090794] (-) TimerEvent: {}
+[56.196386] (-) TimerEvent: {}
+[56.298879] (-) TimerEvent: {}
+[56.400036] (-) TimerEvent: {}
+[56.501669] (-) TimerEvent: {}
+[56.610151] (-) TimerEvent: {}
+[56.714035] (-) TimerEvent: {}
+[56.822663] (-) TimerEvent: {}
+[56.925362] (-) TimerEvent: {}
+[57.041064] (fleet_interfaces) StdoutLine: {'line': b'[ 32%] \x1b[32mBuilding CXX object CMakeFiles/fleet_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/fleet_interfaces/srv/detail/get_fleet_status__type_support_c.cpp.o\x1b[0m\n'}
+[57.041982] (-) TimerEvent: {}
+[57.145061] (-) TimerEvent: {}
+[57.251233] (-) TimerEvent: {}
+[57.357935] (-) TimerEvent: {}
+[57.462356] (-) TimerEvent: {}
+[57.567793] (-) TimerEvent: {}
+[57.684658] (-) TimerEvent: {}
+[57.787793] (-) TimerEvent: {}
+[57.888629] (-) TimerEvent: {}
+[57.989968] (-) TimerEvent: {}
+[58.091923] (-) TimerEvent: {}
+[58.199680] (-) TimerEvent: {}
+[58.318806] (-) TimerEvent: {}
+[58.428807] (-) TimerEvent: {}
+[58.538854] (-) TimerEvent: {}
+[58.643756] (-) TimerEvent: {}
+[58.746587] (-) TimerEvent: {}
+[58.849068] (-) TimerEvent: {}
+[58.953178] (-) TimerEvent: {}
+[59.055799] (-) TimerEvent: {}
+[59.158036] (-) TimerEvent: {}
+[59.269411] (-) TimerEvent: {}
+[59.383601] (-) TimerEvent: {}
+[59.484710] (-) TimerEvent: {}
+[59.586268] (-) TimerEvent: {}
+[59.687756] (-) TimerEvent: {}
+[59.788522] (-) TimerEvent: {}
+[59.889236] (-) TimerEvent: {}
+[59.990806] (-) TimerEvent: {}
+[60.098195] (-) TimerEvent: {}
+[60.201623] (-) TimerEvent: {}
+[60.308125] (-) TimerEvent: {}
+[60.418575] (-) TimerEvent: {}
+[60.489157] (fleet_interfaces) StdoutLine: {'line': b'[ 34%] \x1b[32m\x1b[1mLinking CXX shared library libfleet_interfaces__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[60.519395] (-) TimerEvent: {}
+[60.624170] (-) TimerEvent: {}
+[60.728841] (-) TimerEvent: {}
+[60.834171] (-) TimerEvent: {}
+[60.940794] (-) TimerEvent: {}
+[61.044079] (-) TimerEvent: {}
+[61.151328] (-) TimerEvent: {}
+[61.253803] (-) TimerEvent: {}
+[61.360390] (-) TimerEvent: {}
+[61.465945] (-) TimerEvent: {}
+[61.578175] (-) TimerEvent: {}
+[61.682355] (-) TimerEvent: {}
+[61.999706] (-) TimerEvent: {}
+[62.102916] (-) TimerEvent: {}
+[62.204263] (-) TimerEvent: {}
+[62.430722] (-) TimerEvent: {}
+[62.533931] (-) TimerEvent: {}
+[62.639704] (-) TimerEvent: {}
+[62.765918] (-) TimerEvent: {}
+[62.871877] (-) TimerEvent: {}
+[62.975320] (-) TimerEvent: {}
+[63.085318] (-) TimerEvent: {}
+[63.192450] (-) TimerEvent: {}
+[63.202374] (fleet_interfaces) StdoutLine: {'line': b'[ 34%] Built target fleet_interfaces__rosidl_typesupport_fastrtps_c\n'}
+[63.292953] (-) TimerEvent: {}
+[63.396192] (-) TimerEvent: {}
+[63.508995] (-) TimerEvent: {}
+[63.625761] (-) TimerEvent: {}
+[63.635270] (fleet_interfaces) StdoutLine: {'line': b'[ 36%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[63.727644] (-) TimerEvent: {}
+[63.828972] (-) TimerEvent: {}
+[63.934876] (-) TimerEvent: {}
+[64.036612] (-) TimerEvent: {}
+[64.150817] (-) TimerEvent: {}
+[64.253867] (-) TimerEvent: {}
+[64.354975] (-) TimerEvent: {}
+[64.456973] (-) TimerEvent: {}
+[64.563626] (-) TimerEvent: {}
+[64.665015] (-) TimerEvent: {}
+[64.768095] (-) TimerEvent: {}
+[64.869471] (-) TimerEvent: {}
+[64.973338] (-) TimerEvent: {}
+[65.074214] (-) TimerEvent: {}
+[65.179149] (-) TimerEvent: {}
+[65.317375] (-) TimerEvent: {}
+[65.434038] (-) TimerEvent: {}
+[65.599998] (-) TimerEvent: {}
+[65.759900] (-) TimerEvent: {}
+[66.259235] (-) TimerEvent: {}
+[66.366385] (-) TimerEvent: {}
+[66.762609] (-) TimerEvent: {}
+[66.886357] (-) TimerEvent: {}
+[66.991849] (-) TimerEvent: {}
+[67.094087] (-) TimerEvent: {}
+[67.199606] (-) TimerEvent: {}
+[67.307993] (-) TimerEvent: {}
+[67.429872] (-) TimerEvent: {}
+[67.534208] (-) TimerEvent: {}
+[67.636003] (-) TimerEvent: {}
+[67.738776] (-) TimerEvent: {}
+[67.840918] (-) TimerEvent: {}
+[67.954982] (-) TimerEvent: {}
+[68.056246] (-) TimerEvent: {}
+[68.162243] (-) TimerEvent: {}
+[68.264758] (-) TimerEvent: {}
+[68.371692] (-) TimerEvent: {}
+[68.484001] (-) TimerEvent: {}
+[68.589433] (-) TimerEvent: {}
+[68.692151] (-) TimerEvent: {}
+[68.794311] (-) TimerEvent: {}
+[68.900645] (-) TimerEvent: {}
+[69.030936] (-) TimerEvent: {}
+[69.131855] (-) TimerEvent: {}
+[69.232445] (-) TimerEvent: {}
+[69.333981] (-) TimerEvent: {}
+[69.435692] (-) TimerEvent: {}
+[69.539465] (-) TimerEvent: {}
+[69.643044] (-) TimerEvent: {}
+[69.749472] (-) TimerEvent: {}
+[69.853316] (-) TimerEvent: {}
+[69.963758] (-) TimerEvent: {}
+[70.090528] (-) TimerEvent: {}
+[70.194646] (-) TimerEvent: {}
+[70.297915] (-) TimerEvent: {}
+[70.399645] (-) TimerEvent: {}
+[70.528231] (-) TimerEvent: {}
+[70.630153] (-) TimerEvent: {}
+[70.731149] (-) TimerEvent: {}
+[70.833759] (-) TimerEvent: {}
+[70.934613] (-) TimerEvent: {}
+[71.036092] (-) TimerEvent: {}
+[71.144629] (-) TimerEvent: {}
+[71.249945] (-) TimerEvent: {}
+[71.359850] (fleet_interfaces) StdoutLine: {'line': b'[ 38%] \x1b[32mBuilding C object CMakeFiles/fleet_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/fleet_interfaces/msg/detail/robot_status__type_support.c.o\x1b[0m\n'}
+[71.360608] (-) TimerEvent: {}
+[71.463870] (-) TimerEvent: {}
+[71.564983] (-) TimerEvent: {}
+[71.667730] (-) TimerEvent: {}
+[71.769440] (-) TimerEvent: {}
+[71.871791] (-) TimerEvent: {}
+[71.973468] (-) TimerEvent: {}
+[72.083516] (-) TimerEvent: {}
+[72.185784] (-) TimerEvent: {}
+[72.289877] (-) TimerEvent: {}
+[72.391960] (-) TimerEvent: {}
+[72.498467] (-) TimerEvent: {}
+[72.603719] (-) TimerEvent: {}
+[72.709535] (-) TimerEvent: {}
+[72.821753] (-) TimerEvent: {}
+[72.931543] (-) TimerEvent: {}
+[73.033806] (-) TimerEvent: {}
+[73.137524] (-) TimerEvent: {}
+[73.240968] (-) TimerEvent: {}
+[73.349799] (-) TimerEvent: {}
+[73.459616] (-) TimerEvent: {}
+[73.570704] (-) TimerEvent: {}
+[73.671910] (fleet_interfaces) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding C object CMakeFiles/fleet_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/fleet_interfaces/msg/detail/fleet_command__type_support.c.o\x1b[0m\n'}
+[73.672857] (-) TimerEvent: {}
+[73.788085] (-) TimerEvent: {}
+[73.903113] (-) TimerEvent: {}
+[74.028108] (-) TimerEvent: {}
+[74.130321] (-) TimerEvent: {}
+[74.234864] (-) TimerEvent: {}
+[74.462266] (-) TimerEvent: {}
+[74.564082] (-) TimerEvent: {}
+[74.668643] (-) TimerEvent: {}
+[74.771360] (-) TimerEvent: {}
+[74.872842] (-) TimerEvent: {}
+[74.973919] (-) TimerEvent: {}
+[75.075502] (-) TimerEvent: {}
+[75.175646] (fleet_interfaces) StdoutLine: {'line': b'[ 41%] \x1b[32mBuilding C object CMakeFiles/fleet_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/fleet_interfaces/srv/detail/assign_task__type_support.c.o\x1b[0m\n'}
+[75.186650] (-) TimerEvent: {}
+[75.291245] (-) TimerEvent: {}
+[75.394821] (-) TimerEvent: {}
+[75.528986] (-) TimerEvent: {}
+[75.654594] (-) TimerEvent: {}
+[75.755145] (-) TimerEvent: {}
+[75.858771] (-) TimerEvent: {}
+[75.965352] (-) TimerEvent: {}
+[76.068017] (-) TimerEvent: {}
+[76.171866] (-) TimerEvent: {}
+[76.273961] (-) TimerEvent: {}
+[76.383073] (-) TimerEvent: {}
+[76.485033] (-) TimerEvent: {}
+[76.589651] (-) TimerEvent: {}
+[76.694966] (-) TimerEvent: {}
+[76.806337] (-) TimerEvent: {}
+[76.918193] (-) TimerEvent: {}
+[77.020635] (-) TimerEvent: {}
+[77.123732] (-) TimerEvent: {}
+[77.133107] (fleet_interfaces) StdoutLine: {'line': b'[ 43%] \x1b[32mBuilding C object CMakeFiles/fleet_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/fleet_interfaces/srv/detail/get_fleet_status__type_support.c.o\x1b[0m\n'}
+[77.223987] (-) TimerEvent: {}
+[77.328283] (-) TimerEvent: {}
+[77.429234] (-) TimerEvent: {}
+[77.541577] (-) TimerEvent: {}
+[77.642393] (-) TimerEvent: {}
+[77.760428] (-) TimerEvent: {}
+[77.863423] (-) TimerEvent: {}
+[77.967771] (-) TimerEvent: {}
+[78.068876] (-) TimerEvent: {}
+[78.171972] (-) TimerEvent: {}
+[78.292475] (-) TimerEvent: {}
+[78.395078] (-) TimerEvent: {}
+[78.499130] (-) TimerEvent: {}
+[78.602596] (-) TimerEvent: {}
+[78.717633] (-) TimerEvent: {}
+[78.818209] (-) TimerEvent: {}
+[78.929190] (-) TimerEvent: {}
+[79.031088] (-) TimerEvent: {}
+[79.134817] (-) TimerEvent: {}
+[79.238050] (-) TimerEvent: {}
+[79.349941] (fleet_interfaces) StdoutLine: {'line': b'[ 45%] \x1b[32m\x1b[1mLinking C shared library libfleet_interfaces__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[79.351079] (-) TimerEvent: {}
+[79.452214] (-) TimerEvent: {}
+[79.553009] (-) TimerEvent: {}
+[79.656325] (-) TimerEvent: {}
+[79.758086] (-) TimerEvent: {}
+[79.859173] (-) TimerEvent: {}
+[79.981744] (-) TimerEvent: {}
+[80.083335] (-) TimerEvent: {}
+[80.188088] (-) TimerEvent: {}
+[80.289260] (-) TimerEvent: {}
+[80.390860] (-) TimerEvent: {}
+[80.496154] (-) TimerEvent: {}
+[80.601128] (-) TimerEvent: {}
+[80.703777] (-) TimerEvent: {}
+[80.804285] (-) TimerEvent: {}
+[80.833015] (fleet_interfaces) StdoutLine: {'line': b'[ 45%] Built target fleet_interfaces__rosidl_typesupport_introspection_c\n'}
+[80.906118] (-) TimerEvent: {}
+[81.015843] (-) TimerEvent: {}
+[81.117960] (-) TimerEvent: {}
+[81.226328] (-) TimerEvent: {}
+[81.268630] (fleet_interfaces) StdoutLine: {'line': b'[ 47%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[81.473806] (-) TimerEvent: {}
+[81.656972] (-) TimerEvent: {}
+[81.764859] (-) TimerEvent: {}
+[82.151798] (-) TimerEvent: {}
+[82.257886] (-) TimerEvent: {}
+[82.362644] (-) TimerEvent: {}
+[82.471456] (-) TimerEvent: {}
+[82.584492] (-) TimerEvent: {}
+[82.712647] (-) TimerEvent: {}
+[82.819422] (-) TimerEvent: {}
+[82.920972] (-) TimerEvent: {}
+[83.023730] (-) TimerEvent: {}
+[83.129804] (-) TimerEvent: {}
+[83.232324] (-) TimerEvent: {}
+[83.780040] (-) TimerEvent: {}
+[84.272959] (-) TimerEvent: {}
+[84.584139] (-) TimerEvent: {}
+[84.694117] (-) TimerEvent: {}
+[84.796297] (-) TimerEvent: {}
+[84.898823] (-) TimerEvent: {}
+[85.002272] (-) TimerEvent: {}
+[85.104146] (-) TimerEvent: {}
+[85.205576] (-) TimerEvent: {}
+[85.322821] (-) TimerEvent: {}
+[85.427577] (-) TimerEvent: {}
+[85.530118] (-) TimerEvent: {}
+[85.653660] (-) TimerEvent: {}
+[85.754321] (-) TimerEvent: {}
+[85.856232] (-) TimerEvent: {}
+[85.959145] (-) TimerEvent: {}
+[86.065554] (-) TimerEvent: {}
+[86.172117] (-) TimerEvent: {}
+[86.282630] (-) TimerEvent: {}
+[86.383769] (-) TimerEvent: {}
+[86.486854] (-) TimerEvent: {}
+[86.592529] (-) TimerEvent: {}
+[86.696741] (-) TimerEvent: {}
+[86.737910] (fleet_interfaces) StdoutLine: {'line': b'[ 49%] \x1b[32mBuilding CXX object CMakeFiles/fleet_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/fleet_interfaces/msg/robot_status__type_support.cpp.o\x1b[0m\n'}
+[86.797891] (-) TimerEvent: {}
+[86.899199] (-) TimerEvent: {}
+[87.002783] (-) TimerEvent: {}
+[87.031942] (fleet_interfaces) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/fleet_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/fleet_interfaces/msg/fleet_command__type_support.cpp.o\x1b[0m\n'}
+[87.103426] (-) TimerEvent: {}
+[87.206291] (-) TimerEvent: {}
+[87.306991] (-) TimerEvent: {}
+[87.357859] (fleet_interfaces) StdoutLine: {'line': b'[ 52%] \x1b[32mBuilding CXX object CMakeFiles/fleet_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/fleet_interfaces/srv/assign_task__type_support.cpp.o\x1b[0m\n'}
+[87.408464] (-) TimerEvent: {}
+[87.517644] (-) TimerEvent: {}
+[87.640246] (-) TimerEvent: {}
+[87.742526] (-) TimerEvent: {}
+[87.850050] (-) TimerEvent: {}
+[87.955009] (-) TimerEvent: {}
+[88.065460] (-) TimerEvent: {}
+[88.169944] (-) TimerEvent: {}
+[88.271956] (-) TimerEvent: {}
+[88.381419] (-) TimerEvent: {}
+[88.482107] (-) TimerEvent: {}
+[88.585468] (-) TimerEvent: {}
+[88.689310] (-) TimerEvent: {}
+[88.797244] (-) TimerEvent: {}
+[88.835853] (fleet_interfaces) StdoutLine: {'line': b'[ 54%] \x1b[32mBuilding CXX object CMakeFiles/fleet_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/fleet_interfaces/srv/get_fleet_status__type_support.cpp.o\x1b[0m\n'}
+[88.901795] (-) TimerEvent: {}
+[89.016342] (-) TimerEvent: {}
+[89.124747] (-) TimerEvent: {}
+[89.231646] (-) TimerEvent: {}
+[89.236976] (fleet_interfaces) StdoutLine: {'line': b'[ 56%] \x1b[32m\x1b[1mLinking CXX shared library libfleet_interfaces__rosidl_typesupport_c.so\x1b[0m\n'}
+[89.333307] (-) TimerEvent: {}
+[89.434782] (-) TimerEvent: {}
+[89.536090] (-) TimerEvent: {}
+[89.639543] (-) TimerEvent: {}
+[89.742848] (-) TimerEvent: {}
+[89.857716] (-) TimerEvent: {}
+[89.959243] (-) TimerEvent: {}
+[90.064065] (-) TimerEvent: {}
+[90.167505] (-) TimerEvent: {}
+[90.272065] (-) TimerEvent: {}
+[90.374372] (-) TimerEvent: {}
+[90.479662] (-) TimerEvent: {}
+[90.583981] (-) TimerEvent: {}
+[90.686935] (-) TimerEvent: {}
+[90.790973] (-) TimerEvent: {}
+[90.897078] (-) TimerEvent: {}
+[91.121370] (-) TimerEvent: {}
+[91.222544] (-) TimerEvent: {}
+[91.323175] (-) TimerEvent: {}
+[91.425276] (-) TimerEvent: {}
+[91.527887] (-) TimerEvent: {}
+[91.547787] (fleet_interfaces) StdoutLine: {'line': b'[ 56%] Built target fleet_interfaces__rosidl_typesupport_c\n'}
+[91.628903] (fleet_interfaces) StdoutLine: {'line': b'[ 58%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[91.629364] (-) TimerEvent: {}
+[91.732532] (-) TimerEvent: {}
+[91.978752] (-) TimerEvent: {}
+[92.275027] (-) TimerEvent: {}
+[92.379580] (-) TimerEvent: {}
+[92.489934] (-) TimerEvent: {}
+[92.593121] (-) TimerEvent: {}
+[92.698447] (-) TimerEvent: {}
+[92.799146] (-) TimerEvent: {}
+[92.903053] (-) TimerEvent: {}
+[93.018190] (-) TimerEvent: {}
+[93.122727] (-) TimerEvent: {}
+[93.223408] (-) TimerEvent: {}
+[93.328898] (-) TimerEvent: {}
+[93.437731] (-) TimerEvent: {}
+[93.553040] (-) TimerEvent: {}
+[93.655312] (-) TimerEvent: {}
+[93.761077] (-) TimerEvent: {}
+[93.879812] (-) TimerEvent: {}
+[93.987076] (-) TimerEvent: {}
+[94.089316] (-) TimerEvent: {}
+[94.193247] (-) TimerEvent: {}
+[94.299677] (-) TimerEvent: {}
+[94.402302] (-) TimerEvent: {}
+[94.521753] (-) TimerEvent: {}
+[94.637870] (-) TimerEvent: {}
+[94.749993] (-) TimerEvent: {}
+[94.851344] (-) TimerEvent: {}
+[94.953806] (-) TimerEvent: {}
+[95.056901] (-) TimerEvent: {}
+[95.185255] (-) TimerEvent: {}
+[95.289922] (-) TimerEvent: {}
+[95.401189] (-) TimerEvent: {}
+[95.509750] (-) TimerEvent: {}
+[95.613755] (-) TimerEvent: {}
+[95.722894] (-) TimerEvent: {}
+[95.829636] (-) TimerEvent: {}
+[95.931731] (-) TimerEvent: {}
+[96.032777] (-) TimerEvent: {}
+[96.134425] (-) TimerEvent: {}
+[96.239734] (-) TimerEvent: {}
+[96.345224] (-) TimerEvent: {}
+[96.451111] (-) TimerEvent: {}
+[96.552627] (-) TimerEvent: {}
+[96.655122] (-) TimerEvent: {}
+[96.758392] (-) TimerEvent: {}
+[96.885637] (-) TimerEvent: {}
+[97.215125] (-) TimerEvent: {}
+[97.322712] (-) TimerEvent: {}
+[97.424249] (-) TimerEvent: {}
+[97.527940] (-) TimerEvent: {}
+[97.637318] (-) TimerEvent: {}
+[97.742480] (-) TimerEvent: {}
+[97.847026] (-) TimerEvent: {}
+[97.954601] (-) TimerEvent: {}
+[98.094921] (-) TimerEvent: {}
+[98.196385] (-) TimerEvent: {}
+[98.300177] (-) TimerEvent: {}
+[98.405428] (-) TimerEvent: {}
+[98.513872] (-) TimerEvent: {}
+[98.618174] (-) TimerEvent: {}
+[98.722348] (-) TimerEvent: {}
+[98.825024] (-) TimerEvent: {}
+[98.934441] (-) TimerEvent: {}
+[99.048607] (-) TimerEvent: {}
+[99.158001] (-) TimerEvent: {}
+[99.259212] (-) TimerEvent: {}
+[99.388489] (-) TimerEvent: {}
+[99.491048] (-) TimerEvent: {}
+[99.620092] (-) TimerEvent: {}
+[99.726947] (-) TimerEvent: {}
+[99.829123] (-) TimerEvent: {}
+[99.932400] (-) TimerEvent: {}
+[100.034744] (-) TimerEvent: {}
+[100.151742] (-) TimerEvent: {}
+[100.217900] (fleet_interfaces) StdoutLine: {'line': b'[ 60%] \x1b[32mBuilding CXX object CMakeFiles/fleet_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/fleet_interfaces/msg/detail/dds_fastrtps/robot_status__type_support.cpp.o\x1b[0m\n'}
+[100.254257] (-) TimerEvent: {}
+[100.357959] (-) TimerEvent: {}
+[100.460919] (-) TimerEvent: {}
+[100.562944] (-) TimerEvent: {}
+[100.667135] (-) TimerEvent: {}
+[100.775782] (-) TimerEvent: {}
+[100.877682] (-) TimerEvent: {}
+[100.983053] (-) TimerEvent: {}
+[101.085801] (-) TimerEvent: {}
+[101.192736] (-) TimerEvent: {}
+[101.299204] (-) TimerEvent: {}
+[101.413802] (-) TimerEvent: {}
+[101.518344] (-) TimerEvent: {}
+[101.623153] (-) TimerEvent: {}
+[101.733739] (-) TimerEvent: {}
+[101.834909] (-) TimerEvent: {}
+[101.937402] (-) TimerEvent: {}
+[102.041773] (-) TimerEvent: {}
+[102.144558] (-) TimerEvent: {}
+[102.248644] (-) TimerEvent: {}
+[102.353408] (-) TimerEvent: {}
+[102.464016] (-) TimerEvent: {}
+[102.568249] (-) TimerEvent: {}
+[102.683065] (-) TimerEvent: {}
+[102.784947] (-) TimerEvent: {}
+[102.889308] (-) TimerEvent: {}
+[103.009395] (-) TimerEvent: {}
+[103.125172] (-) TimerEvent: {}
+[103.226083] (-) TimerEvent: {}
+[103.332304] (-) TimerEvent: {}
+[103.434642] (-) TimerEvent: {}
+[103.545707] (-) TimerEvent: {}
+[103.652652] (-) TimerEvent: {}
+[103.755027] (-) TimerEvent: {}
+[103.883548] (-) TimerEvent: {}
+[103.993067] (-) TimerEvent: {}
+[104.097916] (-) TimerEvent: {}
+[104.199255] (-) TimerEvent: {}
+[104.309885] (-) TimerEvent: {}
+[104.412904] (-) TimerEvent: {}
+[104.514606] (-) TimerEvent: {}
+[104.624665] (-) TimerEvent: {}
+[104.727286] (-) TimerEvent: {}
+[104.830206] (-) TimerEvent: {}
+[104.934816] (-) TimerEvent: {}
+[105.036321] (-) TimerEvent: {}
+[105.155556] (-) TimerEvent: {}
+[105.259339] (-) TimerEvent: {}
+[105.363754] (-) TimerEvent: {}
+[105.387400] (fleet_interfaces) StdoutLine: {'line': b'[ 61%] \x1b[32mBuilding CXX object CMakeFiles/fleet_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/fleet_interfaces/srv/detail/dds_fastrtps/assign_task__type_support.cpp.o\x1b[0m\n'}
+[105.464731] (-) TimerEvent: {}
+[105.569050] (-) TimerEvent: {}
+[105.685664] (-) TimerEvent: {}
+[105.796279] (-) TimerEvent: {}
+[105.898810] (-) TimerEvent: {}
+[106.001683] (-) TimerEvent: {}
+[106.104884] (-) TimerEvent: {}
+[106.218960] (-) TimerEvent: {}
+[106.320199] (-) TimerEvent: {}
+[106.425966] (-) TimerEvent: {}
+[106.528093] (-) TimerEvent: {}
+[106.632386] (-) TimerEvent: {}
+[106.738818] (-) TimerEvent: {}
+[106.844729] (-) TimerEvent: {}
+[106.950895] (-) TimerEvent: {}
+[107.052964] (-) TimerEvent: {}
+[107.154863] (-) TimerEvent: {}
+[107.256696] (-) TimerEvent: {}
+[107.358383] (-) TimerEvent: {}
+[107.463339] (-) TimerEvent: {}
+[107.564919] (-) TimerEvent: {}
+[107.671587] (-) TimerEvent: {}
+[107.775993] (-) TimerEvent: {}
+[107.884236] (-) TimerEvent: {}
+[107.985082] (-) TimerEvent: {}
+[108.089860] (-) TimerEvent: {}
+[108.197854] (-) TimerEvent: {}
+[108.300819] (-) TimerEvent: {}
+[108.408896] (-) TimerEvent: {}
+[108.510195] (-) TimerEvent: {}
+[108.613071] (-) TimerEvent: {}
+[108.716870] (-) TimerEvent: {}
+[108.821410] (-) TimerEvent: {}
+[108.924058] (-) TimerEvent: {}
+[109.027375] (-) TimerEvent: {}
+[109.135930] (-) TimerEvent: {}
+[109.163940] (fleet_interfaces) StdoutLine: {'line': b'[ 63%] \x1b[32mBuilding CXX object CMakeFiles/fleet_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/fleet_interfaces/srv/detail/dds_fastrtps/get_fleet_status__type_support.cpp.o\x1b[0m\n'}
+[109.236993] (-) TimerEvent: {}
+[109.342093] (-) TimerEvent: {}
+[109.443017] (-) TimerEvent: {}
+[109.553121] (-) TimerEvent: {}
+[109.699087] (-) TimerEvent: {}
+[109.803976] (-) TimerEvent: {}
+[109.907771] (-) TimerEvent: {}
+[110.010244] (-) TimerEvent: {}
+[110.112819] (-) TimerEvent: {}
+[110.216936] (-) TimerEvent: {}
+[110.320056] (-) TimerEvent: {}
+[110.426931] (-) TimerEvent: {}
+[110.527999] (-) TimerEvent: {}
+[110.636433] (-) TimerEvent: {}
+[110.742806] (-) TimerEvent: {}
+[110.845611] (-) TimerEvent: {}
+[110.949281] (-) TimerEvent: {}
+[111.052998] (-) TimerEvent: {}
+[111.154082] (-) TimerEvent: {}
+[111.264278] (-) TimerEvent: {}
+[111.365098] (-) TimerEvent: {}
+[111.466160] (-) TimerEvent: {}
+[111.573752] (-) TimerEvent: {}
+[111.675773] (-) TimerEvent: {}
+[111.777708] (-) TimerEvent: {}
+[111.883798] (-) TimerEvent: {}
+[111.985162] (-) TimerEvent: {}
+[112.093866] (-) TimerEvent: {}
+[112.198037] (-) TimerEvent: {}
+[112.302282] (-) TimerEvent: {}
+[112.434508] (-) TimerEvent: {}
+[112.703982] (-) TimerEvent: {}
+[112.805335] (-) TimerEvent: {}
+[112.908089] (-) TimerEvent: {}
+[113.011631] (-) TimerEvent: {}
+[113.117879] (-) TimerEvent: {}
+[113.219619] (-) TimerEvent: {}
+[113.322772] (-) TimerEvent: {}
+[113.431444] (-) TimerEvent: {}
+[113.535325] (-) TimerEvent: {}
+[113.638062] (-) TimerEvent: {}
+[113.738818] (-) TimerEvent: {}
+[113.841288] (-) TimerEvent: {}
+[113.941898] (-) TimerEvent: {}
+[113.948266] (fleet_interfaces) StdoutLine: {'line': b'[ 65%] \x1b[32mBuilding CXX object CMakeFiles/fleet_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/fleet_interfaces/msg/detail/dds_fastrtps/fleet_command__type_support.cpp.o\x1b[0m\n'}
+[114.044711] (-) TimerEvent: {}
+[114.146048] (-) TimerEvent: {}
+[114.247733] (-) TimerEvent: {}
+[114.353626] (-) TimerEvent: {}
+[114.466775] (-) TimerEvent: {}
+[114.567637] (-) TimerEvent: {}
+[114.671254] (-) TimerEvent: {}
+[114.774117] (-) TimerEvent: {}
+[114.885092] (-) TimerEvent: {}
+[114.988281] (-) TimerEvent: {}
+[115.096605] (-) TimerEvent: {}
+[115.201888] (-) TimerEvent: {}
+[115.304583] (-) TimerEvent: {}
+[115.406350] (-) TimerEvent: {}
+[115.508907] (-) TimerEvent: {}
+[115.616565] (-) TimerEvent: {}
+[115.719502] (-) TimerEvent: {}
+[115.826321] (-) TimerEvent: {}
+[115.936220] (-) TimerEvent: {}
+[116.037624] (-) TimerEvent: {}
+[116.138744] (-) TimerEvent: {}
+[116.240462] (-) TimerEvent: {}
+[116.343205] (-) TimerEvent: {}
+[116.444653] (-) TimerEvent: {}
+[116.552279] (-) TimerEvent: {}
+[116.653854] (-) TimerEvent: {}
+[116.755821] (-) TimerEvent: {}
+[116.867591] (-) TimerEvent: {}
+[116.974266] (-) TimerEvent: {}
+[117.081599] (-) TimerEvent: {}
+[117.185965] (-) TimerEvent: {}
+[117.288868] (-) TimerEvent: {}
+[117.395943] (-) TimerEvent: {}
+[117.498269] (-) TimerEvent: {}
+[117.603176] (-) TimerEvent: {}
+[117.709562] (-) TimerEvent: {}
+[117.813277] (-) TimerEvent: {}
+[117.915837] (-) TimerEvent: {}
+[118.018753] (-) TimerEvent: {}
+[118.087000] (fleet_interfaces) StdoutLine: {'line': b'[ 67%] \x1b[32m\x1b[1mLinking CXX shared library libfleet_interfaces__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[118.131076] (-) TimerEvent: {}
+[118.273178] (-) TimerEvent: {}
+[118.410943] (-) TimerEvent: {}
+[118.517392] (-) TimerEvent: {}
+[118.623904] (-) TimerEvent: {}
+[118.729981] (-) TimerEvent: {}
+[118.833453] (-) TimerEvent: {}
+[118.855929] (fleet_interfaces) StdoutLine: {'line': b'[ 67%] Built target fleet_interfaces__rosidl_typesupport_fastrtps_cpp\n'}
+[118.934129] (-) TimerEvent: {}
+[119.004876] (fleet_interfaces) StdoutLine: {'line': b'[ 69%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[119.035871] (-) TimerEvent: {}
+[119.136866] (-) TimerEvent: {}
+[119.238647] (-) TimerEvent: {}
+[119.342557] (-) TimerEvent: {}
+[119.444289] (-) TimerEvent: {}
+[119.546818] (-) TimerEvent: {}
+[119.649048] (-) TimerEvent: {}
+[119.753008] (-) TimerEvent: {}
+[119.855037] (-) TimerEvent: {}
+[119.962885] (-) TimerEvent: {}
+[120.081823] (-) TimerEvent: {}
+[120.184072] (-) TimerEvent: {}
+[120.286532] (-) TimerEvent: {}
+[120.396029] (-) TimerEvent: {}
+[120.499408] (-) TimerEvent: {}
+[120.602837] (-) TimerEvent: {}
+[120.705613] (-) TimerEvent: {}
+[120.883538] (-) TimerEvent: {}
+[120.988005] (-) TimerEvent: {}
+[121.089885] (-) TimerEvent: {}
+[121.195229] (-) TimerEvent: {}
+[121.300269] (-) TimerEvent: {}
+[121.401099] (-) TimerEvent: {}
+[121.507803] (-) TimerEvent: {}
+[121.753227] (-) TimerEvent: {}
+[121.861701] (-) TimerEvent: {}
+[121.963812] (-) TimerEvent: {}
+[122.065892] (-) TimerEvent: {}
+[122.169712] (-) TimerEvent: {}
+[122.281456] (-) TimerEvent: {}
+[122.385772] (-) TimerEvent: {}
+[122.488775] (-) TimerEvent: {}
+[122.590401] (-) TimerEvent: {}
+[122.694676] (-) TimerEvent: {}
+[122.805083] (-) TimerEvent: {}
+[122.913911] (-) TimerEvent: {}
+[123.017036] (-) TimerEvent: {}
+[123.120558] (-) TimerEvent: {}
+[123.224578] (-) TimerEvent: {}
+[123.327089] (-) TimerEvent: {}
+[123.430326] (-) TimerEvent: {}
+[123.551967] (-) TimerEvent: {}
+[123.652793] (-) TimerEvent: {}
+[123.757092] (-) TimerEvent: {}
+[123.865061] (-) TimerEvent: {}
+[123.990170] (-) TimerEvent: {}
+[124.105143] (-) TimerEvent: {}
+[124.207794] (-) TimerEvent: {}
+[124.326211] (-) TimerEvent: {}
+[124.429900] (-) TimerEvent: {}
+[124.534615] (-) TimerEvent: {}
+[124.640858] (-) TimerEvent: {}
+[124.751702] (-) TimerEvent: {}
+[124.853998] (-) TimerEvent: {}
+[124.963462] (-) TimerEvent: {}
+[125.071105] (-) TimerEvent: {}
+[125.172402] (-) TimerEvent: {}
+[125.275351] (-) TimerEvent: {}
+[125.382344] (-) TimerEvent: {}
+[125.485754] (-) TimerEvent: {}
+[125.588955] (-) TimerEvent: {}
+[125.701191] (-) TimerEvent: {}
+[125.804393] (-) TimerEvent: {}
+[125.906767] (-) TimerEvent: {}
+[126.017766] (-) TimerEvent: {}
+[126.122568] (-) TimerEvent: {}
+[126.132315] (fleet_interfaces) StdoutLine: {'line': b'[ 70%] \x1b[32mBuilding CXX object CMakeFiles/fleet_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/fleet_interfaces/msg/robot_status__type_support.cpp.o\x1b[0m\n'}
+[126.223817] (-) TimerEvent: {}
+[126.329463] (-) TimerEvent: {}
+[126.452767] (-) TimerEvent: {}
+[126.565052] (-) TimerEvent: {}
+[126.680438] (-) TimerEvent: {}
+[126.782945] (-) TimerEvent: {}
+[126.885960] (-) TimerEvent: {}
+[126.987696] (-) TimerEvent: {}
+[127.090058] (-) TimerEvent: {}
+[127.192049] (-) TimerEvent: {}
+[127.293191] (-) TimerEvent: {}
+[127.395079] (-) TimerEvent: {}
+[127.498731] (-) TimerEvent: {}
+[127.599699] (-) TimerEvent: {}
+[127.701140] (-) TimerEvent: {}
+[127.803276] (-) TimerEvent: {}
+[127.906709] (-) TimerEvent: {}
+[128.008009] (-) TimerEvent: {}
+[128.109152] (-) TimerEvent: {}
+[128.226952] (-) TimerEvent: {}
+[128.328679] (-) TimerEvent: {}
+[128.429885] (-) TimerEvent: {}
+[128.530659] (-) TimerEvent: {}
+[128.636940] (-) TimerEvent: {}
+[128.738755] (-) TimerEvent: {}
+[128.840550] (-) TimerEvent: {}
+[128.955315] (-) TimerEvent: {}
+[129.059711] (-) TimerEvent: {}
+[129.164982] (-) TimerEvent: {}
+[129.244011] (fleet_interfaces) StdoutLine: {'line': b'[ 72%] \x1b[32mBuilding CXX object CMakeFiles/fleet_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/fleet_interfaces/srv/get_fleet_status__type_support.cpp.o\x1b[0m\n'}
+[129.266944] (-) TimerEvent: {}
+[129.373412] (-) TimerEvent: {}
+[129.485305] (-) TimerEvent: {}
+[129.587713] (-) TimerEvent: {}
+[129.689040] (-) TimerEvent: {}
+[129.789904] (-) TimerEvent: {}
+[129.891097] (-) TimerEvent: {}
+[129.993376] (-) TimerEvent: {}
+[130.101779] (-) TimerEvent: {}
+[130.203163] (-) TimerEvent: {}
+[130.312305] (-) TimerEvent: {}
+[130.413990] (-) TimerEvent: {}
+[130.514888] (-) TimerEvent: {}
+[130.616708] (-) TimerEvent: {}
+[130.722777] (-) TimerEvent: {}
+[130.825926] (-) TimerEvent: {}
+[130.913958] (fleet_interfaces) StdoutLine: {'line': b'[ 74%] \x1b[32mBuilding CXX object CMakeFiles/fleet_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/fleet_interfaces/srv/assign_task__type_support.cpp.o\x1b[0m\n'}
+[130.928839] (-) TimerEvent: {}
+[131.030536] (-) TimerEvent: {}
+[131.131809] (-) TimerEvent: {}
+[131.232947] (-) TimerEvent: {}
+[131.334678] (-) TimerEvent: {}
+[131.436946] (-) TimerEvent: {}
+[131.643022] (-) TimerEvent: {}
+[131.755215] (-) TimerEvent: {}
+[131.857938] (-) TimerEvent: {}
+[131.959120] (-) TimerEvent: {}
+[132.060753] (-) TimerEvent: {}
+[132.166289] (-) TimerEvent: {}
+[132.269678] (-) TimerEvent: {}
+[132.372318] (-) TimerEvent: {}
+[132.475145] (-) TimerEvent: {}
+[132.575975] (-) TimerEvent: {}
+[132.678136] (-) TimerEvent: {}
+[132.681223] (fleet_interfaces) StdoutLine: {'line': b'[ 76%] \x1b[32mBuilding CXX object CMakeFiles/fleet_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/fleet_interfaces/msg/fleet_command__type_support.cpp.o\x1b[0m\n'}
+[132.785311] (-) TimerEvent: {}
+[132.886387] (-) TimerEvent: {}
+[132.987488] (-) TimerEvent: {}
+[133.088809] (-) TimerEvent: {}
+[133.191812] (-) TimerEvent: {}
+[133.294724] (-) TimerEvent: {}
+[133.398827] (-) TimerEvent: {}
+[133.502666] (-) TimerEvent: {}
+[133.606287] (-) TimerEvent: {}
+[133.707086] (-) TimerEvent: {}
+[133.807850] (-) TimerEvent: {}
+[133.911339] (-) TimerEvent: {}
+[134.019866] (-) TimerEvent: {}
+[134.121270] (-) TimerEvent: {}
+[134.222009] (-) TimerEvent: {}
+[134.322981] (-) TimerEvent: {}
+[134.424696] (-) TimerEvent: {}
+[134.525620] (-) TimerEvent: {}
+[134.629047] (-) TimerEvent: {}
+[134.732850] (-) TimerEvent: {}
+[134.840385] (-) TimerEvent: {}
+[134.954206] (-) TimerEvent: {}
+[135.065177] (-) TimerEvent: {}
+[135.168946] (-) TimerEvent: {}
+[135.257003] (fleet_interfaces) StdoutLine: {'line': b'[ 78%] \x1b[32m\x1b[1mLinking CXX shared library libfleet_interfaces__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[135.273853] (-) TimerEvent: {}
+[135.376662] (-) TimerEvent: {}
+[135.477946] (-) TimerEvent: {}
+[135.581870] (-) TimerEvent: {}
+[135.692746] (-) TimerEvent: {}
+[135.823987] (-) TimerEvent: {}
+[135.927947] (-) TimerEvent: {}
+[136.033053] (-) TimerEvent: {}
+[136.136577] (-) TimerEvent: {}
+[136.238270] (-) TimerEvent: {}
+[136.349210] (-) TimerEvent: {}
+[136.455640] (-) TimerEvent: {}
+[136.557213] (-) TimerEvent: {}
+[136.659558] (-) TimerEvent: {}
+[136.762535] (-) TimerEvent: {}
+[136.863787] (-) TimerEvent: {}
+[136.965463] (-) TimerEvent: {}
+[137.068935] (-) TimerEvent: {}
+[137.170257] (-) TimerEvent: {}
+[137.276254] (-) TimerEvent: {}
+[137.385665] (-) TimerEvent: {}
+[137.474479] (fleet_interfaces) StdoutLine: {'line': b'[ 78%] Built target fleet_interfaces__rosidl_typesupport_cpp\n'}
+[137.485556] (-) TimerEvent: {}
+[137.588164] (-) TimerEvent: {}
+[137.689954] (-) TimerEvent: {}
+[137.740105] (fleet_interfaces) StdoutLine: {'line': b'[ 78%] Built target ament_cmake_python_copy_fleet_interfaces\n'}
+[137.797153] (-) TimerEvent: {}
+[137.893225] (fleet_interfaces) StdoutLine: {'line': b'[ 78%] Built target fleet_interfaces\n'}
+[137.899193] (-) TimerEvent: {}
+[138.003038] (-) TimerEvent: {}
+[138.127111] (-) TimerEvent: {}
+[138.235961] (-) TimerEvent: {}
+[138.338899] (-) TimerEvent: {}
+[138.441741] (-) TimerEvent: {}
+[138.542972] (-) TimerEvent: {}
+[138.657693] (-) TimerEvent: {}
+[138.770149] (-) TimerEvent: {}
+[138.872637] (-) TimerEvent: {}
+[138.976115] (-) TimerEvent: {}
+[139.080361] (-) TimerEvent: {}
+[139.200096] (-) TimerEvent: {}
+[139.327054] (-) TimerEvent: {}
+[139.434028] (-) TimerEvent: {}
+[139.539046] (-) TimerEvent: {}
+[139.641934] (-) TimerEvent: {}
+[139.753246] (-) TimerEvent: {}
+[139.855168] (-) TimerEvent: {}
+[139.957909] (-) TimerEvent: {}
+[140.059968] (-) TimerEvent: {}
+[140.161372] (-) TimerEvent: {}
+[140.263265] (-) TimerEvent: {}
+[140.366172] (-) TimerEvent: {}
+[140.469679] (-) TimerEvent: {}
+[140.571719] (-) TimerEvent: {}
+[140.674487] (-) TimerEvent: {}
+[140.776808] (-) TimerEvent: {}
+[140.867776] (fleet_interfaces) StdoutLine: {'line': b'running egg_info\n'}
+[140.872089] (fleet_interfaces) StdoutLine: {'line': b'creating fleet_interfaces.egg-info\n'}
+[140.874938] (fleet_interfaces) StdoutLine: {'line': b'writing fleet_interfaces.egg-info/PKG-INFO\n'}
+[140.878426] (-) TimerEvent: {}
+[140.885251] (fleet_interfaces) StdoutLine: {'line': b'writing dependency_links to fleet_interfaces.egg-info/dependency_links.txt\n'}
+[140.887885] (fleet_interfaces) StdoutLine: {'line': b'writing top-level names to fleet_interfaces.egg-info/top_level.txt\n'}
+[140.919556] (fleet_interfaces) StdoutLine: {'line': b"writing manifest file 'fleet_interfaces.egg-info/SOURCES.txt'\n"}
+[140.984095] (-) TimerEvent: {}
+[141.085573] (-) TimerEvent: {}
+[141.191768] (-) TimerEvent: {}
+[141.293992] (-) TimerEvent: {}
+[141.328698] (fleet_interfaces) StdoutLine: {'line': b"reading manifest file 'fleet_interfaces.egg-info/SOURCES.txt'\n"}
+[141.335881] (fleet_interfaces) StdoutLine: {'line': b"writing manifest file 'fleet_interfaces.egg-info/SOURCES.txt'\n"}
+[141.406954] (-) TimerEvent: {}
+[141.508126] (-) TimerEvent: {}
+[141.613692] (-) TimerEvent: {}
+[141.636167] (fleet_interfaces) StdoutLine: {'line': b'[ 78%] Built target ament_cmake_python_build_fleet_interfaces_egg\n'}
+[141.738186] (-) TimerEvent: {}
+[141.851949] (-) TimerEvent: {}
+[141.960785] (-) TimerEvent: {}
+[142.002278] (fleet_interfaces) StdoutLine: {'line': b'[ 80%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[142.061393] (-) TimerEvent: {}
+[142.165215] (-) TimerEvent: {}
+[142.274620] (-) TimerEvent: {}
+[142.386952] (-) TimerEvent: {}
+[142.491252] (-) TimerEvent: {}
+[142.601466] (-) TimerEvent: {}
+[142.708137] (-) TimerEvent: {}
+[142.814521] (-) TimerEvent: {}
+[142.919831] (-) TimerEvent: {}
+[143.025716] (-) TimerEvent: {}
+[143.139150] (-) TimerEvent: {}
+[143.241399] (-) TimerEvent: {}
+[143.355912] (-) TimerEvent: {}
+[143.459093] (-) TimerEvent: {}
+[143.568848] (-) TimerEvent: {}
+[143.671188] (-) TimerEvent: {}
+[143.777874] (-) TimerEvent: {}
+[144.012914] (-) TimerEvent: {}
+[144.121788] (-) TimerEvent: {}
+[144.226018] (-) TimerEvent: {}
+[144.327804] (-) TimerEvent: {}
+[144.433355] (-) TimerEvent: {}
+[144.537434] (-) TimerEvent: {}
+[144.638968] (-) TimerEvent: {}
+[144.741261] (-) TimerEvent: {}
+[144.870347] (-) TimerEvent: {}
+[144.990846] (-) TimerEvent: {}
+[145.093538] (-) TimerEvent: {}
+[145.204124] (-) TimerEvent: {}
+[145.306778] (-) TimerEvent: {}
+[145.408803] (-) TimerEvent: {}
+[145.533008] (-) TimerEvent: {}
+[145.649766] (-) TimerEvent: {}
+[145.772022] (-) TimerEvent: {}
+[145.873769] (-) TimerEvent: {}
+[145.975434] (-) TimerEvent: {}
+[146.078331] (-) TimerEvent: {}
+[146.207191] (-) TimerEvent: {}
+[146.319130] (-) TimerEvent: {}
+[146.424723] (-) TimerEvent: {}
+[146.557001] (-) TimerEvent: {}
+[146.659306] (-) TimerEvent: {}
+[146.776075] (-) TimerEvent: {}
+[146.923742] (-) TimerEvent: {}
+[147.029550] (-) TimerEvent: {}
+[147.142653] (-) TimerEvent: {}
+[147.257158] (-) TimerEvent: {}
+[147.359497] (-) TimerEvent: {}
+[147.475843] (-) TimerEvent: {}
+[147.576855] (-) TimerEvent: {}
+[147.691186] (-) TimerEvent: {}
+[147.805139] (-) TimerEvent: {}
+[147.922963] (-) TimerEvent: {}
+[148.028218] (-) TimerEvent: {}
+[148.135410] (-) TimerEvent: {}
+[148.236978] (-) TimerEvent: {}
+[148.339101] (-) TimerEvent: {}
+[148.441874] (-) TimerEvent: {}
+[148.555252] (-) TimerEvent: {}
+[148.659974] (-) TimerEvent: {}
+[148.776649] (-) TimerEvent: {}
+[148.888932] (-) TimerEvent: {}
+[148.990827] (-) TimerEvent: {}
+[149.098721] (-) TimerEvent: {}
+[149.202483] (-) TimerEvent: {}
+[149.306403] (-) TimerEvent: {}
+[149.408395] (-) TimerEvent: {}
+[149.518355] (-) TimerEvent: {}
+[149.628751] (-) TimerEvent: {}
+[149.742871] (-) TimerEvent: {}
+[149.870086] (-) TimerEvent: {}
+[149.971721] (-) TimerEvent: {}
+[150.073452] (-) TimerEvent: {}
+[150.175853] (-) TimerEvent: {}
+[150.300550] (-) TimerEvent: {}
+[150.410726] (-) TimerEvent: {}
+[150.689288] (-) TimerEvent: {}
+[150.797914] (-) TimerEvent: {}
+[150.920033] (-) TimerEvent: {}
+[151.104170] (-) TimerEvent: {}
+[151.243932] (-) TimerEvent: {}
+[151.365705] (-) TimerEvent: {}
+[151.468094] (-) TimerEvent: {}
+[151.571284] (-) TimerEvent: {}
+[151.675221] (-) TimerEvent: {}
+[151.777149] (-) TimerEvent: {}
+[151.888189] (-) TimerEvent: {}
+[151.990027] (-) TimerEvent: {}
+[152.092195] (-) TimerEvent: {}
+[152.209993] (-) TimerEvent: {}
+[152.338762] (-) TimerEvent: {}
+[152.441073] (-) TimerEvent: {}
+[152.555915] (-) TimerEvent: {}
+[152.661820] (-) TimerEvent: {}
+[152.788910] (-) TimerEvent: {}
+[152.889837] (-) TimerEvent: {}
+[152.993873] (-) TimerEvent: {}
+[153.108991] (-) TimerEvent: {}
+[153.225448] (-) TimerEvent: {}
+[153.343247] (-) TimerEvent: {}
+[153.471927] (-) TimerEvent: {}
+[153.573081] (-) TimerEvent: {}
+[153.711663] (-) TimerEvent: {}
+[153.822012] (-) TimerEvent: {}
+[154.205641] (-) TimerEvent: {}
+[154.355273] (-) TimerEvent: {}
+[154.457086] (-) TimerEvent: {}
+[154.567610] (-) TimerEvent: {}
+[154.674219] (-) TimerEvent: {}
+[154.775926] (-) TimerEvent: {}
+[154.886627] (-) TimerEvent: {}
+[154.989789] (-) TimerEvent: {}
+[155.092426] (-) TimerEvent: {}
+[155.219928] (-) TimerEvent: {}
+[155.324205] (-) TimerEvent: {}
+[155.432291] (-) TimerEvent: {}
+[155.543140] (-) TimerEvent: {}
+[155.655846] (-) TimerEvent: {}
+[155.762404] (-) TimerEvent: {}
+[155.875465] (-) TimerEvent: {}
+[155.990442] (-) TimerEvent: {}
+[156.289292] (-) TimerEvent: {}
+[156.775627] (-) TimerEvent: {}
+[156.888864] (-) TimerEvent: {}
+[157.008074] (-) TimerEvent: {}
+[157.109590] (-) TimerEvent: {}
+[157.219068] (-) TimerEvent: {}
+[157.321684] (-) TimerEvent: {}
+[157.423983] (-) TimerEvent: {}
+[157.539735] (-) TimerEvent: {}
+[157.643379] (-) TimerEvent: {}
+[157.755113] (-) TimerEvent: {}
+[157.858157] (-) TimerEvent: {}
+[157.961782] (-) TimerEvent: {}
+[158.067952] (-) TimerEvent: {}
+[158.188484] (-) TimerEvent: {}
+[158.317665] (-) TimerEvent: {}
+[158.454169] (-) TimerEvent: {}
+[158.556879] (-) TimerEvent: {}
+[158.658338] (-) TimerEvent: {}
+[158.763374] (-) TimerEvent: {}
+[158.874851] (-) TimerEvent: {}
+[158.987703] (-) TimerEvent: {}
+[159.103053] (-) TimerEvent: {}
+[159.206123] (-) TimerEvent: {}
+[159.318313] (-) TimerEvent: {}
+[159.420115] (-) TimerEvent: {}
+[159.521991] (-) TimerEvent: {}
+[159.638083] (-) TimerEvent: {}
+[159.754055] (-) TimerEvent: {}
+[159.888791] (-) TimerEvent: {}
+[160.044356] (-) TimerEvent: {}
+[160.152374] (-) TimerEvent: {}
+[160.253093] (-) TimerEvent: {}
+[160.354786] (-) TimerEvent: {}
+[160.478984] (-) TimerEvent: {}
+[160.587576] (-) TimerEvent: {}
+[160.691898] (-) TimerEvent: {}
+[160.807276] (-) TimerEvent: {}
+[160.921827] (-) TimerEvent: {}
+[161.023828] (-) TimerEvent: {}
+[161.127532] (-) TimerEvent: {}
+[161.235986] (-) TimerEvent: {}
+[161.339005] (-) TimerEvent: {}
+[161.452124] (-) TimerEvent: {}
+[161.553707] (-) TimerEvent: {}
+[161.656806] (-) TimerEvent: {}
+[161.766010] (-) TimerEvent: {}
+[161.868038] (-) TimerEvent: {}
+[161.970736] (-) TimerEvent: {}
+[162.074382] (-) TimerEvent: {}
+[162.184250] (-) TimerEvent: {}
+[162.287054] (-) TimerEvent: {}
+[162.388286] (-) TimerEvent: {}
+[162.489841] (-) TimerEvent: {}
+[162.591998] (-) TimerEvent: {}
+[162.696992] (-) TimerEvent: {}
+[162.801226] (-) TimerEvent: {}
+[162.906571] (-) TimerEvent: {}
+[163.008547] (-) TimerEvent: {}
+[163.109919] (-) TimerEvent: {}
+[163.211160] (-) TimerEvent: {}
+[163.312374] (-) TimerEvent: {}
+[163.413268] (-) TimerEvent: {}
+[163.514999] (-) TimerEvent: {}
+[163.622772] (-) TimerEvent: {}
+[163.725066] (-) TimerEvent: {}
+[163.834099] (-) TimerEvent: {}
+[163.935882] (-) TimerEvent: {}
+[164.039174] (-) TimerEvent: {}
+[164.142055] (-) TimerEvent: {}
+[164.244554] (-) TimerEvent: {}
+[164.346860] (-) TimerEvent: {}
+[164.449094] (-) TimerEvent: {}
+[164.549882] (-) TimerEvent: {}
+[164.622690] (fleet_interfaces) StdoutLine: {'line': b'[ 80%] Built target fleet_interfaces__py\n'}
+[164.652907] (-) TimerEvent: {}
+[164.749730] (fleet_interfaces) StdoutLine: {'line': b'[ 81%] \x1b[32mBuilding C object CMakeFiles/fleet_interfaces__rosidl_generator_py.dir/rosidl_generator_py/fleet_interfaces/msg/_robot_status_s.c.o\x1b[0m\n'}
+[164.753677] (-) TimerEvent: {}
+[164.856713] (-) TimerEvent: {}
+[164.962455] (-) TimerEvent: {}
+[165.064757] (-) TimerEvent: {}
+[165.169677] (-) TimerEvent: {}
+[165.272648] (-) TimerEvent: {}
+[165.375994] (-) TimerEvent: {}
+[165.499632] (-) TimerEvent: {}
+[165.609814] (-) TimerEvent: {}
+[165.712626] (-) TimerEvent: {}
+[165.814230] (-) TimerEvent: {}
+[165.915259] (-) TimerEvent: {}
+[166.017989] (-) TimerEvent: {}
+[166.119083] (-) TimerEvent: {}
+[166.220721] (-) TimerEvent: {}
+[166.321839] (-) TimerEvent: {}
+[166.423289] (-) TimerEvent: {}
+[166.524718] (-) TimerEvent: {}
+[166.628956] (-) TimerEvent: {}
+[166.732202] (-) TimerEvent: {}
+[166.834796] (-) TimerEvent: {}
+[166.937769] (-) TimerEvent: {}
+[167.042736] (-) TimerEvent: {}
+[167.149748] (-) TimerEvent: {}
+[167.250645] (-) TimerEvent: {}
+[167.353139] (-) TimerEvent: {}
+[167.464926] (-) TimerEvent: {}
+[167.566530] (-) TimerEvent: {}
+[167.672681] (-) TimerEvent: {}
+[167.774177] (-) TimerEvent: {}
+[167.886059] (-) TimerEvent: {}
+[167.987519] (-) TimerEvent: {}
+[168.088717] (-) TimerEvent: {}
+[168.190444] (-) TimerEvent: {}
+[168.291468] (-) TimerEvent: {}
+[168.393430] (-) TimerEvent: {}
+[168.501225] (-) TimerEvent: {}
+[168.602895] (-) TimerEvent: {}
+[168.703981] (-) TimerEvent: {}
+[168.806442] (-) TimerEvent: {}
+[168.907797] (-) TimerEvent: {}
+[169.009160] (-) TimerEvent: {}
+[169.111378] (-) TimerEvent: {}
+[169.219382] (-) TimerEvent: {}
+[169.332816] (-) TimerEvent: {}
+[169.434415] (-) TimerEvent: {}
+[169.537334] (-) TimerEvent: {}
+[169.638562] (-) TimerEvent: {}
+[169.741880] (-) TimerEvent: {}
+[169.843983] (-) TimerEvent: {}
+[169.946870] (-) TimerEvent: {}
+[170.049415] (-) TimerEvent: {}
+[170.150831] (-) TimerEvent: {}
+[170.252494] (-) TimerEvent: {}
+[170.354032] (-) TimerEvent: {}
+[170.458859] (-) TimerEvent: {}
+[170.562639] (-) TimerEvent: {}
+[170.671710] (-) TimerEvent: {}
+[170.772934] (-) TimerEvent: {}
+[170.874623] (-) TimerEvent: {}
+[170.976340] (-) TimerEvent: {}
+[171.077862] (-) TimerEvent: {}
+[171.184741] (-) TimerEvent: {}
+[171.287838] (-) TimerEvent: {}
+[171.388668] (-) TimerEvent: {}
+[171.490463] (-) TimerEvent: {}
+[171.593126] (-) TimerEvent: {}
+[171.695785] (-) TimerEvent: {}
+[171.798093] (-) TimerEvent: {}
+[171.904798] (-) TimerEvent: {}
+[172.006284] (-) TimerEvent: {}
+[172.108382] (-) TimerEvent: {}
+[172.212892] (-) TimerEvent: {}
+[172.313638] (-) TimerEvent: {}
+[172.414474] (-) TimerEvent: {}
+[172.516794] (-) TimerEvent: {}
+[172.619247] (-) TimerEvent: {}
+[172.720186] (-) TimerEvent: {}
+[172.821974] (-) TimerEvent: {}
+[172.922813] (-) TimerEvent: {}
+[173.024396] (-) TimerEvent: {}
+[173.126362] (-) TimerEvent: {}
+[173.230800] (-) TimerEvent: {}
+[173.331646] (-) TimerEvent: {}
+[173.432676] (-) TimerEvent: {}
+[173.536040] (-) TimerEvent: {}
+[173.637594] (-) TimerEvent: {}
+[173.739514] (-) TimerEvent: {}
+[173.841573] (-) TimerEvent: {}
+[173.944973] (-) TimerEvent: {}
+[174.047357] (-) TimerEvent: {}
+[174.149787] (-) TimerEvent: {}
+[174.251007] (-) TimerEvent: {}
+[174.353153] (-) TimerEvent: {}
+[174.453982] (-) TimerEvent: {}
+[174.555053] (-) TimerEvent: {}
+[174.665261] (-) TimerEvent: {}
+[174.766130] (-) TimerEvent: {}
+[174.872451] (-) TimerEvent: {}
+[174.980481] (-) TimerEvent: {}
+[175.083734] (-) TimerEvent: {}
+[175.194882] (-) TimerEvent: {}
+[175.299185] (-) TimerEvent: {}
+[175.402490] (-) TimerEvent: {}
+[175.507083] (-) TimerEvent: {}
+[175.607917] (-) TimerEvent: {}
+[175.708830] (-) TimerEvent: {}
+[175.815228] (-) TimerEvent: {}
+[175.916727] (-) TimerEvent: {}
+[176.017899] (-) TimerEvent: {}
+[176.121275] (-) TimerEvent: {}
+[176.222926] (-) TimerEvent: {}
+[176.325079] (-) TimerEvent: {}
+[176.427831] (-) TimerEvent: {}
+[176.667243] (-) TimerEvent: {}
+[176.768416] (-) TimerEvent: {}
+[176.869897] (-) TimerEvent: {}
+[176.971180] (-) TimerEvent: {}
+[177.073902] (-) TimerEvent: {}
+[177.188206] (-) TimerEvent: {}
+[177.295737] (-) TimerEvent: {}
+[177.393787] (fleet_interfaces) StdoutLine: {'line': b'[ 83%] \x1b[32mBuilding C object CMakeFiles/fleet_interfaces__rosidl_generator_py.dir/rosidl_generator_py/fleet_interfaces/srv/_get_fleet_status_s.c.o\x1b[0m\n'}
+[177.396519] (-) TimerEvent: {}
+[177.500826] (-) TimerEvent: {}
+[177.603142] (-) TimerEvent: {}
+[177.703878] (-) TimerEvent: {}
+[177.805103] (-) TimerEvent: {}
+[177.905980] (-) TimerEvent: {}
+[178.007019] (-) TimerEvent: {}
+[178.107866] (-) TimerEvent: {}
+[178.208742] (-) TimerEvent: {}
+[178.312068] (-) TimerEvent: {}
+[178.419427] (-) TimerEvent: {}
+[178.521534] (-) TimerEvent: {}
+[178.622885] (-) TimerEvent: {}
+[178.722077] (fleet_interfaces) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding C object CMakeFiles/fleet_interfaces__rosidl_generator_py.dir/rosidl_generator_py/fleet_interfaces/srv/_assign_task_s.c.o\x1b[0m\n'}
+[178.723586] (-) TimerEvent: {}
+[178.827984] (-) TimerEvent: {}
+[178.930758] (-) TimerEvent: {}
+[179.037471] (-) TimerEvent: {}
+[179.138387] (-) TimerEvent: {}
+[179.242069] (-) TimerEvent: {}
+[179.345951] (-) TimerEvent: {}
+[179.452955] (-) TimerEvent: {}
+[179.555861] (-) TimerEvent: {}
+[179.656780] (-) TimerEvent: {}
+[179.760752] (-) TimerEvent: {}
+[179.862825] (-) TimerEvent: {}
+[179.970525] (-) TimerEvent: {}
+[180.071591] (-) TimerEvent: {}
+[180.175236] (-) TimerEvent: {}
+[180.275752] (-) TimerEvent: {}
+[180.376848] (-) TimerEvent: {}
+[180.399126] (fleet_interfaces) StdoutLine: {'line': b'[ 87%] \x1b[32mBuilding C object CMakeFiles/fleet_interfaces__rosidl_generator_py.dir/rosidl_generator_py/fleet_interfaces/msg/_fleet_command_s.c.o\x1b[0m\n'}
+[180.477191] (-) TimerEvent: {}
+[180.580008] (-) TimerEvent: {}
+[180.681718] (-) TimerEvent: {}
+[180.788131] (-) TimerEvent: {}
+[180.889702] (-) TimerEvent: {}
+[180.991270] (-) TimerEvent: {}
+[181.098496] (-) TimerEvent: {}
+[181.201706] (-) TimerEvent: {}
+[181.302942] (-) TimerEvent: {}
+[181.406171] (-) TimerEvent: {}
+[181.507754] (-) TimerEvent: {}
+[181.608523] (-) TimerEvent: {}
+[181.709311] (-) TimerEvent: {}
+[181.812362] (-) TimerEvent: {}
+[181.913582] (-) TimerEvent: {}
+[182.014686] (-) TimerEvent: {}
+[182.115763] (-) TimerEvent: {}
+[182.174943] (fleet_interfaces) StdoutLine: {'line': b'[ 89%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/fleet_interfaces/libfleet_interfaces__rosidl_generator_py.so\x1b[0m\n'}
+[182.217195] (-) TimerEvent: {}
+[182.318273] (-) TimerEvent: {}
+[182.420310] (-) TimerEvent: {}
+[182.530204] (-) TimerEvent: {}
+[182.631053] (-) TimerEvent: {}
+[182.735622] (-) TimerEvent: {}
+[182.836257] (-) TimerEvent: {}
+[182.938969] (-) TimerEvent: {}
+[183.043180] (-) TimerEvent: {}
+[183.145825] (-) TimerEvent: {}
+[183.253814] (-) TimerEvent: {}
+[183.359155] (-) TimerEvent: {}
+[183.460462] (-) TimerEvent: {}
+[183.566123] (-) TimerEvent: {}
+[183.667348] (-) TimerEvent: {}
+[183.705944] (fleet_interfaces) StdoutLine: {'line': b'[ 89%] Built target fleet_interfaces__rosidl_generator_py\n'}
+[183.767809] (-) TimerEvent: {}
+[183.829813] (fleet_interfaces) StdoutLine: {'line': b'[ 90%] \x1b[32mBuilding C object CMakeFiles/fleet_interfaces__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/fleet_interfaces/_fleet_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[183.868788] (-) TimerEvent: {}
+[183.969637] (-) TimerEvent: {}
+[184.070965] (-) TimerEvent: {}
+[184.180146] (-) TimerEvent: {}
+[184.280910] (-) TimerEvent: {}
+[184.384382] (-) TimerEvent: {}
+[184.486787] (-) TimerEvent: {}
+[184.587587] (-) TimerEvent: {}
+[184.689869] (-) TimerEvent: {}
+[184.793464] (-) TimerEvent: {}
+[184.898398] (-) TimerEvent: {}
+[185.006824] (-) TimerEvent: {}
+[185.109772] (-) TimerEvent: {}
+[185.212005] (-) TimerEvent: {}
+[185.312781] (-) TimerEvent: {}
+[185.415228] (-) TimerEvent: {}
+[185.518824] (-) TimerEvent: {}
+[185.619682] (-) TimerEvent: {}
+[185.720635] (-) TimerEvent: {}
+[185.744534] (fleet_interfaces) StdoutLine: {'line': b'[ 92%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/fleet_interfaces/fleet_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[185.821109] (-) TimerEvent: {}
+[185.921773] (-) TimerEvent: {}
+[185.942232] (fleet_interfaces) StdoutLine: {'line': b'[ 92%] Built target fleet_interfaces__rosidl_typesupport_fastrtps_c__pyext\n'}
+[186.028788] (-) TimerEvent: {}
+[186.035445] (fleet_interfaces) StdoutLine: {'line': b'[ 94%] \x1b[32mBuilding C object CMakeFiles/fleet_interfaces__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/fleet_interfaces/_fleet_interfaces_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[186.133737] (-) TimerEvent: {}
+[186.251504] (-) TimerEvent: {}
+[186.354815] (-) TimerEvent: {}
+[186.459951] (-) TimerEvent: {}
+[186.563007] (-) TimerEvent: {}
+[186.664940] (-) TimerEvent: {}
+[186.766890] (-) TimerEvent: {}
+[186.868121] (-) TimerEvent: {}
+[186.969876] (-) TimerEvent: {}
+[187.070646] (-) TimerEvent: {}
+[187.171378] (-) TimerEvent: {}
+[187.273172] (-) TimerEvent: {}
+[187.374747] (-) TimerEvent: {}
+[187.476624] (-) TimerEvent: {}
+[187.579038] (-) TimerEvent: {}
+[187.680307] (-) TimerEvent: {}
+[187.685323] (fleet_interfaces) StdoutLine: {'line': b'[ 96%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/fleet_interfaces/fleet_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[187.784147] (-) TimerEvent: {}
+[187.892864] (-) TimerEvent: {}
+[187.968750] (fleet_interfaces) StdoutLine: {'line': b'[ 96%] Built target fleet_interfaces__rosidl_typesupport_c__pyext\n'}
+[187.995096] (-) TimerEvent: {}
+[188.100250] (-) TimerEvent: {}
+[188.185447] (fleet_interfaces) StdoutLine: {'line': b'[ 98%] \x1b[32mBuilding C object CMakeFiles/fleet_interfaces__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/fleet_interfaces/_fleet_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[188.205575] (-) TimerEvent: {}
+[188.306967] (-) TimerEvent: {}
+[188.420120] (-) TimerEvent: {}
+[188.530689] (-) TimerEvent: {}
+[188.635895] (-) TimerEvent: {}
+[188.737731] (-) TimerEvent: {}
+[188.838801] (-) TimerEvent: {}
+[188.942938] (-) TimerEvent: {}
+[189.044293] (-) TimerEvent: {}
+[189.146683] (-) TimerEvent: {}
+[189.248091] (-) TimerEvent: {}
+[189.349348] (-) TimerEvent: {}
+[189.451328] (-) TimerEvent: {}
+[189.552228] (-) TimerEvent: {}
+[189.658213] (-) TimerEvent: {}
+[189.759338] (-) TimerEvent: {}
+[189.770153] (fleet_interfaces) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/fleet_interfaces/fleet_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[189.860267] (-) TimerEvent: {}
+[189.964435] (-) TimerEvent: {}
+[190.065694] (-) TimerEvent: {}
+[190.166350] (-) TimerEvent: {}
+[190.269067] (-) TimerEvent: {}
+[190.302232] (fleet_interfaces) StdoutLine: {'line': b'[100%] Built target fleet_interfaces__rosidl_typesupport_introspection_c__pyext\n'}
+[190.369962] (-) TimerEvent: {}
+[190.386365] (fleet_interfaces) CommandEnded: {'returncode': 0}
+[190.418236] (fleet_interfaces) JobProgress: {'identifier': 'fleet_interfaces', 'progress': 'install'}
+[190.448351] (fleet_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/abdelghafour/ros2_ws/build/fleet_interfaces'], 'cwd': '/home/abdelghafour/ros2_ws/build/fleet_interfaces', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'abdelghafour'), ('LC_TIME', 'ar_MA.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/abdelghafour/ros2_ws/install/simple_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/abdelghafour'), ('CHROME_DESKTOP', 'code.desktop'), ('OLDPWD', '/home/abdelghafour/ros2_ws/src/fleet_interfaces'), ('TERM_PROGRAM_VERSION', '1.106.2'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'ar_MA.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '1878'), ('SYSTEMD_EXEC_PID', '2052'), ('IM_CONFIG_CHECK_ENV', '1'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '33529'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/abdelghafour/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'abdelghafour'), ('JOURNAL_STREAM', '8:11495'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'abdelghafour'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/abdelghafour-VirtualBox:@/tmp/.ICE-unix/2016,unix/abdelghafour-VirtualBox:/tmp/.ICE-unix/2016'), ('INVOCATION_ID', '70648188017a447a85c0250860bc4504'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'ar_MA.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('PYTHONSTARTUP', '/home/abdelghafour/.config/Code/User/workspaceStorage/dcf6afce1def585993a336c6adafd703/ms-python.python/pythonrc.py'), ('LC_TELEPHONE', 'ar_MA.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.WOFIG3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-58d3029bef.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/abdelghafour/ros2_ws/install/simple_params:/home/abdelghafour/ros2_ws/install/simple_interfaces:/home/abdelghafour/ros2_ws/install/service_practice:/home/abdelghafour/ros2_ws/install/my_first_package:/opt/ros/humble'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('LC_NAME', 'ar_MA.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'ar_MA.UTF-8'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'ar_MA.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/abdelghafour/ros2_ws/build/fleet_interfaces'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/abdelghafour/ros2_ws/install/simple_params/lib/python3.10/site-packages:/home/abdelghafour/ros2_ws/install/simple_interfaces/local/lib/python3.10/dist-packages:/home/abdelghafour/ros2_ws/install/service_practice/lib/python3.10/site-packages:/home/abdelghafour/ros2_ws/install/my_first_package/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'ar_MA.UTF-8'), ('LC_PAPER', 'ar_MA.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/abdelghafour/ros2_ws/install/simple_interfaces:/home/abdelghafour/ros2_ws/install/simple_params:/home/abdelghafour/ros2_ws/install/service_practice:/home/abdelghafour/ros2_ws/install/my_first_package:/opt/ros/humble')]), 'shell': False}
+[190.471175] (-) TimerEvent: {}
+[190.485295] (fleet_interfaces) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[190.486017] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/ament_index/resource_index/rosidl_interfaces/fleet_interfaces\n'}
+[190.486657] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces\n'}
+[190.487123] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg\n'}
+[190.488047] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/rosidl_generator_c__visibility_control.h\n'}
+[190.488263] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/robot_status.h\n'}
+[190.491332] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/fleet_command.h\n'}
+[190.493089] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail\n'}
+[190.493584] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail/robot_status__type_support.h\n'}
+[190.493755] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail/robot_status__functions.h\n'}
+[190.495249] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail/fleet_command__functions.c\n'}
+[190.495851] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail/fleet_command__functions.h\n'}
+[190.496138] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail/robot_status__functions.c\n'}
+[190.496258] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail/fleet_command__struct.h\n'}
+[190.496539] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail/robot_status__struct.h\n'}
+[190.497744] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail/fleet_command__type_support.h\n'}
+[190.497977] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv\n'}
+[190.502297] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/get_fleet_status.h\n'}
+[190.502670] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/assign_task.h\n'}
+[190.502956] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail\n'}
+[190.503066] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail/assign_task__functions.h\n'}
+[190.508645] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail/get_fleet_status__type_support.h\n'}
+[190.508985] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail/get_fleet_status__struct.h\n'}
+[190.509095] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail/assign_task__type_support.h\n'}
+[190.509184] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail/assign_task__struct.h\n'}
+[190.509407] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail/get_fleet_status__functions.h\n'}
+[190.509498] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail/get_fleet_status__functions.c\n'}
+[190.509580] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail/assign_task__functions.c\n'}
+[190.509663] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/environment/library_path.sh\n'}
+[190.509811] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/environment/library_path.dsv\n'}
+[190.509915] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/lib/libfleet_interfaces__rosidl_generator_c.so\n'}
+[190.510003] (fleet_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/abdelghafour/ros2_ws/install/fleet_interfaces/lib/libfleet_interfaces__rosidl_generator_c.so" to ""\n'}
+[190.510203] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces\n'}
+[190.510408] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg\n'}
+[190.510535] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[190.511240] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail\n'}
+[190.511371] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail/fleet_command__rosidl_typesupport_fastrtps_c.h\n'}
+[190.511467] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail/robot_status__rosidl_typesupport_fastrtps_c.h\n'}
+[190.511872] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv\n'}
+[190.512098] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail\n'}
+[190.512306] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail/get_fleet_status__rosidl_typesupport_fastrtps_c.h\n'}
+[190.512515] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail/assign_task__rosidl_typesupport_fastrtps_c.h\n'}
+[190.512632] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/lib/libfleet_interfaces__rosidl_typesupport_fastrtps_c.so\n'}
+[190.512853] (fleet_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/abdelghafour/ros2_ws/install/fleet_interfaces/lib/libfleet_interfaces__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[190.513107] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces\n'}
+[190.513524] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg\n'}
+[190.513953] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail\n'}
+[190.514171] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail/robot_status__type_support.c\n'}
+[190.514269] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail/fleet_command__type_support.c\n'}
+[190.514359] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail/fleet_command__rosidl_typesupport_introspection_c.h\n'}
+[190.514448] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail/robot_status__rosidl_typesupport_introspection_c.h\n'}
+[190.514532] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[190.514631] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv\n'}
+[190.514716] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail\n'}
+[190.514801] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail/get_fleet_status__rosidl_typesupport_introspection_c.h\n'}
+[190.515041] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail/assign_task__type_support.c\n'}
+[190.515233] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail/assign_task__rosidl_typesupport_introspection_c.h\n'}
+[190.515432] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail/get_fleet_status__type_support.c\n'}
+[190.515631] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/lib/libfleet_interfaces__rosidl_typesupport_introspection_c.so\n'}
+[190.516343] (fleet_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/abdelghafour/ros2_ws/install/fleet_interfaces/lib/libfleet_interfaces__rosidl_typesupport_introspection_c.so" to ""\n'}
+[190.516503] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/lib/libfleet_interfaces__rosidl_typesupport_c.so\n'}
+[190.517223] (fleet_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/abdelghafour/ros2_ws/install/fleet_interfaces/lib/libfleet_interfaces__rosidl_typesupport_c.so" to ""\n'}
+[190.517369] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces\n'}
+[190.517586] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg\n'}
+[190.517705] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/fleet_command.hpp\n'}
+[190.517797] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[190.517895] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail\n'}
+[190.517988] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail/fleet_command__type_support.hpp\n'}
+[190.518080] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail/robot_status__type_support.hpp\n'}
+[190.518170] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail/robot_status__struct.hpp\n'}
+[190.518262] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail/fleet_command__struct.hpp\n'}
+[190.518454] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail/robot_status__traits.hpp\n'}
+[190.518568] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail/fleet_command__builder.hpp\n'}
+[190.518794] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail/fleet_command__traits.hpp\n'}
+[190.519102] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail/robot_status__builder.hpp\n'}
+[190.519315] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/robot_status.hpp\n'}
+[190.519418] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv\n'}
+[190.519517] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/get_fleet_status.hpp\n'}
+[190.521257] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/assign_task.hpp\n'}
+[190.521723] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail\n'}
+[190.521843] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail/get_fleet_status__type_support.hpp\n'}
+[190.521941] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail/get_fleet_status__builder.hpp\n'}
+[190.522146] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail/assign_task__type_support.hpp\n'}
+[190.522238] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail/assign_task__builder.hpp\n'}
+[190.522323] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail/get_fleet_status__struct.hpp\n'}
+[190.522406] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail/assign_task__struct.hpp\n'}
+[190.530339] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail/assign_task__traits.hpp\n'}
+[190.530764] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail/get_fleet_status__traits.hpp\n'}
+[190.530912] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces\n'}
+[190.531012] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg\n'}
+[190.531113] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[190.531257] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail\n'}
+[190.531353] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail/dds_fastrtps\n'}
+[190.531477] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail/robot_status__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[190.531578] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail/fleet_command__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[190.531668] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv\n'}
+[190.531753] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail\n'}
+[190.531834] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail/dds_fastrtps\n'}
+[190.531916] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail/get_fleet_status__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[190.531997] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail/assign_task__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[190.532075] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/lib/libfleet_interfaces__rosidl_typesupport_fastrtps_cpp.so\n'}
+[190.536207] (fleet_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/abdelghafour/ros2_ws/install/fleet_interfaces/lib/libfleet_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[190.538055] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces\n'}
+[190.538241] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg\n'}
+[190.538339] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail\n'}
+[190.538430] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail/fleet_command__type_support.cpp\n'}
+[190.538524] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail/fleet_command__rosidl_typesupport_introspection_cpp.hpp\n'}
+[190.538615] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail/robot_status__rosidl_typesupport_introspection_cpp.hpp\n'}
+[190.538697] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail/robot_status__type_support.cpp\n'}
+[190.538782] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv\n'}
+[190.538860] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail\n'}
+[190.539107] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail/get_fleet_status__type_support.cpp\n'}
+[190.539203] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail/assign_task__type_support.cpp\n'}
+[190.539287] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail/assign_task__rosidl_typesupport_introspection_cpp.hpp\n'}
+[190.539387] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail/get_fleet_status__rosidl_typesupport_introspection_cpp.hpp\n'}
+[190.539470] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/lib/libfleet_interfaces__rosidl_typesupport_introspection_cpp.so\n'}
+[190.539551] (fleet_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/abdelghafour/ros2_ws/install/fleet_interfaces/lib/libfleet_interfaces__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[190.539635] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/lib/libfleet_interfaces__rosidl_typesupport_cpp.so\n'}
+[190.539717] (fleet_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/abdelghafour/ros2_ws/install/fleet_interfaces/lib/libfleet_interfaces__rosidl_typesupport_cpp.so" to ""\n'}
+[190.539805] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/environment/pythonpath.sh\n'}
+[190.539893] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/environment/pythonpath.dsv\n'}
+[190.539974] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces-1.0.0-py3.10.egg-info\n'}
+[190.540070] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces-1.0.0-py3.10.egg-info/SOURCES.txt\n'}
+[190.540197] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces-1.0.0-py3.10.egg-info/top_level.txt\n'}
+[190.546743] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces-1.0.0-py3.10.egg-info/dependency_links.txt\n'}
+[190.547010] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces-1.0.0-py3.10.egg-info/PKG-INFO\n'}
+[190.547112] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces\n'}
+[190.547201] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces/msg\n'}
+[190.547289] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces/msg/_fleet_command.py\n'}
+[190.548298] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces/msg/_fleet_command_s.c\n'}
+[190.548439] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces/msg/__init__.py\n'}
+[190.548534] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces/msg/_robot_status_s.c\n'}
+[190.549088] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces/msg/_robot_status.py\n'}
+[190.549188] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces/fleet_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[190.549298] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces/_fleet_interfaces_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[190.549382] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces/__init__.py\n'}
+[190.549459] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces/fleet_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[190.549538] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces/_fleet_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[190.549620] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces/srv\n'}
+[190.549700] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces/srv/_get_fleet_status.py\n'}
+[190.550082] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces/srv/_assign_task.py\n'}
+[190.550214] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces/srv/__init__.py\n'}
+[190.550312] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces/srv/_assign_task_s.c\n'}
+[190.550963] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces/srv/_get_fleet_status_s.c\n'}
+[190.551060] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces/fleet_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[190.551165] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces/_fleet_interfaces_s.ep.rosidl_typesupport_c.c\n'}
+[190.551262] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces/libfleet_interfaces__rosidl_generator_py.so\n'}
+[190.572353] (-) TimerEvent: {}
+[190.674269] (-) TimerEvent: {}
+[190.681449] (fleet_interfaces) StdoutLine: {'line': b"Listing '/home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces'...\n"}
+[190.681782] (fleet_interfaces) StdoutLine: {'line': b"Compiling '/home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces/__init__.py'...\n"}
+[190.681883] (fleet_interfaces) StdoutLine: {'line': b"Listing '/home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces/msg'...\n"}
+[190.681994] (fleet_interfaces) StdoutLine: {'line': b"Compiling '/home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces/msg/__init__.py'...\n"}
+[190.682083] (fleet_interfaces) StdoutLine: {'line': b"Compiling '/home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces/msg/_fleet_command.py'...\n"}
+[190.682170] (fleet_interfaces) StdoutLine: {'line': b"Compiling '/home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces/msg/_robot_status.py'...\n"}
+[190.682253] (fleet_interfaces) StdoutLine: {'line': b"Listing '/home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces/srv'...\n"}
+[190.682347] (fleet_interfaces) StdoutLine: {'line': b"Compiling '/home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces/srv/__init__.py'...\n"}
+[190.682431] (fleet_interfaces) StdoutLine: {'line': b"Compiling '/home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces/srv/_assign_task.py'...\n"}
+[190.682516] (fleet_interfaces) StdoutLine: {'line': b"Compiling '/home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces/srv/_get_fleet_status.py'...\n"}
+[190.700653] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces/fleet_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[190.701487] (fleet_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces/fleet_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[190.703003] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces/fleet_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[190.703545] (fleet_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces/fleet_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[190.705323] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces/fleet_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[190.706077] (fleet_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces/fleet_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[190.706729] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/lib/libfleet_interfaces__rosidl_generator_py.so\n'}
+[190.707534] (fleet_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/abdelghafour/ros2_ws/install/fleet_interfaces/lib/libfleet_interfaces__rosidl_generator_py.so" to ""\n'}
+[190.707651] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/msg/RobotStatus.idl\n'}
+[190.707877] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/msg/FleetCommand.idl\n'}
+[190.709235] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/srv/AssignTask.idl\n'}
+[190.709826] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/srv/GetFleetStatus.idl\n'}
+[190.709979] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/msg/RobotStatus.msg\n'}
+[190.710298] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/msg/FleetCommand.msg\n'}
+[190.710617] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/srv/AssignTask.srv\n'}
+[190.710734] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/srv/AssignTask_Request.msg\n'}
+[190.710835] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/srv/AssignTask_Response.msg\n'}
+[190.710948] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/srv/GetFleetStatus.srv\n'}
+[190.711048] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/srv/GetFleetStatus_Request.msg\n'}
+[190.711150] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/srv/GetFleetStatus_Response.msg\n'}
+[190.711299] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/ament_index/resource_index/package_run_dependencies/fleet_interfaces\n'}
+[190.711482] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/ament_index/resource_index/parent_prefix_path/fleet_interfaces\n'}
+[190.713704] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/environment/ament_prefix_path.sh\n'}
+[190.714325] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/environment/ament_prefix_path.dsv\n'}
+[190.714577] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/environment/path.sh\n'}
+[190.714696] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/environment/path.dsv\n'}
+[190.714893] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/local_setup.bash\n'}
+[190.715108] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/local_setup.sh\n'}
+[190.715316] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/local_setup.zsh\n'}
+[190.715530] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/local_setup.dsv\n'}
+[190.715737] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/package.dsv\n'}
+[190.715828] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/ament_index/resource_index/packages/fleet_interfaces\n'}
+[190.718994] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/cmake/export_fleet_interfaces__rosidl_generator_cExport.cmake\n'}
+[190.719558] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/cmake/export_fleet_interfaces__rosidl_generator_cExport-noconfig.cmake\n'}
+[190.719675] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/cmake/export_fleet_interfaces__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[190.719772] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/cmake/export_fleet_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[190.719868] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/cmake/fleet_interfaces__rosidl_typesupport_introspection_cExport.cmake\n'}
+[190.719964] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/cmake/fleet_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[190.720571] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/cmake/fleet_interfaces__rosidl_typesupport_cExport.cmake\n'}
+[190.720949] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/cmake/fleet_interfaces__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[190.721011] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/cmake/export_fleet_interfaces__rosidl_generator_cppExport.cmake\n'}
+[190.721068] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/cmake/export_fleet_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[190.721121] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/cmake/export_fleet_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[190.721184] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/cmake/fleet_interfaces__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[190.721527] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/cmake/fleet_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[190.722293] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/cmake/fleet_interfaces__rosidl_typesupport_cppExport.cmake\n'}
+[190.722580] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/cmake/fleet_interfaces__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[190.723689] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/cmake/export_fleet_interfaces__rosidl_generator_pyExport.cmake\n'}
+[190.725479] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/cmake/export_fleet_interfaces__rosidl_generator_pyExport-noconfig.cmake\n'}
+[190.726433] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/cmake/rosidl_cmake-extras.cmake\n'}
+[190.726548] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[190.727085] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[190.727208] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[190.727302] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[190.729255] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[190.730896] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[190.731035] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/cmake/fleet_interfacesConfig.cmake\n'}
+[190.731127] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/cmake/fleet_interfacesConfig-version.cmake\n'}
+[190.731237] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/package.xml\n'}
+[190.741283] (fleet_interfaces) CommandEnded: {'returncode': 0}
+[190.774845] (-) TimerEvent: {}
+[190.878759] (-) TimerEvent: {}
+[190.979708] (-) TimerEvent: {}
+[191.081196] (-) TimerEvent: {}
+[191.186282] (-) TimerEvent: {}
+[191.288286] (-) TimerEvent: {}
+[191.397629] (-) TimerEvent: {}
+[191.512198] (-) TimerEvent: {}
+[191.613467] (-) TimerEvent: {}
+[191.714062] (-) TimerEvent: {}
+[191.815703] (-) TimerEvent: {}
+[191.920871] (-) TimerEvent: {}
+[192.008425] (fleet_interfaces) JobEnded: {'identifier': 'fleet_interfaces', 'rc': 0}
+[192.014827] (-) EventReactorShutdown: {}

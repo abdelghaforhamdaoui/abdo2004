@@ -1,0 +1,30 @@
+[2.462s] Invoking command in '/home/abdelghafour/ros2_ws/src/service_practice': PYTHONPATH=/home/abdelghafour/ros2_ws/build/service_practice/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abdelghafour/ros2_ws/install/service_practice/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/service_practice build --build-base /home/abdelghafour/ros2_ws/build/service_practice/build install --record /home/abdelghafour/ros2_ws/build/service_practice/install.log --single-version-externally-managed install_data
+[3.480s] running egg_info
+[3.481s] writing ../../build/service_practice/service_practice.egg-info/PKG-INFO
+[3.483s] writing dependency_links to ../../build/service_practice/service_practice.egg-info/dependency_links.txt
+[3.484s] writing entry points to ../../build/service_practice/service_practice.egg-info/entry_points.txt
+[3.484s] writing requirements to ../../build/service_practice/service_practice.egg-info/requires.txt
+[3.484s] writing top-level names to ../../build/service_practice/service_practice.egg-info/top_level.txt
+[3.492s] reading manifest file '../../build/service_practice/service_practice.egg-info/SOURCES.txt'
+[3.500s] writing manifest file '../../build/service_practice/service_practice.egg-info/SOURCES.txt'
+[3.500s] running build
+[3.500s] running build_py
+[3.501s] copying service_practice/turtle_validator_server.py -> /home/abdelghafour/ros2_ws/build/service_practice/build/lib/service_practice
+[3.503s] copying service_practice/turtle_control_client.py -> /home/abdelghafour/ros2_ws/build/service_practice/build/lib/service_practice
+[3.503s] running install
+[3.504s] running install_lib
+[3.512s] copying /home/abdelghafour/ros2_ws/build/service_practice/build/lib/service_practice/turtle_validator_server.py -> /home/abdelghafour/ros2_ws/install/service_practice/lib/python3.10/site-packages/service_practice
+[3.515s] copying /home/abdelghafour/ros2_ws/build/service_practice/build/lib/service_practice/turtle_control_client.py -> /home/abdelghafour/ros2_ws/install/service_practice/lib/python3.10/site-packages/service_practice
+[3.518s] byte-compiling /home/abdelghafour/ros2_ws/install/service_practice/lib/python3.10/site-packages/service_practice/turtle_validator_server.py to turtle_validator_server.cpython-310.pyc
+[3.518s] byte-compiling /home/abdelghafour/ros2_ws/install/service_practice/lib/python3.10/site-packages/service_practice/turtle_control_client.py to turtle_control_client.cpython-310.pyc
+[3.524s] running install_data
+[3.525s] running install_egg_info
+[3.528s] removing '/home/abdelghafour/ros2_ws/install/service_practice/lib/python3.10/site-packages/service_practice-0.0.0-py3.10.egg-info' (and everything under it)
+[3.530s] Copying ../../build/service_practice/service_practice.egg-info to /home/abdelghafour/ros2_ws/install/service_practice/lib/python3.10/site-packages/service_practice-0.0.0-py3.10.egg-info
+[3.534s] running install_scripts
+[3.663s] Installing add_client script to /home/abdelghafour/ros2_ws/install/service_practice/lib/service_practice
+[3.665s] Installing add_server script to /home/abdelghafour/ros2_ws/install/service_practice/lib/service_practice
+[3.669s] Installing turtle_control script to /home/abdelghafour/ros2_ws/install/service_practice/lib/service_practice
+[3.669s] Installing turtle_validator script to /home/abdelghafour/ros2_ws/install/service_practice/lib/service_practice
+[3.669s] writing list of installed files to '/home/abdelghafour/ros2_ws/build/service_practice/install.log'
+[3.869s] Invoked command in '/home/abdelghafour/ros2_ws/src/service_practice' returned '0': PYTHONPATH=/home/abdelghafour/ros2_ws/build/service_practice/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abdelghafour/ros2_ws/install/service_practice/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/service_practice build --build-base /home/abdelghafour/ros2_ws/build/service_practice/build install --record /home/abdelghafour/ros2_ws/build/service_practice/install.log --single-version-externally-managed install_data

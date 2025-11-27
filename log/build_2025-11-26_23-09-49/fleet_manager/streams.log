@@ -1,0 +1,50 @@
+[4.549s] Invoking command in '/home/abdelghafour/ros2_ws/src/fleet_manager': CMAKE_PREFIX_PATH=/home/abdelghafour/ros2_ws/install/fleet_interfaces:/home/abdelghafour/ros2_ws/install/simple_interfaces LD_LIBRARY_PATH=/home/abdelghafour/ros2_ws/install/fleet_interfaces/lib:/home/abdelghafour/ros2_ws/install/simple_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/home/abdelghafour/ros2_ws/build/fleet_manager/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abdelghafour/ros2_ws/install/fleet_manager/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/fleet_manager build --build-base /home/abdelghafour/ros2_ws/build/fleet_manager/build install --record /home/abdelghafour/ros2_ws/build/fleet_manager/install.log --single-version-externally-managed install_data
+[5.432s] running egg_info
+[5.436s] creating ../../build/fleet_manager/fleet_manager.egg-info
+[5.439s] writing ../../build/fleet_manager/fleet_manager.egg-info/PKG-INFO
+[5.440s] writing dependency_links to ../../build/fleet_manager/fleet_manager.egg-info/dependency_links.txt
+[5.441s] writing entry points to ../../build/fleet_manager/fleet_manager.egg-info/entry_points.txt
+[5.441s] writing requirements to ../../build/fleet_manager/fleet_manager.egg-info/requires.txt
+[5.441s] writing top-level names to ../../build/fleet_manager/fleet_manager.egg-info/top_level.txt
+[5.445s] writing manifest file '../../build/fleet_manager/fleet_manager.egg-info/SOURCES.txt'
+[5.449s] reading manifest file '../../build/fleet_manager/fleet_manager.egg-info/SOURCES.txt'
+[5.452s] writing manifest file '../../build/fleet_manager/fleet_manager.egg-info/SOURCES.txt'
+[5.519s] running build
+[5.519s] running build_py
+[5.520s] creating /home/abdelghafour/ros2_ws/build/fleet_manager/build
+[5.520s] creating /home/abdelghafour/ros2_ws/build/fleet_manager/build/lib
+[5.520s] creating /home/abdelghafour/ros2_ws/build/fleet_manager/build/lib/fleet_manager
+[5.520s] copying fleet_manager/robot_simulator.py -> /home/abdelghafour/ros2_ws/build/fleet_manager/build/lib/fleet_manager
+[5.520s] copying fleet_manager/__init__.py -> /home/abdelghafour/ros2_ws/build/fleet_manager/build/lib/fleet_manager
+[5.520s] copying fleet_manager/fleet_monitor.py -> /home/abdelghafour/ros2_ws/build/fleet_manager/build/lib/fleet_manager
+[5.520s] running install
+[5.520s] running install_lib
+[5.523s] creating /home/abdelghafour/ros2_ws/install/fleet_manager/lib/python3.10/site-packages/fleet_manager
+[5.524s] copying /home/abdelghafour/ros2_ws/build/fleet_manager/build/lib/fleet_manager/robot_simulator.py -> /home/abdelghafour/ros2_ws/install/fleet_manager/lib/python3.10/site-packages/fleet_manager
+[5.524s] copying /home/abdelghafour/ros2_ws/build/fleet_manager/build/lib/fleet_manager/__init__.py -> /home/abdelghafour/ros2_ws/install/fleet_manager/lib/python3.10/site-packages/fleet_manager
+[5.524s] copying /home/abdelghafour/ros2_ws/build/fleet_manager/build/lib/fleet_manager/fleet_monitor.py -> /home/abdelghafour/ros2_ws/install/fleet_manager/lib/python3.10/site-packages/fleet_manager
+[5.527s] byte-compiling /home/abdelghafour/ros2_ws/install/fleet_manager/lib/python3.10/site-packages/fleet_manager/robot_simulator.py to robot_simulator.cpython-310.pyc
+[5.542s] byte-compiling /home/abdelghafour/ros2_ws/install/fleet_manager/lib/python3.10/site-packages/fleet_manager/__init__.py to __init__.cpython-310.pyc
+[5.542s] byte-compiling /home/abdelghafour/ros2_ws/install/fleet_manager/lib/python3.10/site-packages/fleet_manager/fleet_monitor.py to fleet_monitor.cpython-310.pyc
+[5.552s] running install_data
+[5.554s] creating /home/abdelghafour/ros2_ws/install/fleet_manager/share/ament_index
+[5.554s] creating /home/abdelghafour/ros2_ws/install/fleet_manager/share/ament_index/resource_index
+[5.555s] creating /home/abdelghafour/ros2_ws/install/fleet_manager/share/ament_index/resource_index/packages
+[5.558s] copying resource/fleet_manager -> /home/abdelghafour/ros2_ws/install/fleet_manager/share/ament_index/resource_index/packages
+[5.558s] copying package.xml -> /home/abdelghafour/ros2_ws/install/fleet_manager/share/fleet_manager
+[5.558s] creating /home/abdelghafour/ros2_ws/install/fleet_manager/share/fleet_manager/launch
+[5.558s] copying launch/multi_robot_fleet.launch.py -> /home/abdelghafour/ros2_ws/install/fleet_manager/share/fleet_manager/launch
+[5.561s] copying launch/single_robot.launch.py -> /home/abdelghafour/ros2_ws/install/fleet_manager/share/fleet_manager/launch
+[5.567s] creating /home/abdelghafour/ros2_ws/install/fleet_manager/share/fleet_manager/config
+[5.567s] copying config/multi_robot_fleet.yaml -> /home/abdelghafour/ros2_ws/install/fleet_manager/share/fleet_manager/config
+[5.570s] copying config/cleaner_robot.yaml -> /home/abdelghafour/ros2_ws/install/fleet_manager/share/fleet_manager/config
+[5.570s] copying config/fleet_monitor.yaml -> /home/abdelghafour/ros2_ws/install/fleet_manager/share/fleet_manager/config
+[5.570s] copying config/scout_robot.yaml -> /home/abdelghafour/ros2_ws/install/fleet_manager/share/fleet_manager/config
+[5.573s] copying config/transporter_robot.yaml -> /home/abdelghafour/ros2_ws/install/fleet_manager/share/fleet_manager/config
+[5.573s] running install_egg_info
+[5.578s] Copying ../../build/fleet_manager/fleet_manager.egg-info to /home/abdelghafour/ros2_ws/install/fleet_manager/lib/python3.10/site-packages/fleet_manager-1.0.0-py3.10.egg-info
+[5.583s] running install_scripts
+[5.654s] Installing fleet_monitor script to /home/abdelghafour/ros2_ws/install/fleet_manager/lib/fleet_manager
+[5.657s] Installing robot_simulator script to /home/abdelghafour/ros2_ws/install/fleet_manager/lib/fleet_manager
+[5.662s] writing list of installed files to '/home/abdelghafour/ros2_ws/build/fleet_manager/install.log'
+[5.746s] Invoked command in '/home/abdelghafour/ros2_ws/src/fleet_manager' returned '0': CMAKE_PREFIX_PATH=/home/abdelghafour/ros2_ws/install/fleet_interfaces:/home/abdelghafour/ros2_ws/install/simple_interfaces LD_LIBRARY_PATH=/home/abdelghafour/ros2_ws/install/fleet_interfaces/lib:/home/abdelghafour/ros2_ws/install/simple_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/home/abdelghafour/ros2_ws/build/fleet_manager/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abdelghafour/ros2_ws/install/fleet_manager/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/fleet_manager build --build-base /home/abdelghafour/ros2_ws/build/fleet_manager/build install --record /home/abdelghafour/ros2_ws/build/fleet_manager/install.log --single-version-externally-managed install_data

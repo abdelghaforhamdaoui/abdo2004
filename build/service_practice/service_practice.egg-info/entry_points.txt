@@ -1,0 +1,6 @@
+[console_scripts]
+add_client = service_practice.add_client:main
+add_server = service_practice.add_server:main
+turtle_control = service_practice.turtle_control_client:main
+turtle_validator = service_practice.turtle_validator_server:main
+

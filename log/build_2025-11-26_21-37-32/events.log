@@ -1,0 +1,222 @@
+[0.000000] (-) TimerEvent: {}
+[0.000774] (-) JobUnselected: {'identifier': 'my_first_package'}
+[0.001131] (service_practice) JobQueued: {'identifier': 'service_practice', 'dependencies': OrderedDict()}
+[0.001365] (service_practice) JobStarted: {'identifier': 'service_practice'}
+[0.096923] (-) TimerEvent: {}
+[0.198848] (-) TimerEvent: {}
+[0.306670] (-) TimerEvent: {}
+[0.411021] (-) TimerEvent: {}
+[0.513812] (-) TimerEvent: {}
+[0.620639] (-) TimerEvent: {}
+[0.740000] (-) TimerEvent: {}
+[0.894947] (-) TimerEvent: {}
+[1.072189] (-) TimerEvent: {}
+[1.187211] (-) TimerEvent: {}
+[1.304047] (-) TimerEvent: {}
+[1.408620] (-) TimerEvent: {}
+[1.511734] (-) TimerEvent: {}
+[1.613289] (-) TimerEvent: {}
+[1.722177] (-) TimerEvent: {}
+[1.838304] (-) TimerEvent: {}
+[1.944869] (-) TimerEvent: {}
+[2.047921] (-) TimerEvent: {}
+[2.151110] (-) TimerEvent: {}
+[2.259796] (-) TimerEvent: {}
+[2.361950] (-) TimerEvent: {}
+[2.467462] (-) TimerEvent: {}
+[2.596872] (-) TimerEvent: {}
+[2.698943] (-) TimerEvent: {}
+[2.803862] (-) TimerEvent: {}
+[2.905825] (-) TimerEvent: {}
+[3.007235] (-) TimerEvent: {}
+[3.114338] (-) TimerEvent: {}
+[3.220257] (-) TimerEvent: {}
+[3.324807] (-) TimerEvent: {}
+[3.425951] (-) TimerEvent: {}
+[3.530262] (-) TimerEvent: {}
+[3.631672] (-) TimerEvent: {}
+[3.734292] (-) TimerEvent: {}
+[3.843333] (-) TimerEvent: {}
+[3.946770] (-) TimerEvent: {}
+[4.047805] (-) TimerEvent: {}
+[4.150546] (-) TimerEvent: {}
+[4.251196] (-) TimerEvent: {}
+[4.354689] (-) TimerEvent: {}
+[4.456752] (-) TimerEvent: {}
+[4.558165] (-) TimerEvent: {}
+[4.675306] (-) TimerEvent: {}
+[4.930515] (-) TimerEvent: {}
+[5.052982] (-) TimerEvent: {}
+[5.163103] (-) TimerEvent: {}
+[5.324091] (-) TimerEvent: {}
+[5.425210] (-) TimerEvent: {}
+[5.529685] (-) TimerEvent: {}
+[5.633067] (-) TimerEvent: {}
+[5.739511] (-) TimerEvent: {}
+[5.846043] (-) TimerEvent: {}
+[5.948118] (-) TimerEvent: {}
+[6.051546] (-) TimerEvent: {}
+[6.162045] (-) TimerEvent: {}
+[6.263237] (-) TimerEvent: {}
+[6.380843] (-) TimerEvent: {}
+[6.486035] (-) TimerEvent: {}
+[6.591904] (-) TimerEvent: {}
+[6.692750] (-) TimerEvent: {}
+[6.796018] (-) TimerEvent: {}
+[6.901011] (-) TimerEvent: {}
+[7.005002] (-) TimerEvent: {}
+[7.107147] (-) TimerEvent: {}
+[7.219241] (-) TimerEvent: {}
+[7.322783] (-) TimerEvent: {}
+[7.426099] (-) TimerEvent: {}
+[7.527081] (-) TimerEvent: {}
+[7.629354] (-) TimerEvent: {}
+[7.731075] (-) TimerEvent: {}
+[7.841626] (-) TimerEvent: {}
+[7.946246] (-) TimerEvent: {}
+[8.047979] (-) TimerEvent: {}
+[8.149297] (-) TimerEvent: {}
+[8.262236] (-) TimerEvent: {}
+[8.366389] (-) TimerEvent: {}
+[8.467612] (-) TimerEvent: {}
+[8.568846] (-) TimerEvent: {}
+[8.672502] (-) TimerEvent: {}
+[8.775212] (-) TimerEvent: {}
+[8.877960] (-) TimerEvent: {}
+[8.986901] (-) TimerEvent: {}
+[9.090686] (-) TimerEvent: {}
+[9.191738] (-) TimerEvent: {}
+[9.292928] (-) TimerEvent: {}
+[9.394628] (-) TimerEvent: {}
+[9.495934] (-) TimerEvent: {}
+[9.596951] (-) TimerEvent: {}
+[9.703291] (-) TimerEvent: {}
+[9.804316] (-) TimerEvent: {}
+[9.905587] (-) TimerEvent: {}
+[10.006481] (-) TimerEvent: {}
+[10.107847] (-) TimerEvent: {}
+[10.213836] (-) TimerEvent: {}
+[10.315278] (-) TimerEvent: {}
+[10.416748] (-) TimerEvent: {}
+[10.519902] (-) TimerEvent: {}
+[10.632183] (-) TimerEvent: {}
+[10.733717] (-) TimerEvent: {}
+[10.836048] (-) TimerEvent: {}
+[10.945488] (-) TimerEvent: {}
+[11.055360] (-) TimerEvent: {}
+[11.156977] (-) TimerEvent: {}
+[11.257602] (-) TimerEvent: {}
+[11.359121] (-) TimerEvent: {}
+[11.460561] (-) TimerEvent: {}
+[11.563071] (-) TimerEvent: {}
+[11.668801] (-) TimerEvent: {}
+[11.770441] (-) TimerEvent: {}
+[11.878728] (-) TimerEvent: {}
+[11.980405] (-) TimerEvent: {}
+[12.083901] (-) TimerEvent: {}
+[12.186043] (-) TimerEvent: {}
+[12.287835] (-) TimerEvent: {}
+[12.390366] (-) TimerEvent: {}
+[12.493232] (-) TimerEvent: {}
+[12.594977] (-) TimerEvent: {}
+[12.696890] (-) TimerEvent: {}
+[12.798633] (-) TimerEvent: {}
+[12.902341] (-) TimerEvent: {}
+[13.003918] (-) TimerEvent: {}
+[13.106408] (-) TimerEvent: {}
+[13.210794] (-) TimerEvent: {}
+[13.312118] (-) TimerEvent: {}
+[13.413545] (-) TimerEvent: {}
+[13.514982] (-) TimerEvent: {}
+[13.618125] (-) TimerEvent: {}
+[13.724457] (-) TimerEvent: {}
+[13.825713] (-) TimerEvent: {}
+[13.927000] (-) TimerEvent: {}
+[14.028492] (-) TimerEvent: {}
+[14.129654] (-) TimerEvent: {}
+[14.231365] (-) TimerEvent: {}
+[14.333679] (-) TimerEvent: {}
+[14.437840] (-) TimerEvent: {}
+[14.538623] (-) TimerEvent: {}
+[14.641425] (-) TimerEvent: {}
+[14.744763] (-) TimerEvent: {}
+[14.846164] (-) TimerEvent: {}
+[14.952175] (-) TimerEvent: {}
+[15.055347] (-) TimerEvent: {}
+[15.160548] (-) TimerEvent: {}
+[15.270637] (-) TimerEvent: {}
+[15.299871] (service_practice) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/service_practice', 'build', '--build-base', '/home/abdelghafour/ros2_ws/build/service_practice/build', 'install', '--record', '/home/abdelghafour/ros2_ws/build/service_practice/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/abdelghafour/ros2_ws/src/service_practice', 'env': {'PYTHON_BASIC_REPL': '1', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'abdelghafour', 'LC_TIME': 'ar_MA.UTF-8', 'XDG_SESSION_TYPE': 'wayland', 'GIT_ASKPASS': '/usr/share/code/resources/app/extensions/git/dist/askpass.sh', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/abdelghafour', 'CHROME_DESKTOP': 'code.desktop', 'OLDPWD': '/home/abdelghafour/ros2_ws', 'TERM_PROGRAM_VERSION': '1.106.2', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'VSCODE_GIT_ASKPASS_MAIN': '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js', 'LC_MONETARY': 'ar_MA.UTF-8', 'VSCODE_GIT_ASKPASS_NODE': '/usr/share/code/code', 'PYDEVD_DISABLE_FILE_VALIDATION': '1', 'SYSTEMD_EXEC_PID': '28001', 'BUNDLED_DEBUGPY_PATH': '/home/abdelghafour/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/libs/debugpy', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/abdelghafour/ros2_ws/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'abdelghafour', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'abdelghafour', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/abdelghafour/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/scripts/noConfigScripts', 'SESSION_MANAGER': 'local/abdelghafour-VirtualBox:@/tmp/.ICE-unix/2016,unix/abdelghafour-VirtualBox:/tmp/.ICE-unix/2016', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'ar_MA.UTF-8', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/5ce2464b_2bbc_4e3c_8e63_98da9650a614', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'x11', 'DISPLAY': ':0', 'VSCODE_DEBUGPY_ADAPTER_ENDPOINTS': '/home/abdelghafour/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-865d9ed4d6193232.txt', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'Unity', 'PYTHONSTARTUP': '/home/abdelghafour/.config/Code/User/workspaceStorage/3f03ec74a1e065b491ba309063956631/ms-python.python/pythonrc.py', 'LC_TELEPHONE': 'ar_MA.UTF-8', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.WOFIG3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-e4ae52edb9.sock', 'GNOME_TERMINAL_SERVICE': ':1.202', 'TERM_PROGRAM': 'vscode', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/abdelghafour/ros2_ws/install/service_practice:/home/abdelghafour/ros2_ws/install/my_first_package:/opt/ros/humble', 'ORIGINAL_XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'SHELL': '/bin/bash', 'LC_NAME': 'ar_MA.UTF-8', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'ar_MA.UTF-8', 'LC_IDENTIFICATION': 'ar_MA.UTF-8', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/abdelghafour/ros2_ws/build/service_practice', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/abdelghafour/ros2_ws/build/service_practice/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abdelghafour/ros2_ws/install/service_practice/lib/python3.10/site-packages:/home/abdelghafour/ros2_ws/install/service_practice/lib/python3.10/site-packages:/home/abdelghafour/ros2_ws/install/my_first_package/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'LC_NUMERIC': 'ar_MA.UTF-8', 'LC_PAPER': 'ar_MA.UTF-8', 'COLCON': '1', 'VTE_VERSION': '6800'}, 'shell': False}
+[15.371845] (-) TimerEvent: {}
+[15.481698] (-) TimerEvent: {}
+[15.585064] (-) TimerEvent: {}
+[15.692449] (-) TimerEvent: {}
+[15.793865] (-) TimerEvent: {}
+[15.897587] (-) TimerEvent: {}
+[16.000147] (-) TimerEvent: {}
+[16.103743] (-) TimerEvent: {}
+[16.205226] (-) TimerEvent: {}
+[16.307980] (-) TimerEvent: {}
+[16.412577] (-) TimerEvent: {}
+[16.514380] (-) TimerEvent: {}
+[16.616769] (-) TimerEvent: {}
+[16.659820] (service_practice) StdoutLine: {'line': b'running egg_info\n'}
+[16.671356] (service_practice) StdoutLine: {'line': b'writing ../../build/service_practice/service_practice.egg-info/PKG-INFO\n'}
+[16.717895] (-) TimerEvent: {}
+[16.822842] (-) TimerEvent: {}
+[16.924281] (-) TimerEvent: {}
+[17.031018] (-) TimerEvent: {}
+[17.132049] (-) TimerEvent: {}
+[17.233902] (-) TimerEvent: {}
+[17.337923] (-) TimerEvent: {}
+[17.444811] (-) TimerEvent: {}
+[17.549965] (-) TimerEvent: {}
+[17.602368] (service_practice) StdoutLine: {'line': b'writing dependency_links to ../../build/service_practice/service_practice.egg-info/dependency_links.txt\n'}
+[17.602774] (service_practice) StdoutLine: {'line': b'writing entry points to ../../build/service_practice/service_practice.egg-info/entry_points.txt\n'}
+[17.633069] (service_practice) StdoutLine: {'line': b'writing requirements to ../../build/service_practice/service_practice.egg-info/requires.txt\n'}
+[17.647139] (service_practice) StdoutLine: {'line': b'writing top-level names to ../../build/service_practice/service_practice.egg-info/top_level.txt\n'}
+[17.651378] (-) TimerEvent: {}
+[17.758467] (-) TimerEvent: {}
+[17.862538] (-) TimerEvent: {}
+[17.963533] (-) TimerEvent: {}
+[17.978735] (service_practice) StdoutLine: {'line': b"reading manifest file '../../build/service_practice/service_practice.egg-info/SOURCES.txt'\n"}
+[17.987101] (service_practice) StdoutLine: {'line': b"writing manifest file '../../build/service_practice/service_practice.egg-info/SOURCES.txt'\n"}
+[17.993761] (service_practice) StdoutLine: {'line': b'running build\n'}
+[17.994065] (service_practice) StdoutLine: {'line': b'running build_py\n'}
+[17.996337] (service_practice) StdoutLine: {'line': b'copying service_practice/add_client.py -> /home/abdelghafour/ros2_ws/build/service_practice/build/lib/service_practice\n'}
+[18.002405] (service_practice) StdoutLine: {'line': b'running install\n'}
+[18.005270] (service_practice) StdoutLine: {'line': b'running install_lib\n'}
+[18.005941] (service_practice) StdoutLine: {'line': b'copying /home/abdelghafour/ros2_ws/build/service_practice/build/lib/service_practice/add_client.py -> /home/abdelghafour/ros2_ws/install/service_practice/lib/python3.10/site-packages/service_practice\n'}
+[18.014287] (service_practice) StdoutLine: {'line': b'byte-compiling /home/abdelghafour/ros2_ws/install/service_practice/lib/python3.10/site-packages/service_practice/add_client.py to add_client.cpython-310.pyc\n'}
+[18.016749] (service_practice) StdoutLine: {'line': b'running install_data\n'}
+[18.017025] (service_practice) StdoutLine: {'line': b'running install_egg_info\n'}
+[18.029268] (service_practice) StdoutLine: {'line': b"removing '/home/abdelghafour/ros2_ws/install/service_practice/lib/python3.10/site-packages/service_practice-0.0.0-py3.10.egg-info' (and everything under it)\n"}
+[18.031083] (service_practice) StdoutLine: {'line': b'Copying ../../build/service_practice/service_practice.egg-info to /home/abdelghafour/ros2_ws/install/service_practice/lib/python3.10/site-packages/service_practice-0.0.0-py3.10.egg-info\n'}
+[18.033335] (service_practice) StdoutLine: {'line': b'running install_scripts\n'}
+[18.063964] (-) TimerEvent: {}
+[18.146958] (service_practice) StdoutLine: {'line': b'Installing add_client script to /home/abdelghafour/ros2_ws/install/service_practice/lib/service_practice\n'}
+[18.147411] (service_practice) StdoutLine: {'line': b'Installing add_server script to /home/abdelghafour/ros2_ws/install/service_practice/lib/service_practice\n'}
+[18.151883] (service_practice) StdoutLine: {'line': b"writing list of installed files to '/home/abdelghafour/ros2_ws/build/service_practice/install.log'\n"}
+[18.165583] (-) TimerEvent: {}
+[18.270041] (-) TimerEvent: {}
+[18.296088] (service_practice) CommandEnded: {'returncode': 0}
+[18.370616] (-) TimerEvent: {}
+[18.481181] (-) TimerEvent: {}
+[18.583797] (-) TimerEvent: {}
+[18.694113] (-) TimerEvent: {}
+[18.796267] (-) TimerEvent: {}
+[18.898804] (-) TimerEvent: {}
+[19.003556] (-) TimerEvent: {}
+[19.106524] (-) TimerEvent: {}
+[19.210408] (-) TimerEvent: {}
+[19.312550] (-) TimerEvent: {}
+[19.414001] (-) TimerEvent: {}
+[19.519130] (-) TimerEvent: {}
+[19.620748] (-) TimerEvent: {}
+[19.723849] (-) TimerEvent: {}
+[19.827405] (-) TimerEvent: {}
+[19.932104] (-) TimerEvent: {}
+[20.036077] (-) TimerEvent: {}
+[20.136878] (-) TimerEvent: {}
+[20.240350] (-) TimerEvent: {}
+[20.279273] (service_practice) JobEnded: {'identifier': 'service_practice', 'rc': 0}
+[20.285086] (-) EventReactorShutdown: {}

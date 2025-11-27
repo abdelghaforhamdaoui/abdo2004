@@ -1,0 +1,412 @@
+[0.000000] (-) TimerEvent: {}
+[0.008398] (-) JobUnselected: {'identifier': 'my_first_package'}
+[0.008702] (-) JobUnselected: {'identifier': 'service_practice'}
+[0.008854] (simple_interfaces) JobQueued: {'identifier': 'simple_interfaces', 'dependencies': OrderedDict()}
+[0.009583] (simple_interfaces) JobStarted: {'identifier': 'simple_interfaces'}
+[0.068691] (simple_interfaces) JobProgress: {'identifier': 'simple_interfaces', 'progress': 'cmake'}
+[0.073339] (simple_interfaces) Command: {'cmd': ['/usr/bin/cmake', '/home/abdelghafour/ros2_ws/src/simple_interfaces', '-DCMAKE_INSTALL_PREFIX=/home/abdelghafour/ros2_ws/install/simple_interfaces'], 'cwd': '/home/abdelghafour/ros2_ws/build/simple_interfaces', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'abdelghafour'), ('LC_TIME', 'ar_MA.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/abdelghafour'), ('OLDPWD', '/home/abdelghafour/ros2_ws/src/simple_interfaces'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'ar_MA.UTF-8'), ('SYSTEMD_EXEC_PID', '2052'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/abdelghafour/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'abdelghafour'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'abdelghafour'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/abdelghafour-VirtualBox:@/tmp/.ICE-unix/2016,unix/abdelghafour-VirtualBox:/tmp/.ICE-unix/2016'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'ar_MA.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/331d788e_6e7d_4529_aef6_914acf3acc53'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'ar_MA.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.WOFIG3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.246'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/abdelghafour/ros2_ws/install/service_practice:/home/abdelghafour/ros2_ws/install/my_first_package:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'ar_MA.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'ar_MA.UTF-8'), ('LC_IDENTIFICATION', 'ar_MA.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/abdelghafour/ros2_ws/build/simple_interfaces'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/abdelghafour/ros2_ws/install/service_practice/lib/python3.10/site-packages:/home/abdelghafour/ros2_ws/install/my_first_package/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'ar_MA.UTF-8'), ('LC_PAPER', 'ar_MA.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/abdelghafour/ros2_ws/install/service_practice:/home/abdelghafour/ros2_ws/install/my_first_package:/opt/ros/humble')]), 'shell': False}
+[0.166167] (-) TimerEvent: {}
+[0.276095] (-) TimerEvent: {}
+[0.378191] (-) TimerEvent: {}
+[0.482506] (-) TimerEvent: {}
+[0.590281] (-) TimerEvent: {}
+[0.692523] (-) TimerEvent: {}
+[0.793886] (-) TimerEvent: {}
+[0.896376] (-) TimerEvent: {}
+[0.998185] (-) TimerEvent: {}
+[1.099008] (-) TimerEvent: {}
+[1.199529] (-) TimerEvent: {}
+[1.300523] (-) TimerEvent: {}
+[1.401241] (-) TimerEvent: {}
+[1.505430] (-) TimerEvent: {}
+[1.612242] (-) TimerEvent: {}
+[1.714180] (-) TimerEvent: {}
+[1.815992] (-) TimerEvent: {}
+[1.916913] (-) TimerEvent: {}
+[2.022032] (-) TimerEvent: {}
+[2.124521] (-) TimerEvent: {}
+[2.226173] (-) TimerEvent: {}
+[2.230286] (simple_interfaces) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[2.327214] (-) TimerEvent: {}
+[2.428017] (-) TimerEvent: {}
+[2.541053] (-) TimerEvent: {}
+[2.642481] (-) TimerEvent: {}
+[2.744097] (-) TimerEvent: {}
+[2.846968] (-) TimerEvent: {}
+[2.947562] (-) TimerEvent: {}
+[3.055525] (-) TimerEvent: {}
+[3.156972] (-) TimerEvent: {}
+[3.226975] (simple_interfaces) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[3.257272] (-) TimerEvent: {}
+[3.365955] (-) TimerEvent: {}
+[3.399377] (simple_interfaces) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[3.466337] (-) TimerEvent: {}
+[3.568142] (-) TimerEvent: {}
+[3.668953] (-) TimerEvent: {}
+[3.772120] (-) TimerEvent: {}
+[3.802458] (simple_interfaces) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[3.815916] (simple_interfaces) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[3.823523] (simple_interfaces) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[3.853437] (simple_interfaces) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[3.873153] (-) TimerEvent: {}
+[3.891497] (simple_interfaces) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[3.973709] (-) TimerEvent: {}
+[4.074430] (-) TimerEvent: {}
+[4.175957] (-) TimerEvent: {}
+[4.221051] (simple_interfaces) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[4.232263] (simple_interfaces) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[4.233011] (simple_interfaces) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[4.234023] (simple_interfaces) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[4.276638] (-) TimerEvent: {}
+[4.303263] (simple_interfaces) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[4.376884] (-) TimerEvent: {}
+[4.478286] (-) TimerEvent: {}
+[4.602191] (-) TimerEvent: {}
+[4.702877] (-) TimerEvent: {}
+[4.804986] (-) TimerEvent: {}
+[4.808828] (simple_interfaces) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[4.925947] (-) TimerEvent: {}
+[5.064001] (-) TimerEvent: {}
+[5.165016] (-) TimerEvent: {}
+[5.276411] (-) TimerEvent: {}
+[5.378588] (-) TimerEvent: {}
+[5.479860] (-) TimerEvent: {}
+[5.505056] (simple_interfaces) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[5.568889] (simple_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[5.580909] (-) TimerEvent: {}
+[5.631617] (simple_interfaces) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[5.683970] (-) TimerEvent: {}
+[5.786249] (-) TimerEvent: {}
+[5.887748] (-) TimerEvent: {}
+[5.970189] (simple_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[5.988183] (-) TimerEvent: {}
+[6.089486] (-) TimerEvent: {}
+[6.191966] (-) TimerEvent: {}
+[6.292981] (-) TimerEvent: {}
+[6.393950] (-) TimerEvent: {}
+[6.495044] (-) TimerEvent: {}
+[6.595480] (-) TimerEvent: {}
+[6.696186] (-) TimerEvent: {}
+[6.796877] (-) TimerEvent: {}
+[6.851295] (simple_interfaces) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[6.897213] (-) TimerEvent: {}
+[7.011200] (-) TimerEvent: {}
+[7.112891] (-) TimerEvent: {}
+[7.227629] (-) TimerEvent: {}
+[7.277580] (simple_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[7.327890] (-) TimerEvent: {}
+[7.429011] (-) TimerEvent: {}
+[7.530421] (-) TimerEvent: {}
+[7.632045] (-) TimerEvent: {}
+[7.733447] (-) TimerEvent: {}
+[7.832887] (simple_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[7.833946] (-) TimerEvent: {}
+[7.935189] (simple_interfaces) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") \n'}
+[7.935393] (-) TimerEvent: {}
+[7.965045] (simple_interfaces) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[8.036900] (-) TimerEvent: {}
+[8.066178] (simple_interfaces) StdoutLine: {'line': b'-- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") \n'}
+[8.067179] (simple_interfaces) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[8.067417] (simple_interfaces) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[8.067502] (simple_interfaces) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so\n'}
+[8.126560] (simple_interfaces) StdoutLine: {'line': b'-- Found PythonExtra: .so  \n'}
+[8.139157] (-) TimerEvent: {}
+[8.240114] (-) TimerEvent: {}
+[8.341958] (-) TimerEvent: {}
+[8.407299] (simple_interfaces) StdoutLine: {'line': b'-- Configuring done\n'}
+[8.442474] (-) TimerEvent: {}
+[8.477651] (simple_interfaces) StdoutLine: {'line': b'-- Generating done\n'}
+[8.500226] (simple_interfaces) StdoutLine: {'line': b'-- Build files have been written to: /home/abdelghafour/ros2_ws/build/simple_interfaces\n'}
+[8.525398] (simple_interfaces) CommandEnded: {'returncode': 0}
+[8.531769] (simple_interfaces) JobProgress: {'identifier': 'simple_interfaces', 'progress': 'build'}
+[8.531813] (simple_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/abdelghafour/ros2_ws/build/simple_interfaces', '--', '-j5', '-l5'], 'cwd': '/home/abdelghafour/ros2_ws/build/simple_interfaces', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'abdelghafour'), ('LC_TIME', 'ar_MA.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/abdelghafour'), ('OLDPWD', '/home/abdelghafour/ros2_ws/src/simple_interfaces'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'ar_MA.UTF-8'), ('SYSTEMD_EXEC_PID', '2052'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/abdelghafour/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'abdelghafour'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'abdelghafour'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/abdelghafour-VirtualBox:@/tmp/.ICE-unix/2016,unix/abdelghafour-VirtualBox:/tmp/.ICE-unix/2016'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'ar_MA.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/331d788e_6e7d_4529_aef6_914acf3acc53'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'ar_MA.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.WOFIG3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.246'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/abdelghafour/ros2_ws/install/service_practice:/home/abdelghafour/ros2_ws/install/my_first_package:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'ar_MA.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'ar_MA.UTF-8'), ('LC_IDENTIFICATION', 'ar_MA.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/abdelghafour/ros2_ws/build/simple_interfaces'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/abdelghafour/ros2_ws/install/service_practice/lib/python3.10/site-packages:/home/abdelghafour/ros2_ws/install/my_first_package/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'ar_MA.UTF-8'), ('LC_PAPER', 'ar_MA.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/abdelghafour/ros2_ws/install/service_practice:/home/abdelghafour/ros2_ws/install/my_first_package:/opt/ros/humble')]), 'shell': False}
+[8.547141] (-) TimerEvent: {}
+[8.649966] (-) TimerEvent: {}
+[8.656715] (simple_interfaces) StdoutLine: {'line': b'[  3%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[8.698662] (simple_interfaces) StdoutLine: {'line': b'[  6%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[8.741461] (simple_interfaces) StdoutLine: {'line': b'[  6%] Built target ament_cmake_python_copy_simple_interfaces\n'}
+[8.751163] (-) TimerEvent: {}
+[8.879207] (-) TimerEvent: {}
+[9.014368] (-) TimerEvent: {}
+[9.187889] (simple_interfaces) StdoutLine: {'line': b'running egg_info\n'}
+[9.188411] (-) TimerEvent: {}
+[9.188614] (simple_interfaces) StdoutLine: {'line': b'creating simple_interfaces.egg-info\n'}
+[9.188745] (simple_interfaces) StdoutLine: {'line': b'writing simple_interfaces.egg-info/PKG-INFO\n'}
+[9.188845] (simple_interfaces) StdoutLine: {'line': b'writing dependency_links to simple_interfaces.egg-info/dependency_links.txt\n'}
+[9.188996] (simple_interfaces) StdoutLine: {'line': b'writing top-level names to simple_interfaces.egg-info/top_level.txt\n'}
+[9.189288] (simple_interfaces) StdoutLine: {'line': b"writing manifest file 'simple_interfaces.egg-info/SOURCES.txt'\n"}
+[9.189421] (simple_interfaces) StdoutLine: {'line': b"reading manifest file 'simple_interfaces.egg-info/SOURCES.txt'\n"}
+[9.189519] (simple_interfaces) StdoutLine: {'line': b"writing manifest file 'simple_interfaces.egg-info/SOURCES.txt'\n"}
+[9.258649] (simple_interfaces) StdoutLine: {'line': b'[  6%] Built target ament_cmake_python_build_simple_interfaces_egg\n'}
+[9.288998] (-) TimerEvent: {}
+[9.395826] (-) TimerEvent: {}
+[9.497086] (-) TimerEvent: {}
+[9.573923] (simple_interfaces) StdoutLine: {'line': b'[  6%] Built target simple_interfaces__cpp\n'}
+[9.608240] (simple_interfaces) StdoutLine: {'line': b'[  9%] \x1b[32mBuilding C object CMakeFiles/simple_interfaces__rosidl_generator_c.dir/rosidl_generator_c/simple_interfaces/msg/detail/temperature_reading__functions.c.o\x1b[0m\n'}
+[9.608670] (-) TimerEvent: {}
+[9.614485] (simple_interfaces) StdoutLine: {'line': b'[ 12%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[9.616261] (simple_interfaces) StdoutLine: {'line': b'[ 16%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[9.633336] (simple_interfaces) StdoutLine: {'line': b'[ 19%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[9.731598] (-) TimerEvent: {}
+[9.833534] (-) TimerEvent: {}
+[9.939012] (-) TimerEvent: {}
+[10.051530] (-) TimerEvent: {}
+[10.102121] (simple_interfaces) StdoutLine: {'line': b'[ 22%] \x1b[32m\x1b[1mLinking C shared library libsimple_interfaces__rosidl_generator_c.so\x1b[0m\n'}
+[10.155935] (-) TimerEvent: {}
+[10.280024] (-) TimerEvent: {}
+[10.316554] (simple_interfaces) StdoutLine: {'line': b'[ 22%] Built target simple_interfaces__rosidl_generator_c\n'}
+[10.354416] (simple_interfaces) StdoutLine: {'line': b'[ 25%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[10.367828] (simple_interfaces) StdoutLine: {'line': b'[ 29%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[10.381428] (-) TimerEvent: {}
+[10.517449] (-) TimerEvent: {}
+[10.559341] (simple_interfaces) StdoutLine: {'line': b'[ 32%] \x1b[32mBuilding CXX object CMakeFiles/simple_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/simple_interfaces/msg/temperature_reading__type_support.cpp.o\x1b[0m\n'}
+[10.674672] (simple_interfaces) StdoutLine: {'line': b'[ 35%] \x1b[32mBuilding CXX object CMakeFiles/simple_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/simple_interfaces/msg/detail/dds_fastrtps/temperature_reading__type_support.cpp.o\x1b[0m\n'}
+[10.675001] (-) TimerEvent: {}
+[10.698699] (simple_interfaces) StdoutLine: {'line': b'[ 38%] \x1b[32mBuilding CXX object CMakeFiles/simple_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/simple_interfaces/msg/detail/temperature_reading__type_support.cpp.o\x1b[0m\n'}
+[10.783244] (-) TimerEvent: {}
+[10.886717] (-) TimerEvent: {}
+[10.998968] (-) TimerEvent: {}
+[11.100240] (-) TimerEvent: {}
+[11.202211] (-) TimerEvent: {}
+[11.240487] (simple_interfaces) StdoutLine: {'line': b'[ 41%] \x1b[32mBuilding C object CMakeFiles/simple_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/simple_interfaces/msg/detail/temperature_reading__type_support.c.o\x1b[0m\n'}
+[11.289498] (simple_interfaces) StdoutLine: {'line': b'[ 45%] \x1b[32mBuilding CXX object CMakeFiles/simple_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/simple_interfaces/msg/detail/temperature_reading__type_support_c.cpp.o\x1b[0m\n'}
+[11.314595] (-) TimerEvent: {}
+[11.390606] (simple_interfaces) StdoutLine: {'line': b'[ 48%] \x1b[32m\x1b[1mLinking C shared library libsimple_interfaces__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[11.420403] (-) TimerEvent: {}
+[11.521922] (-) TimerEvent: {}
+[11.525926] (simple_interfaces) StdoutLine: {'line': b'[ 48%] Built target simple_interfaces__rosidl_typesupport_introspection_c\n'}
+[11.624308] (simple_interfaces) StdoutLine: {'line': b'[ 51%] \x1b[32m\x1b[1mLinking CXX shared library libsimple_interfaces__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[11.624549] (-) TimerEvent: {}
+[11.656998] (simple_interfaces) StdoutLine: {'line': b'[ 54%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[11.725666] (-) TimerEvent: {}
+[11.818983] (simple_interfaces) StdoutLine: {'line': b'[ 54%] Built target simple_interfaces__rosidl_typesupport_cpp\n'}
+[11.826129] (-) TimerEvent: {}
+[11.895249] (simple_interfaces) StdoutLine: {'line': b'[ 58%] \x1b[32m\x1b[1mLinking CXX shared library libsimple_interfaces__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[11.897007] (simple_interfaces) StdoutLine: {'line': b'[ 61%] \x1b[32m\x1b[1mLinking CXX shared library libsimple_interfaces__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[11.926919] (-) TimerEvent: {}
+[12.054023] (-) TimerEvent: {}
+[12.131890] (simple_interfaces) StdoutLine: {'line': b'[ 61%] Built target simple_interfaces__rosidl_typesupport_introspection_cpp\n'}
+[12.151496] (simple_interfaces) StdoutLine: {'line': b'[ 61%] Built target simple_interfaces__rosidl_typesupport_fastrtps_cpp\n'}
+[12.154755] (-) TimerEvent: {}
+[12.258351] (-) TimerEvent: {}
+[12.359332] (-) TimerEvent: {}
+[12.423310] (simple_interfaces) StdoutLine: {'line': b'[ 64%] \x1b[32m\x1b[1mLinking CXX shared library libsimple_interfaces__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[12.456739] (simple_interfaces) StdoutLine: {'line': b'[ 67%] \x1b[32mBuilding CXX object CMakeFiles/simple_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/simple_interfaces/msg/temperature_reading__type_support.cpp.o\x1b[0m\n'}
+[12.459668] (-) TimerEvent: {}
+[12.533105] (simple_interfaces) StdoutLine: {'line': b'[ 70%] \x1b[32m\x1b[1mLinking CXX shared library libsimple_interfaces__rosidl_typesupport_c.so\x1b[0m\n'}
+[12.583717] (-) TimerEvent: {}
+[12.616266] (simple_interfaces) StdoutLine: {'line': b'[ 70%] Built target simple_interfaces__rosidl_typesupport_fastrtps_c\n'}
+[12.639660] (simple_interfaces) StdoutLine: {'line': b'[ 70%] Built target simple_interfaces__rosidl_typesupport_c\n'}
+[12.684516] (-) TimerEvent: {}
+[12.707313] (simple_interfaces) StdoutLine: {'line': b'[ 70%] Built target simple_interfaces\n'}
+[12.770015] (simple_interfaces) StdoutLine: {'line': b'[ 74%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[12.784847] (-) TimerEvent: {}
+[12.887626] (-) TimerEvent: {}
+[12.989945] (-) TimerEvent: {}
+[13.090947] (-) TimerEvent: {}
+[13.192061] (-) TimerEvent: {}
+[13.294008] (-) TimerEvent: {}
+[13.394644] (-) TimerEvent: {}
+[13.496696] (-) TimerEvent: {}
+[13.598394] (-) TimerEvent: {}
+[13.657851] (simple_interfaces) StdoutLine: {'line': b'[ 74%] Built target simple_interfaces__py\n'}
+[13.703061] (-) TimerEvent: {}
+[13.725232] (simple_interfaces) StdoutLine: {'line': b'[ 77%] \x1b[32mBuilding C object CMakeFiles/simple_interfaces__rosidl_generator_py.dir/rosidl_generator_py/simple_interfaces/msg/_temperature_reading_s.c.o\x1b[0m\n'}
+[13.806779] (-) TimerEvent: {}
+[13.908215] (-) TimerEvent: {}
+[14.008911] (-) TimerEvent: {}
+[14.085036] (simple_interfaces) StdoutLine: {'line': b'[ 80%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/simple_interfaces/libsimple_interfaces__rosidl_generator_py.so\x1b[0m\n'}
+[14.109206] (-) TimerEvent: {}
+[14.198982] (simple_interfaces) StdoutLine: {'line': b'[ 80%] Built target simple_interfaces__rosidl_generator_py\n'}
+[14.212172] (-) TimerEvent: {}
+[14.268392] (simple_interfaces) StdoutLine: {'line': b'[ 83%] \x1b[32mBuilding C object CMakeFiles/simple_interfaces__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/simple_interfaces/_simple_interfaces_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[14.273322] (simple_interfaces) StdoutLine: {'line': b'[ 87%] \x1b[32mBuilding C object CMakeFiles/simple_interfaces__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/simple_interfaces/_simple_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[14.281637] (simple_interfaces) StdoutLine: {'line': b'[ 90%] \x1b[32mBuilding C object CMakeFiles/simple_interfaces__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/simple_interfaces/_simple_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[14.321301] (-) TimerEvent: {}
+[14.452744] (-) TimerEvent: {}
+[14.524248] (simple_interfaces) StdoutLine: {'line': b'[ 93%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/simple_interfaces/simple_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[14.524564] (simple_interfaces) StdoutLine: {'line': b'[ 96%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/simple_interfaces/simple_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[14.553137] (-) TimerEvent: {}
+[14.657325] (-) TimerEvent: {}
+[14.698425] (simple_interfaces) StdoutLine: {'line': b'[ 96%] Built target simple_interfaces__rosidl_typesupport_c__pyext\n'}
+[14.702608] (simple_interfaces) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/simple_interfaces/simple_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[14.725458] (simple_interfaces) StdoutLine: {'line': b'[100%] Built target simple_interfaces__rosidl_typesupport_introspection_c__pyext\n'}
+[14.788173] (-) TimerEvent: {}
+[14.890385] (-) TimerEvent: {}
+[15.019478] (-) TimerEvent: {}
+[15.048208] (simple_interfaces) StdoutLine: {'line': b'[100%] Built target simple_interfaces__rosidl_typesupport_fastrtps_c__pyext\n'}
+[15.107750] (simple_interfaces) CommandEnded: {'returncode': 0}
+[15.118259] (simple_interfaces) JobProgress: {'identifier': 'simple_interfaces', 'progress': 'install'}
+[15.119871] (-) TimerEvent: {}
+[15.166667] (simple_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/abdelghafour/ros2_ws/build/simple_interfaces'], 'cwd': '/home/abdelghafour/ros2_ws/build/simple_interfaces', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'abdelghafour'), ('LC_TIME', 'ar_MA.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/abdelghafour'), ('OLDPWD', '/home/abdelghafour/ros2_ws/src/simple_interfaces'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'ar_MA.UTF-8'), ('SYSTEMD_EXEC_PID', '2052'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/abdelghafour/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'abdelghafour'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'abdelghafour'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/abdelghafour-VirtualBox:@/tmp/.ICE-unix/2016,unix/abdelghafour-VirtualBox:/tmp/.ICE-unix/2016'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'ar_MA.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/331d788e_6e7d_4529_aef6_914acf3acc53'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'ar_MA.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.WOFIG3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.246'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/abdelghafour/ros2_ws/install/service_practice:/home/abdelghafour/ros2_ws/install/my_first_package:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'ar_MA.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'ar_MA.UTF-8'), ('LC_IDENTIFICATION', 'ar_MA.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/abdelghafour/ros2_ws/build/simple_interfaces'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/abdelghafour/ros2_ws/install/service_practice/lib/python3.10/site-packages:/home/abdelghafour/ros2_ws/install/my_first_package/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'ar_MA.UTF-8'), ('LC_PAPER', 'ar_MA.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/abdelghafour/ros2_ws/install/service_practice:/home/abdelghafour/ros2_ws/install/my_first_package:/opt/ros/humble')]), 'shell': False}
+[15.210131] (simple_interfaces) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[15.211740] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/share/ament_index/resource_index/rosidl_interfaces/simple_interfaces\n'}
+[15.213829] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/include/simple_interfaces/simple_interfaces\n'}
+[15.214143] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/include/simple_interfaces/simple_interfaces/msg\n'}
+[15.214558] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/include/simple_interfaces/simple_interfaces/msg/temperature_reading.h\n'}
+[15.214650] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/include/simple_interfaces/simple_interfaces/msg/rosidl_generator_c__visibility_control.h\n'}
+[15.214734] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/include/simple_interfaces/simple_interfaces/msg/detail\n'}
+[15.214840] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/include/simple_interfaces/simple_interfaces/msg/detail/temperature_reading__type_support.h\n'}
+[15.214925] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/include/simple_interfaces/simple_interfaces/msg/detail/temperature_reading__struct.h\n'}
+[15.215475] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/include/simple_interfaces/simple_interfaces/msg/detail/temperature_reading__functions.c\n'}
+[15.215604] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/include/simple_interfaces/simple_interfaces/msg/detail/temperature_reading__functions.h\n'}
+[15.215955] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/share/simple_interfaces/environment/library_path.sh\n'}
+[15.216057] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/share/simple_interfaces/environment/library_path.dsv\n'}
+[15.216143] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/lib/libsimple_interfaces__rosidl_generator_c.so\n'}
+[15.216225] (simple_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/abdelghafour/ros2_ws/install/simple_interfaces/lib/libsimple_interfaces__rosidl_generator_c.so" to ""\n'}
+[15.216422] (simple_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/simple_interfaces/include/simple_interfaces/simple_interfaces\n'}
+[15.216614] (simple_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/simple_interfaces/include/simple_interfaces/simple_interfaces/msg\n'}
+[15.216706] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/include/simple_interfaces/simple_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[15.218207] (simple_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/simple_interfaces/include/simple_interfaces/simple_interfaces/msg/detail\n'}
+[15.218896] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/include/simple_interfaces/simple_interfaces/msg/detail/temperature_reading__rosidl_typesupport_fastrtps_c.h\n'}
+[15.219043] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/lib/libsimple_interfaces__rosidl_typesupport_fastrtps_c.so\n'}
+[15.219127] (simple_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/abdelghafour/ros2_ws/install/simple_interfaces/lib/libsimple_interfaces__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[15.219319] (simple_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/simple_interfaces/include/simple_interfaces/simple_interfaces\n'}
+[15.219621] (simple_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/simple_interfaces/include/simple_interfaces/simple_interfaces/msg\n'}
+[15.220314] (-) TimerEvent: {}
+[15.220988] (simple_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/simple_interfaces/include/simple_interfaces/simple_interfaces/msg/detail\n'}
+[15.221174] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/include/simple_interfaces/simple_interfaces/msg/detail/temperature_reading__rosidl_typesupport_introspection_c.h\n'}
+[15.221276] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/include/simple_interfaces/simple_interfaces/msg/detail/temperature_reading__type_support.c\n'}
+[15.221466] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/include/simple_interfaces/simple_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[15.221721] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/lib/libsimple_interfaces__rosidl_typesupport_introspection_c.so\n'}
+[15.223294] (simple_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/abdelghafour/ros2_ws/install/simple_interfaces/lib/libsimple_interfaces__rosidl_typesupport_introspection_c.so" to ""\n'}
+[15.223505] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/lib/libsimple_interfaces__rosidl_typesupport_c.so\n'}
+[15.223729] (simple_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/abdelghafour/ros2_ws/install/simple_interfaces/lib/libsimple_interfaces__rosidl_typesupport_c.so" to ""\n'}
+[15.224434] (simple_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/simple_interfaces/include/simple_interfaces/simple_interfaces\n'}
+[15.224548] (simple_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/simple_interfaces/include/simple_interfaces/simple_interfaces/msg\n'}
+[15.224636] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/include/simple_interfaces/simple_interfaces/msg/temperature_reading.hpp\n'}
+[15.224718] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/include/simple_interfaces/simple_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[15.225135] (simple_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/simple_interfaces/include/simple_interfaces/simple_interfaces/msg/detail\n'}
+[15.228365] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/include/simple_interfaces/simple_interfaces/msg/detail/temperature_reading__struct.hpp\n'}
+[15.228561] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/include/simple_interfaces/simple_interfaces/msg/detail/temperature_reading__builder.hpp\n'}
+[15.228669] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/include/simple_interfaces/simple_interfaces/msg/detail/temperature_reading__traits.hpp\n'}
+[15.229215] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/include/simple_interfaces/simple_interfaces/msg/detail/temperature_reading__type_support.hpp\n'}
+[15.229486] (simple_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/simple_interfaces/include/simple_interfaces/simple_interfaces\n'}
+[15.230317] (simple_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/simple_interfaces/include/simple_interfaces/simple_interfaces/msg\n'}
+[15.230440] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/include/simple_interfaces/simple_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[15.230532] (simple_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/simple_interfaces/include/simple_interfaces/simple_interfaces/msg/detail\n'}
+[15.230706] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/include/simple_interfaces/simple_interfaces/msg/detail/dds_fastrtps\n'}
+[15.230820] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/include/simple_interfaces/simple_interfaces/msg/detail/temperature_reading__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[15.230912] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/lib/libsimple_interfaces__rosidl_typesupport_fastrtps_cpp.so\n'}
+[15.231005] (simple_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/abdelghafour/ros2_ws/install/simple_interfaces/lib/libsimple_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[15.231093] (simple_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/simple_interfaces/include/simple_interfaces/simple_interfaces\n'}
+[15.231880] (simple_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/simple_interfaces/include/simple_interfaces/simple_interfaces/msg\n'}
+[15.232069] (simple_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/simple_interfaces/include/simple_interfaces/simple_interfaces/msg/detail\n'}
+[15.232242] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/include/simple_interfaces/simple_interfaces/msg/detail/temperature_reading__rosidl_typesupport_introspection_cpp.hpp\n'}
+[15.232390] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/include/simple_interfaces/simple_interfaces/msg/detail/temperature_reading__type_support.cpp\n'}
+[15.232510] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/lib/libsimple_interfaces__rosidl_typesupport_introspection_cpp.so\n'}
+[15.232600] (simple_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/abdelghafour/ros2_ws/install/simple_interfaces/lib/libsimple_interfaces__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[15.232690] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/lib/libsimple_interfaces__rosidl_typesupport_cpp.so\n'}
+[15.232788] (simple_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/abdelghafour/ros2_ws/install/simple_interfaces/lib/libsimple_interfaces__rosidl_typesupport_cpp.so" to ""\n'}
+[15.232895] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/share/simple_interfaces/environment/pythonpath.sh\n'}
+[15.233002] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/share/simple_interfaces/environment/pythonpath.dsv\n'}
+[15.233113] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/local/lib/python3.10/dist-packages/simple_interfaces-1.0.0-py3.10.egg-info\n'}
+[15.233223] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/local/lib/python3.10/dist-packages/simple_interfaces-1.0.0-py3.10.egg-info/SOURCES.txt\n'}
+[15.233333] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/local/lib/python3.10/dist-packages/simple_interfaces-1.0.0-py3.10.egg-info/top_level.txt\n'}
+[15.233441] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/local/lib/python3.10/dist-packages/simple_interfaces-1.0.0-py3.10.egg-info/dependency_links.txt\n'}
+[15.233564] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/local/lib/python3.10/dist-packages/simple_interfaces-1.0.0-py3.10.egg-info/PKG-INFO\n'}
+[15.233835] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/local/lib/python3.10/dist-packages/simple_interfaces\n'}
+[15.233988] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/local/lib/python3.10/dist-packages/simple_interfaces/libsimple_interfaces__rosidl_generator_py.so\n'}
+[15.234107] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/local/lib/python3.10/dist-packages/simple_interfaces/msg\n'}
+[15.234223] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/local/lib/python3.10/dist-packages/simple_interfaces/msg/__init__.py\n'}
+[15.234342] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/local/lib/python3.10/dist-packages/simple_interfaces/msg/_temperature_reading_s.c\n'}
+[15.234449] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/local/lib/python3.10/dist-packages/simple_interfaces/msg/_temperature_reading.py\n'}
+[15.234552] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/local/lib/python3.10/dist-packages/simple_interfaces/__init__.py\n'}
+[15.234676] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/local/lib/python3.10/dist-packages/simple_interfaces/_simple_interfaces_s.ep.rosidl_typesupport_c.c\n'}
+[15.234807] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/local/lib/python3.10/dist-packages/simple_interfaces/simple_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[15.234928] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/local/lib/python3.10/dist-packages/simple_interfaces/_simple_interfaces_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[15.235026] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/local/lib/python3.10/dist-packages/simple_interfaces/_simple_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[15.235128] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/local/lib/python3.10/dist-packages/simple_interfaces/simple_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[15.235222] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/local/lib/python3.10/dist-packages/simple_interfaces/simple_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[15.324033] (-) TimerEvent: {}
+[15.425908] (-) TimerEvent: {}
+[15.540298] (-) TimerEvent: {}
+[15.659197] (-) TimerEvent: {}
+[15.762282] (-) TimerEvent: {}
+[15.864052] (-) TimerEvent: {}
+[15.966057] (-) TimerEvent: {}
+[16.079182] (-) TimerEvent: {}
+[16.180600] (-) TimerEvent: {}
+[16.281945] (-) TimerEvent: {}
+[16.382791] (-) TimerEvent: {}
+[16.485853] (-) TimerEvent: {}
+[16.592995] (-) TimerEvent: {}
+[16.694097] (-) TimerEvent: {}
+[16.797038] (-) TimerEvent: {}
+[16.898419] (-) TimerEvent: {}
+[16.999056] (-) TimerEvent: {}
+[17.100081] (-) TimerEvent: {}
+[17.245191] (-) TimerEvent: {}
+[17.348790] (-) TimerEvent: {}
+[17.450788] (-) TimerEvent: {}
+[17.554533] (-) TimerEvent: {}
+[17.604505] (simple_interfaces) StdoutLine: {'line': b"Listing '/home/abdelghafour/ros2_ws/install/simple_interfaces/local/lib/python3.10/dist-packages/simple_interfaces'...\n"}
+[17.606259] (simple_interfaces) StdoutLine: {'line': b"Compiling '/home/abdelghafour/ros2_ws/install/simple_interfaces/local/lib/python3.10/dist-packages/simple_interfaces/__init__.py'...\n"}
+[17.606471] (simple_interfaces) StdoutLine: {'line': b"Listing '/home/abdelghafour/ros2_ws/install/simple_interfaces/local/lib/python3.10/dist-packages/simple_interfaces/msg'...\n"}
+[17.606949] (simple_interfaces) StdoutLine: {'line': b"Compiling '/home/abdelghafour/ros2_ws/install/simple_interfaces/local/lib/python3.10/dist-packages/simple_interfaces/msg/__init__.py'...\n"}
+[17.607380] (simple_interfaces) StdoutLine: {'line': b"Compiling '/home/abdelghafour/ros2_ws/install/simple_interfaces/local/lib/python3.10/dist-packages/simple_interfaces/msg/_temperature_reading.py'...\n"}
+[17.655146] (-) TimerEvent: {}
+[17.677725] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/local/lib/python3.10/dist-packages/simple_interfaces/simple_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[17.683053] (simple_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/abdelghafour/ros2_ws/install/simple_interfaces/local/lib/python3.10/dist-packages/simple_interfaces/simple_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[17.683396] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/local/lib/python3.10/dist-packages/simple_interfaces/simple_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[17.683528] (simple_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/abdelghafour/ros2_ws/install/simple_interfaces/local/lib/python3.10/dist-packages/simple_interfaces/simple_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[17.683637] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/local/lib/python3.10/dist-packages/simple_interfaces/simple_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[17.683746] (simple_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/abdelghafour/ros2_ws/install/simple_interfaces/local/lib/python3.10/dist-packages/simple_interfaces/simple_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[17.684169] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/lib/libsimple_interfaces__rosidl_generator_py.so\n'}
+[17.694092] (simple_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/abdelghafour/ros2_ws/install/simple_interfaces/lib/libsimple_interfaces__rosidl_generator_py.so" to ""\n'}
+[17.694575] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/share/simple_interfaces/msg/TemperatureReading.idl\n'}
+[17.697176] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/share/simple_interfaces/msg/TemperatureReading.msg\n'}
+[17.697523] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/share/ament_index/resource_index/package_run_dependencies/simple_interfaces\n'}
+[17.698441] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/share/ament_index/resource_index/parent_prefix_path/simple_interfaces\n'}
+[17.699151] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/share/simple_interfaces/environment/ament_prefix_path.sh\n'}
+[17.699323] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/share/simple_interfaces/environment/ament_prefix_path.dsv\n'}
+[17.699410] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/share/simple_interfaces/environment/path.sh\n'}
+[17.699506] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/share/simple_interfaces/environment/path.dsv\n'}
+[17.699606] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/share/simple_interfaces/local_setup.bash\n'}
+[17.707283] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/share/simple_interfaces/local_setup.sh\n'}
+[17.708161] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/share/simple_interfaces/local_setup.zsh\n'}
+[17.708366] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/share/simple_interfaces/local_setup.dsv\n'}
+[17.708470] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/share/simple_interfaces/package.dsv\n'}
+[17.709062] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/share/ament_index/resource_index/packages/simple_interfaces\n'}
+[17.712911] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/share/simple_interfaces/cmake/export_simple_interfaces__rosidl_generator_cExport.cmake\n'}
+[17.713212] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/share/simple_interfaces/cmake/export_simple_interfaces__rosidl_generator_cExport-noconfig.cmake\n'}
+[17.713308] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/share/simple_interfaces/cmake/export_simple_interfaces__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[17.713392] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/share/simple_interfaces/cmake/export_simple_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[17.713491] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/share/simple_interfaces/cmake/simple_interfaces__rosidl_typesupport_introspection_cExport.cmake\n'}
+[17.713567] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/share/simple_interfaces/cmake/simple_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[17.714323] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/share/simple_interfaces/cmake/simple_interfaces__rosidl_typesupport_cExport.cmake\n'}
+[17.714707] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/share/simple_interfaces/cmake/simple_interfaces__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[17.715138] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/share/simple_interfaces/cmake/export_simple_interfaces__rosidl_generator_cppExport.cmake\n'}
+[17.716191] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/share/simple_interfaces/cmake/export_simple_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[17.716363] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/share/simple_interfaces/cmake/export_simple_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[17.716461] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/share/simple_interfaces/cmake/simple_interfaces__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[17.716603] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/share/simple_interfaces/cmake/simple_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[17.716700] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/share/simple_interfaces/cmake/simple_interfaces__rosidl_typesupport_cppExport.cmake\n'}
+[17.717374] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/share/simple_interfaces/cmake/simple_interfaces__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[17.717730] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/share/simple_interfaces/cmake/export_simple_interfaces__rosidl_generator_pyExport.cmake\n'}
+[17.718475] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/share/simple_interfaces/cmake/export_simple_interfaces__rosidl_generator_pyExport-noconfig.cmake\n'}
+[17.719423] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/share/simple_interfaces/cmake/rosidl_cmake-extras.cmake\n'}
+[17.723811] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/share/simple_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[17.724190] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/share/simple_interfaces/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[17.724325] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/share/simple_interfaces/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[17.732217] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/share/simple_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[17.732617] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/share/simple_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[17.732748] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/share/simple_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[17.733488] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/share/simple_interfaces/cmake/simple_interfacesConfig.cmake\n'}
+[17.733594] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/share/simple_interfaces/cmake/simple_interfacesConfig-version.cmake\n'}
+[17.733687] (simple_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/simple_interfaces/share/simple_interfaces/package.xml\n'}
+[17.759716] (-) TimerEvent: {}
+[17.772186] (simple_interfaces) CommandEnded: {'returncode': 0}
+[17.866363] (-) TimerEvent: {}
+[17.973269] (-) TimerEvent: {}
+[18.090953] (-) TimerEvent: {}
+[18.204530] (-) TimerEvent: {}
+[18.354754] (-) TimerEvent: {}
+[18.457308] (-) TimerEvent: {}
+[18.603132] (-) TimerEvent: {}
+[18.787290] (-) TimerEvent: {}
+[18.888929] (-) TimerEvent: {}
+[19.002796] (-) TimerEvent: {}
+[19.103828] (-) TimerEvent: {}
+[19.174228] (simple_interfaces) JobEnded: {'identifier': 'simple_interfaces', 'rc': 0}
+[19.175287] (-) EventReactorShutdown: {}

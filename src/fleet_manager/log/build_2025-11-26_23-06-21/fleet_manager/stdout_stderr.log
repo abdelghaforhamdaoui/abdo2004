@@ -1,0 +1,46 @@
+running egg_info
+creating build/fleet_manager/fleet_manager.egg-info
+writing build/fleet_manager/fleet_manager.egg-info/PKG-INFO
+writing dependency_links to build/fleet_manager/fleet_manager.egg-info/dependency_links.txt
+writing entry points to build/fleet_manager/fleet_manager.egg-info/entry_points.txt
+writing requirements to build/fleet_manager/fleet_manager.egg-info/requires.txt
+writing top-level names to build/fleet_manager/fleet_manager.egg-info/top_level.txt
+writing manifest file 'build/fleet_manager/fleet_manager.egg-info/SOURCES.txt'
+reading manifest file 'build/fleet_manager/fleet_manager.egg-info/SOURCES.txt'
+writing manifest file 'build/fleet_manager/fleet_manager.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/abdelghafour/ros2_ws/src/fleet_manager/build/fleet_manager/build
+creating /home/abdelghafour/ros2_ws/src/fleet_manager/build/fleet_manager/build/lib
+creating /home/abdelghafour/ros2_ws/src/fleet_manager/build/fleet_manager/build/lib/fleet_manager
+copying fleet_manager/robot_simulator.py -> /home/abdelghafour/ros2_ws/src/fleet_manager/build/fleet_manager/build/lib/fleet_manager
+copying fleet_manager/__init__.py -> /home/abdelghafour/ros2_ws/src/fleet_manager/build/fleet_manager/build/lib/fleet_manager
+copying fleet_manager/fleet_monitor.py -> /home/abdelghafour/ros2_ws/src/fleet_manager/build/fleet_manager/build/lib/fleet_manager
+running install
+running install_lib
+creating /home/abdelghafour/ros2_ws/src/fleet_manager/install/fleet_manager/lib/python3.10/site-packages/fleet_manager
+copying /home/abdelghafour/ros2_ws/src/fleet_manager/build/fleet_manager/build/lib/fleet_manager/robot_simulator.py -> /home/abdelghafour/ros2_ws/src/fleet_manager/install/fleet_manager/lib/python3.10/site-packages/fleet_manager
+copying /home/abdelghafour/ros2_ws/src/fleet_manager/build/fleet_manager/build/lib/fleet_manager/__init__.py -> /home/abdelghafour/ros2_ws/src/fleet_manager/install/fleet_manager/lib/python3.10/site-packages/fleet_manager
+copying /home/abdelghafour/ros2_ws/src/fleet_manager/build/fleet_manager/build/lib/fleet_manager/fleet_monitor.py -> /home/abdelghafour/ros2_ws/src/fleet_manager/install/fleet_manager/lib/python3.10/site-packages/fleet_manager
+byte-compiling /home/abdelghafour/ros2_ws/src/fleet_manager/install/fleet_manager/lib/python3.10/site-packages/fleet_manager/robot_simulator.py to robot_simulator.cpython-310.pyc
+byte-compiling /home/abdelghafour/ros2_ws/src/fleet_manager/install/fleet_manager/lib/python3.10/site-packages/fleet_manager/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/abdelghafour/ros2_ws/src/fleet_manager/install/fleet_manager/lib/python3.10/site-packages/fleet_manager/fleet_monitor.py to fleet_monitor.cpython-310.pyc
+running install_data
+creating /home/abdelghafour/ros2_ws/src/fleet_manager/install/fleet_manager/share/ament_index
+creating /home/abdelghafour/ros2_ws/src/fleet_manager/install/fleet_manager/share/ament_index/resource_index
+creating /home/abdelghafour/ros2_ws/src/fleet_manager/install/fleet_manager/share/ament_index/resource_index/packages
+copying resource/fleet_manager -> /home/abdelghafour/ros2_ws/src/fleet_manager/install/fleet_manager/share/ament_index/resource_index/packages
+copying package.xml -> /home/abdelghafour/ros2_ws/src/fleet_manager/install/fleet_manager/share/fleet_manager
+creating /home/abdelghafour/ros2_ws/src/fleet_manager/install/fleet_manager/share/fleet_manager/launch
+creating /home/abdelghafour/ros2_ws/src/fleet_manager/install/fleet_manager/share/fleet_manager/config
+copying config/multi_robot_fleet.yaml -> /home/abdelghafour/ros2_ws/src/fleet_manager/install/fleet_manager/share/fleet_manager/config
+copying config/cleaner_robot.yaml -> /home/abdelghafour/ros2_ws/src/fleet_manager/install/fleet_manager/share/fleet_manager/config
+copying config/fleet_monitor.yaml -> /home/abdelghafour/ros2_ws/src/fleet_manager/install/fleet_manager/share/fleet_manager/config
+copying config/scout_robot.yaml -> /home/abdelghafour/ros2_ws/src/fleet_manager/install/fleet_manager/share/fleet_manager/config
+copying config/transporter_robot.yaml -> /home/abdelghafour/ros2_ws/src/fleet_manager/install/fleet_manager/share/fleet_manager/config
+running install_egg_info
+Copying build/fleet_manager/fleet_manager.egg-info to /home/abdelghafour/ros2_ws/src/fleet_manager/install/fleet_manager/lib/python3.10/site-packages/fleet_manager-1.0.0-py3.10.egg-info
+running install_scripts
+Installing fleet_monitor script to /home/abdelghafour/ros2_ws/src/fleet_manager/install/fleet_manager/lib/fleet_manager
+Installing robot_simulator script to /home/abdelghafour/ros2_ws/src/fleet_manager/install/fleet_manager/lib/fleet_manager
+writing list of installed files to '/home/abdelghafour/ros2_ws/src/fleet_manager/build/fleet_manager/install.log'

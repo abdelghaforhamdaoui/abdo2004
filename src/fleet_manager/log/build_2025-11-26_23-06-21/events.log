@@ -1,0 +1,227 @@
+[0.000000] (-) TimerEvent: {}
+[0.006006] (fleet_manager) JobQueued: {'identifier': 'fleet_manager', 'dependencies': OrderedDict()}
+[0.006115] (fleet_manager) JobStarted: {'identifier': 'fleet_manager'}
+[0.273317] (-) TimerEvent: {}
+[0.396041] (-) TimerEvent: {}
+[0.501278] (-) TimerEvent: {}
+[0.603293] (-) TimerEvent: {}
+[0.707221] (-) TimerEvent: {}
+[0.809033] (-) TimerEvent: {}
+[0.911194] (-) TimerEvent: {}
+[1.013087] (-) TimerEvent: {}
+[1.115624] (-) TimerEvent: {}
+[1.219735] (-) TimerEvent: {}
+[1.322372] (-) TimerEvent: {}
+[1.431163] (-) TimerEvent: {}
+[1.579184] (-) TimerEvent: {}
+[1.680353] (-) TimerEvent: {}
+[1.781942] (-) TimerEvent: {}
+[1.882749] (-) TimerEvent: {}
+[1.984386] (-) TimerEvent: {}
+[2.087660] (-) TimerEvent: {}
+[2.192087] (-) TimerEvent: {}
+[2.293160] (-) TimerEvent: {}
+[2.394105] (-) TimerEvent: {}
+[2.507574] (-) TimerEvent: {}
+[2.614056] (-) TimerEvent: {}
+[2.715097] (-) TimerEvent: {}
+[2.816190] (-) TimerEvent: {}
+[2.918229] (-) TimerEvent: {}
+[3.021165] (-) TimerEvent: {}
+[3.124243] (-) TimerEvent: {}
+[3.227647] (-) TimerEvent: {}
+[3.331241] (-) TimerEvent: {}
+[3.433943] (-) TimerEvent: {}
+[3.535114] (-) TimerEvent: {}
+[3.637498] (-) TimerEvent: {}
+[3.739451] (-) TimerEvent: {}
+[3.841618] (-) TimerEvent: {}
+[3.945102] (-) TimerEvent: {}
+[4.046171] (-) TimerEvent: {}
+[4.153738] (-) TimerEvent: {}
+[4.268008] (-) TimerEvent: {}
+[4.370446] (-) TimerEvent: {}
+[4.473280] (-) TimerEvent: {}
+[4.574669] (-) TimerEvent: {}
+[4.677561] (-) TimerEvent: {}
+[4.779368] (-) TimerEvent: {}
+[4.880505] (-) TimerEvent: {}
+[4.983077] (-) TimerEvent: {}
+[5.085493] (-) TimerEvent: {}
+[5.187040] (-) TimerEvent: {}
+[5.293259] (-) TimerEvent: {}
+[5.395529] (-) TimerEvent: {}
+[5.499150] (-) TimerEvent: {}
+[5.602233] (-) TimerEvent: {}
+[5.703321] (-) TimerEvent: {}
+[5.804438] (-) TimerEvent: {}
+[5.915281] (-) TimerEvent: {}
+[6.017480] (-) TimerEvent: {}
+[6.119146] (-) TimerEvent: {}
+[6.224543] (-) TimerEvent: {}
+[6.339271] (-) TimerEvent: {}
+[6.440624] (-) TimerEvent: {}
+[6.544193] (-) TimerEvent: {}
+[6.650500] (-) TimerEvent: {}
+[6.751892] (-) TimerEvent: {}
+[6.853450] (-) TimerEvent: {}
+[6.954706] (-) TimerEvent: {}
+[7.056504] (-) TimerEvent: {}
+[7.160059] (-) TimerEvent: {}
+[7.265130] (-) TimerEvent: {}
+[7.366591] (-) TimerEvent: {}
+[7.468464] (-) TimerEvent: {}
+[7.569735] (-) TimerEvent: {}
+[7.672024] (-) TimerEvent: {}
+[7.774142] (-) TimerEvent: {}
+[7.875668] (-) TimerEvent: {}
+[7.979424] (-) TimerEvent: {}
+[8.081664] (-) TimerEvent: {}
+[8.187140] (-) TimerEvent: {}
+[8.288283] (-) TimerEvent: {}
+[8.390037] (-) TimerEvent: {}
+[8.491093] (-) TimerEvent: {}
+[8.594525] (-) TimerEvent: {}
+[8.701065] (-) TimerEvent: {}
+[8.802946] (-) TimerEvent: {}
+[8.911406] (-) TimerEvent: {}
+[9.012931] (-) TimerEvent: {}
+[9.114048] (-) TimerEvent: {}
+[9.216195] (-) TimerEvent: {}
+[9.317409] (-) TimerEvent: {}
+[9.417942] (-) TimerEvent: {}
+[9.519353] (-) TimerEvent: {}
+[9.620903] (-) TimerEvent: {}
+[9.721868] (-) TimerEvent: {}
+[9.831568] (-) TimerEvent: {}
+[9.938383] (-) TimerEvent: {}
+[10.039182] (-) TimerEvent: {}
+[10.141092] (-) TimerEvent: {}
+[10.242465] (-) TimerEvent: {}
+[10.345089] (-) TimerEvent: {}
+[10.448929] (-) TimerEvent: {}
+[10.549805] (-) TimerEvent: {}
+[10.650690] (-) TimerEvent: {}
+[10.752321] (-) TimerEvent: {}
+[10.853542] (-) TimerEvent: {}
+[10.954986] (-) TimerEvent: {}
+[11.057525] (-) TimerEvent: {}
+[11.166360] (-) TimerEvent: {}
+[11.266997] (-) TimerEvent: {}
+[11.367631] (-) TimerEvent: {}
+[11.468658] (-) TimerEvent: {}
+[11.571126] (-) TimerEvent: {}
+[11.674305] (-) TimerEvent: {}
+[11.776571] (-) TimerEvent: {}
+[11.877944] (-) TimerEvent: {}
+[11.978488] (-) TimerEvent: {}
+[12.079894] (-) TimerEvent: {}
+[12.181171] (-) TimerEvent: {}
+[12.284137] (-) TimerEvent: {}
+[12.384827] (-) TimerEvent: {}
+[12.485873] (-) TimerEvent: {}
+[12.586848] (-) TimerEvent: {}
+[12.688310] (-) TimerEvent: {}
+[12.789606] (-) TimerEvent: {}
+[12.895660] (-) TimerEvent: {}
+[13.000510] (-) TimerEvent: {}
+[13.101642] (-) TimerEvent: {}
+[13.202523] (-) TimerEvent: {}
+[13.307674] (-) TimerEvent: {}
+[13.413021] (-) TimerEvent: {}
+[13.515592] (-) TimerEvent: {}
+[13.617879] (-) TimerEvent: {}
+[13.720473] (-) TimerEvent: {}
+[13.827757] (-) TimerEvent: {}
+[13.943362] (-) TimerEvent: {}
+[14.046480] (-) TimerEvent: {}
+[14.147676] (-) TimerEvent: {}
+[14.250033] (-) TimerEvent: {}
+[14.364713] (-) TimerEvent: {}
+[14.467238] (-) TimerEvent: {}
+[14.568229] (-) TimerEvent: {}
+[14.672546] (-) TimerEvent: {}
+[14.773582] (-) TimerEvent: {}
+[14.875140] (-) TimerEvent: {}
+[14.983957] (-) TimerEvent: {}
+[15.086490] (-) TimerEvent: {}
+[15.188485] (-) TimerEvent: {}
+[15.289892] (-) TimerEvent: {}
+[15.391888] (-) TimerEvent: {}
+[15.492943] (-) TimerEvent: {}
+[15.593967] (-) TimerEvent: {}
+[15.697329] (-) TimerEvent: {}
+[15.798447] (-) TimerEvent: {}
+[15.905375] (-) TimerEvent: {}
+[16.007417] (-) TimerEvent: {}
+[16.108079] (-) TimerEvent: {}
+[16.209253] (-) TimerEvent: {}
+[16.311862] (-) TimerEvent: {}
+[16.416290] (-) TimerEvent: {}
+[16.518094] (-) TimerEvent: {}
+[16.621629] (-) TimerEvent: {}
+[16.722283] (-) TimerEvent: {}
+[16.827338] (-) TimerEvent: {}
+[16.933041] (-) TimerEvent: {}
+[17.039736] (-) TimerEvent: {}
+[17.156504] (-) TimerEvent: {}
+[17.258940] (-) TimerEvent: {}
+[17.362043] (-) TimerEvent: {}
+[17.434287] (fleet_manager) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', 'build/fleet_manager', 'build', '--build-base', '/home/abdelghafour/ros2_ws/src/fleet_manager/build/fleet_manager/build', 'install', '--record', '/home/abdelghafour/ros2_ws/src/fleet_manager/build/fleet_manager/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/abdelghafour/ros2_ws/src/fleet_manager', 'env': {'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'PYTHON_BASIC_REPL': '1', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'abdelghafour', 'LC_TIME': 'ar_MA.UTF-8', 'XDG_SESSION_TYPE': 'wayland', 'GIT_ASKPASS': '/usr/share/code/resources/app/extensions/git/dist/askpass.sh', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/abdelghafour/ros2_ws/install/simple_interfaces/lib:/home/abdelghafour/ros2_ws/install/fleet_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/abdelghafour', 'CHROME_DESKTOP': 'code.desktop', 'TERM_PROGRAM_VERSION': '1.106.2', 'DESKTOP_SESSION': 'ubuntu', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/code.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'VSCODE_GIT_ASKPASS_MAIN': '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js', 'LC_MONETARY': 'ar_MA.UTF-8', 'VSCODE_GIT_ASKPASS_NODE': '/usr/share/code/code', 'MANAGERPID': '1878', 'PYDEVD_DISABLE_FILE_VALIDATION': '1', 'SYSTEMD_EXEC_PID': '2052', 'BUNDLED_DEBUGPY_PATH': '/home/abdelghafour/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/libs/debugpy', 'IM_CONFIG_CHECK_ENV': '1', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '33529', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/abdelghafour/ros2_ws/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'abdelghafour', 'JOURNAL_STREAM': '8:11495', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'abdelghafour', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/abdelghafour/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/scripts/noConfigScripts', 'SESSION_MANAGER': 'local/abdelghafour-VirtualBox:@/tmp/.ICE-unix/2016,unix/abdelghafour-VirtualBox:/tmp/.ICE-unix/2016', 'INVOCATION_ID': '70648188017a447a85c0250860bc4504', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'ar_MA.UTF-8', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'x11', 'DISPLAY': ':0', 'VSCODE_DEBUGPY_ADAPTER_ENDPOINTS': '/home/abdelghafour/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-5c5ccafb1a487026.txt', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'Unity', 'PYTHONSTARTUP': '/home/abdelghafour/.config/Code/User/workspaceStorage/e691a33547783a9a9b800755b0270fde/ms-python.python/pythonrc.py', 'LC_TELEPHONE': 'ar_MA.UTF-8', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.WOFIG3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-79228f52e2.sock', 'TERM_PROGRAM': 'vscode', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/abdelghafour/ros2_ws/install/simple_params:/home/abdelghafour/ros2_ws/install/simple_interfaces:/home/abdelghafour/ros2_ws/install/fleet_interfaces:/home/abdelghafour/ros2_ws/install/service_practice:/home/abdelghafour/ros2_ws/install/my_first_package:/opt/ros/humble', 'ORIGINAL_XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'SHELL': '/bin/bash', 'LC_NAME': 'ar_MA.UTF-8', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'ar_MA.UTF-8', 'GJS_DEBUG_OUTPUT': 'stderr', 'LC_IDENTIFICATION': 'ar_MA.UTF-8', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/abdelghafour/ros2_ws/src/fleet_manager/build/fleet_manager', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/abdelghafour/ros2_ws/src/fleet_manager/build/fleet_manager/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abdelghafour/ros2_ws/src/fleet_manager/install/fleet_manager/lib/python3.10/site-packages:/home/abdelghafour/ros2_ws/install/simple_params/lib/python3.10/site-packages:/home/abdelghafour/ros2_ws/install/simple_interfaces/local/lib/python3.10/dist-packages:/home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages:/home/abdelghafour/ros2_ws/install/service_practice/lib/python3.10/site-packages:/home/abdelghafour/ros2_ws/install/my_first_package/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'LC_NUMERIC': 'ar_MA.UTF-8', 'LC_PAPER': 'ar_MA.UTF-8', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/abdelghafour/ros2_ws/install/simple_interfaces:/home/abdelghafour/ros2_ws/install/fleet_interfaces'}, 'shell': False}
+[17.463875] (-) TimerEvent: {}
+[17.566189] (-) TimerEvent: {}
+[17.668602] (-) TimerEvent: {}
+[17.771628] (-) TimerEvent: {}
+[17.873904] (-) TimerEvent: {}
+[18.002593] (-) TimerEvent: {}
+[18.036504] (fleet_manager) StdoutLine: {'line': b'running egg_info\n'}
+[18.038181] (fleet_manager) StdoutLine: {'line': b'creating build/fleet_manager/fleet_manager.egg-info\n'}
+[18.039116] (fleet_manager) StdoutLine: {'line': b'writing build/fleet_manager/fleet_manager.egg-info/PKG-INFO\n'}
+[18.041122] (fleet_manager) StdoutLine: {'line': b'writing dependency_links to build/fleet_manager/fleet_manager.egg-info/dependency_links.txt\n'}
+[18.047909] (fleet_manager) StdoutLine: {'line': b'writing entry points to build/fleet_manager/fleet_manager.egg-info/entry_points.txt\n'}
+[18.053490] (fleet_manager) StdoutLine: {'line': b'writing requirements to build/fleet_manager/fleet_manager.egg-info/requires.txt\n'}
+[18.054410] (fleet_manager) StdoutLine: {'line': b'writing top-level names to build/fleet_manager/fleet_manager.egg-info/top_level.txt\n'}
+[18.054665] (fleet_manager) StdoutLine: {'line': b"writing manifest file 'build/fleet_manager/fleet_manager.egg-info/SOURCES.txt'\n"}
+[18.058138] (fleet_manager) StdoutLine: {'line': b"reading manifest file 'build/fleet_manager/fleet_manager.egg-info/SOURCES.txt'\n"}
+[18.060086] (fleet_manager) StdoutLine: {'line': b"writing manifest file 'build/fleet_manager/fleet_manager.egg-info/SOURCES.txt'\n"}
+[18.103205] (-) TimerEvent: {}
+[18.109885] (fleet_manager) StdoutLine: {'line': b'running build\n'}
+[18.110445] (fleet_manager) StdoutLine: {'line': b'running build_py\n'}
+[18.110580] (fleet_manager) StdoutLine: {'line': b'creating /home/abdelghafour/ros2_ws/src/fleet_manager/build/fleet_manager/build\n'}
+[18.110693] (fleet_manager) StdoutLine: {'line': b'creating /home/abdelghafour/ros2_ws/src/fleet_manager/build/fleet_manager/build/lib\n'}
+[18.110792] (fleet_manager) StdoutLine: {'line': b'creating /home/abdelghafour/ros2_ws/src/fleet_manager/build/fleet_manager/build/lib/fleet_manager\n'}
+[18.111220] (fleet_manager) StdoutLine: {'line': b'copying fleet_manager/robot_simulator.py -> /home/abdelghafour/ros2_ws/src/fleet_manager/build/fleet_manager/build/lib/fleet_manager\n'}
+[18.111337] (fleet_manager) StdoutLine: {'line': b'copying fleet_manager/__init__.py -> /home/abdelghafour/ros2_ws/src/fleet_manager/build/fleet_manager/build/lib/fleet_manager\n'}
+[18.111434] (fleet_manager) StdoutLine: {'line': b'copying fleet_manager/fleet_monitor.py -> /home/abdelghafour/ros2_ws/src/fleet_manager/build/fleet_manager/build/lib/fleet_manager\n'}
+[18.111533] (fleet_manager) StdoutLine: {'line': b'running install\n'}
+[18.111633] (fleet_manager) StdoutLine: {'line': b'running install_lib\n'}
+[18.111731] (fleet_manager) StdoutLine: {'line': b'creating /home/abdelghafour/ros2_ws/src/fleet_manager/install/fleet_manager/lib/python3.10/site-packages/fleet_manager\n'}
+[18.112113] (fleet_manager) StdoutLine: {'line': b'copying /home/abdelghafour/ros2_ws/src/fleet_manager/build/fleet_manager/build/lib/fleet_manager/robot_simulator.py -> /home/abdelghafour/ros2_ws/src/fleet_manager/install/fleet_manager/lib/python3.10/site-packages/fleet_manager\n'}
+[18.112221] (fleet_manager) StdoutLine: {'line': b'copying /home/abdelghafour/ros2_ws/src/fleet_manager/build/fleet_manager/build/lib/fleet_manager/__init__.py -> /home/abdelghafour/ros2_ws/src/fleet_manager/install/fleet_manager/lib/python3.10/site-packages/fleet_manager\n'}
+[18.112321] (fleet_manager) StdoutLine: {'line': b'copying /home/abdelghafour/ros2_ws/src/fleet_manager/build/fleet_manager/build/lib/fleet_manager/fleet_monitor.py -> /home/abdelghafour/ros2_ws/src/fleet_manager/install/fleet_manager/lib/python3.10/site-packages/fleet_manager\n'}
+[18.112423] (fleet_manager) StdoutLine: {'line': b'byte-compiling /home/abdelghafour/ros2_ws/src/fleet_manager/install/fleet_manager/lib/python3.10/site-packages/fleet_manager/robot_simulator.py to robot_simulator.cpython-310.pyc\n'}
+[18.118693] (fleet_manager) StdoutLine: {'line': b'byte-compiling /home/abdelghafour/ros2_ws/src/fleet_manager/install/fleet_manager/lib/python3.10/site-packages/fleet_manager/__init__.py to __init__.cpython-310.pyc\n'}
+[18.119306] (fleet_manager) StdoutLine: {'line': b'byte-compiling /home/abdelghafour/ros2_ws/src/fleet_manager/install/fleet_manager/lib/python3.10/site-packages/fleet_manager/fleet_monitor.py to fleet_monitor.cpython-310.pyc\n'}
+[18.119435] (fleet_manager) StdoutLine: {'line': b'running install_data\n'}
+[18.119538] (fleet_manager) StdoutLine: {'line': b'creating /home/abdelghafour/ros2_ws/src/fleet_manager/install/fleet_manager/share/ament_index\n'}
+[18.119878] (fleet_manager) StdoutLine: {'line': b'creating /home/abdelghafour/ros2_ws/src/fleet_manager/install/fleet_manager/share/ament_index/resource_index\n'}
+[18.120021] (fleet_manager) StdoutLine: {'line': b'creating /home/abdelghafour/ros2_ws/src/fleet_manager/install/fleet_manager/share/ament_index/resource_index/packages\n'}
+[18.120141] (fleet_manager) StdoutLine: {'line': b'copying resource/fleet_manager -> /home/abdelghafour/ros2_ws/src/fleet_manager/install/fleet_manager/share/ament_index/resource_index/packages\n'}
+[18.140533] (fleet_manager) StdoutLine: {'line': b'copying package.xml -> /home/abdelghafour/ros2_ws/src/fleet_manager/install/fleet_manager/share/fleet_manager\n'}
+[18.141225] (fleet_manager) StdoutLine: {'line': b'creating /home/abdelghafour/ros2_ws/src/fleet_manager/install/fleet_manager/share/fleet_manager/launch\n'}
+[18.141453] (fleet_manager) StdoutLine: {'line': b'creating /home/abdelghafour/ros2_ws/src/fleet_manager/install/fleet_manager/share/fleet_manager/config\n'}
+[18.141622] (fleet_manager) StdoutLine: {'line': b'copying config/multi_robot_fleet.yaml -> /home/abdelghafour/ros2_ws/src/fleet_manager/install/fleet_manager/share/fleet_manager/config\n'}
+[18.141719] (fleet_manager) StdoutLine: {'line': b'copying config/cleaner_robot.yaml -> /home/abdelghafour/ros2_ws/src/fleet_manager/install/fleet_manager/share/fleet_manager/config\n'}
+[18.141803] (fleet_manager) StdoutLine: {'line': b'copying config/fleet_monitor.yaml -> /home/abdelghafour/ros2_ws/src/fleet_manager/install/fleet_manager/share/fleet_manager/config\n'}
+[18.141889] (fleet_manager) StdoutLine: {'line': b'copying config/scout_robot.yaml -> /home/abdelghafour/ros2_ws/src/fleet_manager/install/fleet_manager/share/fleet_manager/config\n'}
+[18.141974] (fleet_manager) StdoutLine: {'line': b'copying config/transporter_robot.yaml -> /home/abdelghafour/ros2_ws/src/fleet_manager/install/fleet_manager/share/fleet_manager/config\n'}
+[18.142090] (fleet_manager) StdoutLine: {'line': b'running install_egg_info\n'}
+[18.142170] (fleet_manager) StdoutLine: {'line': b'Copying build/fleet_manager/fleet_manager.egg-info to /home/abdelghafour/ros2_ws/src/fleet_manager/install/fleet_manager/lib/python3.10/site-packages/fleet_manager-1.0.0-py3.10.egg-info\n'}
+[18.142350] (fleet_manager) StdoutLine: {'line': b'running install_scripts\n'}
+[18.179453] (fleet_manager) StdoutLine: {'line': b'Installing fleet_monitor script to /home/abdelghafour/ros2_ws/src/fleet_manager/install/fleet_manager/lib/fleet_manager\n'}
+[18.181363] (fleet_manager) StdoutLine: {'line': b'Installing robot_simulator script to /home/abdelghafour/ros2_ws/src/fleet_manager/install/fleet_manager/lib/fleet_manager\n'}
+[18.181685] (fleet_manager) StdoutLine: {'line': b"writing list of installed files to '/home/abdelghafour/ros2_ws/src/fleet_manager/build/fleet_manager/install.log'\n"}
+[18.204959] (-) TimerEvent: {}
+[18.255737] (fleet_manager) CommandEnded: {'returncode': 0}
+[18.290587] (fleet_manager) JobEnded: {'identifier': 'fleet_manager', 'rc': 0}
+[18.292598] (-) EventReactorShutdown: {}

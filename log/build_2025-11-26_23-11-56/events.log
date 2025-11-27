@@ -1,0 +1,365 @@
+[0.000000] (-) TimerEvent: {}
+[0.000825] (-) JobUnselected: {'identifier': 'my_first_package'}
+[0.001448] (-) JobUnselected: {'identifier': 'service_practice'}
+[0.001590] (-) JobUnselected: {'identifier': 'simple_interfaces'}
+[0.001620] (-) JobUnselected: {'identifier': 'simple_params'}
+[0.001650] (fleet_interfaces) JobQueued: {'identifier': 'fleet_interfaces', 'dependencies': OrderedDict()}
+[0.001684] (fleet_manager) JobQueued: {'identifier': 'fleet_manager', 'dependencies': OrderedDict([('fleet_interfaces', '/home/abdelghafour/ros2_ws/install/fleet_interfaces')])}
+[0.001827] (fleet_interfaces) JobStarted: {'identifier': 'fleet_interfaces'}
+[0.088123] (fleet_interfaces) JobProgress: {'identifier': 'fleet_interfaces', 'progress': 'cmake'}
+[0.088434] (-) TimerEvent: {}
+[0.090510] (fleet_interfaces) JobProgress: {'identifier': 'fleet_interfaces', 'progress': 'build'}
+[0.090590] (fleet_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/abdelghafour/ros2_ws/build/fleet_interfaces', '--', '-j5', '-l5'], 'cwd': '/home/abdelghafour/ros2_ws/build/fleet_interfaces', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'abdelghafour'), ('LC_TIME', 'ar_MA.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/abdelghafour/ros2_ws/install/simple_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/abdelghafour'), ('OLDPWD', '/home/abdelghafour/ros2_ws/src/fleet_manager'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'ar_MA.UTF-8'), ('SYSTEMD_EXEC_PID', '2052'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/abdelghafour/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'abdelghafour'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'abdelghafour'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/abdelghafour-VirtualBox:@/tmp/.ICE-unix/2016,unix/abdelghafour-VirtualBox:/tmp/.ICE-unix/2016'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'ar_MA.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/331d788e_6e7d_4529_aef6_914acf3acc53'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'ar_MA.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.WOFIG3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.246'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/abdelghafour/ros2_ws/install/simple_interfaces:/home/abdelghafour/ros2_ws/install/service_practice:/home/abdelghafour/ros2_ws/install/my_first_package:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'ar_MA.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'ar_MA.UTF-8'), ('LC_IDENTIFICATION', 'ar_MA.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/abdelghafour/ros2_ws/build/fleet_interfaces'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/abdelghafour/ros2_ws/install/simple_interfaces/local/lib/python3.10/dist-packages:/home/abdelghafour/ros2_ws/install/service_practice/lib/python3.10/site-packages:/home/abdelghafour/ros2_ws/install/my_first_package/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'ar_MA.UTF-8'), ('LC_PAPER', 'ar_MA.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/abdelghafour/ros2_ws/install/simple_interfaces:/home/abdelghafour/ros2_ws/install/service_practice:/home/abdelghafour/ros2_ws/install/my_first_package:/opt/ros/humble')]), 'shell': False}
+[0.188714] (-) TimerEvent: {}
+[0.291089] (-) TimerEvent: {}
+[0.329946] (fleet_interfaces) StdoutLine: {'line': b'[  1%] Built target fleet_interfaces__cpp\n'}
+[0.391929] (-) TimerEvent: {}
+[0.422167] (fleet_interfaces) StdoutLine: {'line': b'[  1%] Built target ament_cmake_python_copy_fleet_interfaces\n'}
+[0.493794] (-) TimerEvent: {}
+[0.532094] (fleet_interfaces) StdoutLine: {'line': b'[ 12%] Built target fleet_interfaces__rosidl_generator_c\n'}
+[0.533044] (fleet_interfaces) StdoutLine: {'line': b'[ 23%] Built target fleet_interfaces__rosidl_typesupport_cpp\n'}
+[0.579844] (fleet_interfaces) StdoutLine: {'line': b'[ 34%] Built target fleet_interfaces__rosidl_typesupport_introspection_cpp\n'}
+[0.598500] (-) TimerEvent: {}
+[0.700812] (-) TimerEvent: {}
+[0.743619] (fleet_interfaces) StdoutLine: {'line': b'[ 45%] Built target fleet_interfaces__rosidl_typesupport_introspection_c\n'}
+[0.809030] (-) TimerEvent: {}
+[0.826153] (fleet_interfaces) StdoutLine: {'line': b'[ 56%] Built target fleet_interfaces__rosidl_typesupport_fastrtps_cpp\n'}
+[0.883830] (fleet_interfaces) StdoutLine: {'line': b'[ 67%] Built target fleet_interfaces__rosidl_typesupport_c\n'}
+[0.910135] (-) TimerEvent: {}
+[0.992640] (fleet_interfaces) StdoutLine: {'line': b'[ 78%] Built target fleet_interfaces__rosidl_typesupport_fastrtps_c\n'}
+[1.010761] (-) TimerEvent: {}
+[1.115196] (-) TimerEvent: {}
+[1.195675] (fleet_interfaces) StdoutLine: {'line': b'[ 78%] Built target fleet_interfaces\n'}
+[1.215831] (-) TimerEvent: {}
+[1.320367] (-) TimerEvent: {}
+[1.434241] (-) TimerEvent: {}
+[1.440241] (fleet_interfaces) StdoutLine: {'line': b'[ 80%] Built target fleet_interfaces__py\n'}
+[1.535122] (-) TimerEvent: {}
+[1.636842] (-) TimerEvent: {}
+[1.743541] (-) TimerEvent: {}
+[1.849165] (-) TimerEvent: {}
+[1.938075] (fleet_interfaces) StdoutLine: {'line': b'[ 89%] Built target fleet_interfaces__rosidl_generator_py\n'}
+[1.950585] (-) TimerEvent: {}
+[2.059838] (-) TimerEvent: {}
+[2.167551] (-) TimerEvent: {}
+[2.274614] (-) TimerEvent: {}
+[2.380397] (-) TimerEvent: {}
+[2.483898] (-) TimerEvent: {}
+[2.580621] (fleet_interfaces) StdoutLine: {'line': b'[ 92%] Built target fleet_interfaces__rosidl_typesupport_fastrtps_c__pyext\n'}
+[2.584696] (-) TimerEvent: {}
+[2.601654] (fleet_interfaces) StdoutLine: {'line': b'[ 96%] Built target fleet_interfaces__rosidl_typesupport_introspection_c__pyext\n'}
+[2.668650] (fleet_interfaces) StdoutLine: {'line': b'running egg_info\n'}
+[2.677855] (fleet_interfaces) StdoutLine: {'line': b'writing fleet_interfaces.egg-info/PKG-INFO\n'}
+[2.686237] (-) TimerEvent: {}
+[2.717950] (fleet_interfaces) StdoutLine: {'line': b'writing dependency_links to fleet_interfaces.egg-info/dependency_links.txt\n'}
+[2.766877] (fleet_interfaces) StdoutLine: {'line': b'writing top-level names to fleet_interfaces.egg-info/top_level.txt\n'}
+[2.808922] (-) TimerEvent: {}
+[2.864672] (fleet_interfaces) StdoutLine: {'line': b"reading manifest file 'fleet_interfaces.egg-info/SOURCES.txt'\n"}
+[2.907887] (fleet_interfaces) StdoutLine: {'line': b"writing manifest file 'fleet_interfaces.egg-info/SOURCES.txt'\n"}
+[2.909617] (fleet_interfaces) StdoutLine: {'line': b'[100%] Built target fleet_interfaces__rosidl_typesupport_c__pyext\n'}
+[2.910177] (-) TimerEvent: {}
+[3.014440] (-) TimerEvent: {}
+[3.121821] (-) TimerEvent: {}
+[3.128063] (fleet_interfaces) StdoutLine: {'line': b'[100%] Built target ament_cmake_python_build_fleet_interfaces_egg\n'}
+[3.195598] (fleet_interfaces) CommandEnded: {'returncode': 0}
+[3.212772] (fleet_interfaces) JobProgress: {'identifier': 'fleet_interfaces', 'progress': 'install'}
+[3.222670] (-) TimerEvent: {}
+[3.303256] (fleet_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/abdelghafour/ros2_ws/build/fleet_interfaces'], 'cwd': '/home/abdelghafour/ros2_ws/build/fleet_interfaces', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'abdelghafour'), ('LC_TIME', 'ar_MA.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/abdelghafour/ros2_ws/install/simple_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/abdelghafour'), ('OLDPWD', '/home/abdelghafour/ros2_ws/src/fleet_manager'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'ar_MA.UTF-8'), ('SYSTEMD_EXEC_PID', '2052'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/abdelghafour/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'abdelghafour'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'abdelghafour'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/abdelghafour-VirtualBox:@/tmp/.ICE-unix/2016,unix/abdelghafour-VirtualBox:/tmp/.ICE-unix/2016'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'ar_MA.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/331d788e_6e7d_4529_aef6_914acf3acc53'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'ar_MA.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.WOFIG3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.246'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/abdelghafour/ros2_ws/install/simple_interfaces:/home/abdelghafour/ros2_ws/install/service_practice:/home/abdelghafour/ros2_ws/install/my_first_package:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'ar_MA.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'ar_MA.UTF-8'), ('LC_IDENTIFICATION', 'ar_MA.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/abdelghafour/ros2_ws/build/fleet_interfaces'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/abdelghafour/ros2_ws/install/simple_interfaces/local/lib/python3.10/dist-packages:/home/abdelghafour/ros2_ws/install/service_practice/lib/python3.10/site-packages:/home/abdelghafour/ros2_ws/install/my_first_package/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'ar_MA.UTF-8'), ('LC_PAPER', 'ar_MA.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/abdelghafour/ros2_ws/install/simple_interfaces:/home/abdelghafour/ros2_ws/install/service_practice:/home/abdelghafour/ros2_ws/install/my_first_package:/opt/ros/humble')]), 'shell': False}
+[3.323111] (-) TimerEvent: {}
+[3.369672] (fleet_interfaces) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[3.371969] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/ament_index/resource_index/rosidl_interfaces/fleet_interfaces\n'}
+[3.376723] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces\n'}
+[3.377262] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg\n'}
+[3.377444] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/rosidl_generator_c__visibility_control.h\n'}
+[3.377605] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/robot_status.h\n'}
+[3.377753] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/fleet_command.h\n'}
+[3.377893] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail\n'}
+[3.378040] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail/robot_status__type_support.h\n'}
+[3.378272] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail/robot_status__functions.h\n'}
+[3.378502] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail/fleet_command__functions.c\n'}
+[3.378693] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail/fleet_command__functions.h\n'}
+[3.378912] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail/robot_status__functions.c\n'}
+[3.397004] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail/fleet_command__struct.h\n'}
+[3.397248] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail/robot_status__struct.h\n'}
+[3.397328] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail/fleet_command__type_support.h\n'}
+[3.397385] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv\n'}
+[3.397433] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/get_fleet_status.h\n'}
+[3.397923] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/assign_task.h\n'}
+[3.398002] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail\n'}
+[3.398166] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail/assign_task__functions.h\n'}
+[3.398245] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail/get_fleet_status__type_support.h\n'}
+[3.402081] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail/get_fleet_status__struct.h\n'}
+[3.403226] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail/assign_task__type_support.h\n'}
+[3.403765] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail/assign_task__struct.h\n'}
+[3.403875] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail/get_fleet_status__functions.h\n'}
+[3.403940] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail/get_fleet_status__functions.c\n'}
+[3.404004] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail/assign_task__functions.c\n'}
+[3.404102] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/environment/library_path.sh\n'}
+[3.404221] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/environment/library_path.dsv\n'}
+[3.404711] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/lib/libfleet_interfaces__rosidl_generator_c.so\n'}
+[3.406183] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces\n'}
+[3.407386] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg\n'}
+[3.408088] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[3.410634] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail\n'}
+[3.411000] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail/fleet_command__rosidl_typesupport_fastrtps_c.h\n'}
+[3.411158] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail/robot_status__rosidl_typesupport_fastrtps_c.h\n'}
+[3.413828] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv\n'}
+[3.415567] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail\n'}
+[3.417894] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail/get_fleet_status__rosidl_typesupport_fastrtps_c.h\n'}
+[3.418231] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail/assign_task__rosidl_typesupport_fastrtps_c.h\n'}
+[3.418297] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/lib/libfleet_interfaces__rosidl_typesupport_fastrtps_c.so\n'}
+[3.418345] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces\n'}
+[3.418391] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg\n'}
+[3.418434] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail\n'}
+[3.418485] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail/robot_status__type_support.c\n'}
+[3.418556] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail/fleet_command__type_support.c\n'}
+[3.418606] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail/fleet_command__rosidl_typesupport_introspection_c.h\n'}
+[3.418667] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail/robot_status__rosidl_typesupport_introspection_c.h\n'}
+[3.418725] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[3.418770] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv\n'}
+[3.418824] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail\n'}
+[3.418872] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail/get_fleet_status__rosidl_typesupport_introspection_c.h\n'}
+[3.418917] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail/assign_task__type_support.c\n'}
+[3.418960] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail/assign_task__rosidl_typesupport_introspection_c.h\n'}
+[3.419004] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail/get_fleet_status__type_support.c\n'}
+[3.419046] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/lib/libfleet_interfaces__rosidl_typesupport_introspection_c.so\n'}
+[3.419121] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/lib/libfleet_interfaces__rosidl_typesupport_c.so\n'}
+[3.419175] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces\n'}
+[3.419222] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg\n'}
+[3.419265] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/fleet_command.hpp\n'}
+[3.419311] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[3.419357] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail\n'}
+[3.419401] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail/fleet_command__type_support.hpp\n'}
+[3.419930] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail/robot_status__type_support.hpp\n'}
+[3.422769] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail/robot_status__struct.hpp\n'}
+[3.422988] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail/fleet_command__struct.hpp\n'}
+[3.424354] (-) TimerEvent: {}
+[3.426520] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail/robot_status__traits.hpp\n'}
+[3.427210] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail/fleet_command__builder.hpp\n'}
+[3.427529] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail/fleet_command__traits.hpp\n'}
+[3.427731] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail/robot_status__builder.hpp\n'}
+[3.429022] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/robot_status.hpp\n'}
+[3.429663] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv\n'}
+[3.429922] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/get_fleet_status.hpp\n'}
+[3.430101] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/assign_task.hpp\n'}
+[3.432100] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail\n'}
+[3.432287] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail/get_fleet_status__type_support.hpp\n'}
+[3.432365] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail/get_fleet_status__builder.hpp\n'}
+[3.432435] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail/assign_task__type_support.hpp\n'}
+[3.432536] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail/assign_task__builder.hpp\n'}
+[3.432660] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail/get_fleet_status__struct.hpp\n'}
+[3.432894] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail/assign_task__struct.hpp\n'}
+[3.433648] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail/assign_task__traits.hpp\n'}
+[3.433988] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail/get_fleet_status__traits.hpp\n'}
+[3.434189] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces\n'}
+[3.434399] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg\n'}
+[3.436344] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[3.436578] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail\n'}
+[3.437705] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail/dds_fastrtps\n'}
+[3.437831] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail/robot_status__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[3.437917] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail/fleet_command__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[3.437979] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv\n'}
+[3.438039] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail\n'}
+[3.438096] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail/dds_fastrtps\n'}
+[3.438181] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail/get_fleet_status__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[3.438244] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail/assign_task__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[3.438303] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/lib/libfleet_interfaces__rosidl_typesupport_fastrtps_cpp.so\n'}
+[3.439103] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces\n'}
+[3.439216] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg\n'}
+[3.439405] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail\n'}
+[3.439519] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail/fleet_command__type_support.cpp\n'}
+[3.439632] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail/fleet_command__rosidl_typesupport_introspection_cpp.hpp\n'}
+[3.439803] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail/robot_status__rosidl_typesupport_introspection_cpp.hpp\n'}
+[3.440634] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/msg/detail/robot_status__type_support.cpp\n'}
+[3.440849] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv\n'}
+[3.441048] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail\n'}
+[3.441243] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail/get_fleet_status__type_support.cpp\n'}
+[3.441440] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail/assign_task__type_support.cpp\n'}
+[3.441648] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail/assign_task__rosidl_typesupport_introspection_cpp.hpp\n'}
+[3.442722] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/include/fleet_interfaces/fleet_interfaces/srv/detail/get_fleet_status__rosidl_typesupport_introspection_cpp.hpp\n'}
+[3.442985] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/lib/libfleet_interfaces__rosidl_typesupport_introspection_cpp.so\n'}
+[3.443224] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/lib/libfleet_interfaces__rosidl_typesupport_cpp.so\n'}
+[3.444207] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/environment/pythonpath.sh\n'}
+[3.444480] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/environment/pythonpath.dsv\n'}
+[3.444735] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces-1.0.0-py3.10.egg-info\n'}
+[3.444989] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces-1.0.0-py3.10.egg-info/SOURCES.txt\n'}
+[3.445226] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces-1.0.0-py3.10.egg-info/top_level.txt\n'}
+[3.445455] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces-1.0.0-py3.10.egg-info/dependency_links.txt\n'}
+[3.445841] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces-1.0.0-py3.10.egg-info/PKG-INFO\n'}
+[3.446126] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces\n'}
+[3.446355] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces/msg\n'}
+[3.446665] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces/msg/_fleet_command.py\n'}
+[3.446803] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces/msg/_fleet_command_s.c\n'}
+[3.447193] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces/msg/__init__.py\n'}
+[3.447260] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces/msg/_robot_status_s.c\n'}
+[3.447313] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces/msg/_robot_status.py\n'}
+[3.447820] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces/fleet_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[3.447993] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces/_fleet_interfaces_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[3.448114] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces/__init__.py\n'}
+[3.448202] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces/fleet_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[3.448255] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces/_fleet_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[3.448577] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces/srv\n'}
+[3.448692] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces/srv/_get_fleet_status.py\n'}
+[3.448772] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces/srv/_assign_task.py\n'}
+[3.448859] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces/srv/__init__.py\n'}
+[3.448934] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces/srv/_assign_task_s.c\n'}
+[3.449014] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces/srv/_get_fleet_status_s.c\n'}
+[3.449076] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces/fleet_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[3.449136] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces/_fleet_interfaces_s.ep.rosidl_typesupport_c.c\n'}
+[3.449185] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces/libfleet_interfaces__rosidl_generator_py.so\n'}
+[3.526297] (-) TimerEvent: {}
+[3.642500] (fleet_interfaces) StdoutLine: {'line': b"Listing '/home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces'...\n"}
+[3.643157] (-) TimerEvent: {}
+[3.643861] (fleet_interfaces) StdoutLine: {'line': b"Listing '/home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces/msg'...\n"}
+[3.644074] (fleet_interfaces) StdoutLine: {'line': b"Listing '/home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces/srv'...\n"}
+[3.663153] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces/fleet_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[3.666186] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces/fleet_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[3.668608] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages/fleet_interfaces/fleet_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[3.668828] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/lib/libfleet_interfaces__rosidl_generator_py.so\n'}
+[3.672580] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/msg/RobotStatus.idl\n'}
+[3.677215] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/msg/FleetCommand.idl\n'}
+[3.677861] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/srv/AssignTask.idl\n'}
+[3.678006] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/srv/GetFleetStatus.idl\n'}
+[3.678106] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/msg/RobotStatus.msg\n'}
+[3.678202] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/msg/FleetCommand.msg\n'}
+[3.678294] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/srv/AssignTask.srv\n'}
+[3.678421] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/srv/AssignTask_Request.msg\n'}
+[3.678651] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/srv/AssignTask_Response.msg\n'}
+[3.680209] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/srv/GetFleetStatus.srv\n'}
+[3.681854] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/srv/GetFleetStatus_Request.msg\n'}
+[3.682208] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/srv/GetFleetStatus_Response.msg\n'}
+[3.683277] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/ament_index/resource_index/package_run_dependencies/fleet_interfaces\n'}
+[3.683776] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/ament_index/resource_index/parent_prefix_path/fleet_interfaces\n'}
+[3.684345] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/environment/ament_prefix_path.sh\n'}
+[3.692604] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/environment/ament_prefix_path.dsv\n'}
+[3.693638] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/environment/path.sh\n'}
+[3.695770] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/environment/path.dsv\n'}
+[3.696236] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/local_setup.bash\n'}
+[3.696487] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/local_setup.sh\n'}
+[3.696596] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/local_setup.zsh\n'}
+[3.696683] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/local_setup.dsv\n'}
+[3.697102] (fleet_interfaces) StdoutLine: {'line': b'-- Installing: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/package.dsv\n'}
+[3.697989] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/ament_index/resource_index/packages/fleet_interfaces\n'}
+[3.698176] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/cmake/export_fleet_interfaces__rosidl_generator_cExport.cmake\n'}
+[3.698902] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/cmake/export_fleet_interfaces__rosidl_generator_cExport-noconfig.cmake\n'}
+[3.699172] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/cmake/export_fleet_interfaces__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[3.699398] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/cmake/export_fleet_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[3.699644] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/cmake/fleet_interfaces__rosidl_typesupport_introspection_cExport.cmake\n'}
+[3.699865] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/cmake/fleet_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[3.700154] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/cmake/fleet_interfaces__rosidl_typesupport_cExport.cmake\n'}
+[3.700381] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/cmake/fleet_interfaces__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[3.700474] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/cmake/export_fleet_interfaces__rosidl_generator_cppExport.cmake\n'}
+[3.700852] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/cmake/export_fleet_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[3.700950] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/cmake/export_fleet_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[3.701036] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/cmake/fleet_interfaces__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[3.701118] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/cmake/fleet_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[3.701196] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/cmake/fleet_interfaces__rosidl_typesupport_cppExport.cmake\n'}
+[3.701334] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/cmake/fleet_interfaces__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[3.701492] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/cmake/export_fleet_interfaces__rosidl_generator_pyExport.cmake\n'}
+[3.701632] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/cmake/export_fleet_interfaces__rosidl_generator_pyExport-noconfig.cmake\n'}
+[3.701774] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/cmake/rosidl_cmake-extras.cmake\n'}
+[3.701909] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[3.702062] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[3.702218] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[3.702392] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[3.703498] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[3.703818] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[3.704012] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/cmake/fleet_interfacesConfig.cmake\n'}
+[3.704185] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/cmake/fleet_interfacesConfig-version.cmake\n'}
+[3.706144] (fleet_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/abdelghafour/ros2_ws/install/fleet_interfaces/share/fleet_interfaces/package.xml\n'}
+[3.743501] (-) TimerEvent: {}
+[3.848810] (-) TimerEvent: {}
+[3.951141] (-) TimerEvent: {}
+[4.054728] (-) TimerEvent: {}
+[4.083914] (fleet_interfaces) CommandEnded: {'returncode': 0}
+[4.164985] (-) TimerEvent: {}
+[4.276652] (-) TimerEvent: {}
+[4.388428] (-) TimerEvent: {}
+[4.448198] (fleet_interfaces) JobEnded: {'identifier': 'fleet_interfaces', 'rc': 0}
+[4.462934] (fleet_manager) JobStarted: {'identifier': 'fleet_manager'}
+[4.490506] (-) TimerEvent: {}
+[4.592275] (-) TimerEvent: {}
+[4.696795] (-) TimerEvent: {}
+[4.803758] (-) TimerEvent: {}
+[4.923727] (-) TimerEvent: {}
+[5.033990] (-) TimerEvent: {}
+[5.139673] (-) TimerEvent: {}
+[5.251653] (-) TimerEvent: {}
+[5.352636] (-) TimerEvent: {}
+[5.456482] (-) TimerEvent: {}
+[5.563083] (-) TimerEvent: {}
+[5.664277] (-) TimerEvent: {}
+[5.765063] (-) TimerEvent: {}
+[5.871372] (-) TimerEvent: {}
+[5.974188] (-) TimerEvent: {}
+[6.075361] (-) TimerEvent: {}
+[6.177124] (-) TimerEvent: {}
+[6.290332] (-) TimerEvent: {}
+[6.396757] (-) TimerEvent: {}
+[6.498613] (-) TimerEvent: {}
+[6.599423] (-) TimerEvent: {}
+[6.700683] (-) TimerEvent: {}
+[6.803195] (-) TimerEvent: {}
+[6.905019] (-) TimerEvent: {}
+[7.028756] (-) TimerEvent: {}
+[7.134028] (-) TimerEvent: {}
+[7.238028] (-) TimerEvent: {}
+[7.346098] (-) TimerEvent: {}
+[7.449583] (-) TimerEvent: {}
+[7.552626] (-) TimerEvent: {}
+[7.655065] (-) TimerEvent: {}
+[7.759615] (-) TimerEvent: {}
+[7.864774] (-) TimerEvent: {}
+[7.970861] (-) TimerEvent: {}
+[8.073479] (-) TimerEvent: {}
+[8.198931] (fleet_manager) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/fleet_manager', 'build', '--build-base', '/home/abdelghafour/ros2_ws/build/fleet_manager/build', 'install', '--record', '/home/abdelghafour/ros2_ws/build/fleet_manager/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/abdelghafour/ros2_ws/src/fleet_manager', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'abdelghafour', 'LC_TIME': 'ar_MA.UTF-8', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/abdelghafour/ros2_ws/install/fleet_interfaces/lib:/home/abdelghafour/ros2_ws/install/simple_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/abdelghafour', 'OLDPWD': '/home/abdelghafour/ros2_ws/src/fleet_manager', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'LC_MONETARY': 'ar_MA.UTF-8', 'SYSTEMD_EXEC_PID': '2052', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/abdelghafour/ros2_ws/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'abdelghafour', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'abdelghafour', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/abdelghafour-VirtualBox:@/tmp/.ICE-unix/2016,unix/abdelghafour-VirtualBox:/tmp/.ICE-unix/2016', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'ar_MA.UTF-8', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/331d788e_6e7d_4529_aef6_914acf3acc53', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'LC_TELEPHONE': 'ar_MA.UTF-8', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.WOFIG3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'GNOME_TERMINAL_SERVICE': ':1.246', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/abdelghafour/ros2_ws/install/fleet_interfaces:/home/abdelghafour/ros2_ws/install/simple_interfaces:/home/abdelghafour/ros2_ws/install/service_practice:/home/abdelghafour/ros2_ws/install/my_first_package:/opt/ros/humble', 'SHELL': '/bin/bash', 'LC_NAME': 'ar_MA.UTF-8', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'ar_MA.UTF-8', 'LC_IDENTIFICATION': 'ar_MA.UTF-8', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/abdelghafour/ros2_ws/build/fleet_manager', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/abdelghafour/ros2_ws/build/fleet_manager/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abdelghafour/ros2_ws/install/fleet_manager/lib/python3.10/site-packages:/home/abdelghafour/ros2_ws/install/fleet_interfaces/local/lib/python3.10/dist-packages:/home/abdelghafour/ros2_ws/install/simple_interfaces/local/lib/python3.10/dist-packages:/home/abdelghafour/ros2_ws/install/service_practice/lib/python3.10/site-packages:/home/abdelghafour/ros2_ws/install/my_first_package/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'LC_NUMERIC': 'ar_MA.UTF-8', 'LC_PAPER': 'ar_MA.UTF-8', 'COLCON': '1', 'VTE_VERSION': '6800', 'CMAKE_PREFIX_PATH': '/home/abdelghafour/ros2_ws/install/fleet_interfaces:/home/abdelghafour/ros2_ws/install/simple_interfaces'}, 'shell': False}
+[8.215610] (-) TimerEvent: {}
+[8.319008] (-) TimerEvent: {}
+[8.421643] (-) TimerEvent: {}
+[8.527901] (-) TimerEvent: {}
+[8.631617] (-) TimerEvent: {}
+[8.733773] (-) TimerEvent: {}
+[8.838274] (-) TimerEvent: {}
+[8.948694] (-) TimerEvent: {}
+[9.053904] (-) TimerEvent: {}
+[9.154712] (-) TimerEvent: {}
+[9.256371] (-) TimerEvent: {}
+[9.359352] (-) TimerEvent: {}
+[9.462702] (-) TimerEvent: {}
+[9.565964] (-) TimerEvent: {}
+[9.601274] (fleet_manager) StdoutLine: {'line': b'running egg_info\n'}
+[9.610234] (fleet_manager) StdoutLine: {'line': b'writing ../../build/fleet_manager/fleet_manager.egg-info/PKG-INFO\n'}
+[9.667929] (-) TimerEvent: {}
+[9.769461] (-) TimerEvent: {}
+[9.810723] (fleet_manager) StdoutLine: {'line': b'writing dependency_links to ../../build/fleet_manager/fleet_manager.egg-info/dependency_links.txt\n'}
+[9.814639] (fleet_manager) StdoutLine: {'line': b'writing entry points to ../../build/fleet_manager/fleet_manager.egg-info/entry_points.txt\n'}
+[9.814845] (fleet_manager) StdoutLine: {'line': b'writing requirements to ../../build/fleet_manager/fleet_manager.egg-info/requires.txt\n'}
+[9.814908] (fleet_manager) StdoutLine: {'line': b'writing top-level names to ../../build/fleet_manager/fleet_manager.egg-info/top_level.txt\n'}
+[9.822913] (fleet_manager) StdoutLine: {'line': b"reading manifest file '../../build/fleet_manager/fleet_manager.egg-info/SOURCES.txt'\n"}
+[9.827718] (fleet_manager) StdoutLine: {'line': b"writing manifest file '../../build/fleet_manager/fleet_manager.egg-info/SOURCES.txt'\n"}
+[9.832534] (fleet_manager) StdoutLine: {'line': b'running build\n'}
+[9.832919] (fleet_manager) StdoutLine: {'line': b'running build_py\n'}
+[9.836946] (fleet_manager) StdoutLine: {'line': b'running install\n'}
+[9.837643] (fleet_manager) StdoutLine: {'line': b'running install_lib\n'}
+[9.842516] (fleet_manager) StdoutLine: {'line': b'running install_data\n'}
+[9.845698] (fleet_manager) StdoutLine: {'line': b'running install_egg_info\n'}
+[9.870116] (-) TimerEvent: {}
+[9.878550] (fleet_manager) StdoutLine: {'line': b"removing '/home/abdelghafour/ros2_ws/install/fleet_manager/lib/python3.10/site-packages/fleet_manager-1.0.0-py3.10.egg-info' (and everything under it)\n"}
+[9.879400] (fleet_manager) StdoutLine: {'line': b'Copying ../../build/fleet_manager/fleet_manager.egg-info to /home/abdelghafour/ros2_ws/install/fleet_manager/lib/python3.10/site-packages/fleet_manager-1.0.0-py3.10.egg-info\n'}
+[9.879594] (fleet_manager) StdoutLine: {'line': b'running install_scripts\n'}
+[9.973007] (-) TimerEvent: {}
+[10.045211] (fleet_manager) StdoutLine: {'line': b'Installing fleet_monitor script to /home/abdelghafour/ros2_ws/install/fleet_manager/lib/fleet_manager\n'}
+[10.046172] (fleet_manager) StdoutLine: {'line': b'Installing robot_simulator script to /home/abdelghafour/ros2_ws/install/fleet_manager/lib/fleet_manager\n'}
+[10.046563] (fleet_manager) StdoutLine: {'line': b"writing list of installed files to '/home/abdelghafour/ros2_ws/build/fleet_manager/install.log'\n"}
+[10.079816] (-) TimerEvent: {}
+[10.137004] (fleet_manager) CommandEnded: {'returncode': 0}
+[10.180908] (-) TimerEvent: {}
+[10.282768] (-) TimerEvent: {}
+[10.384561] (-) TimerEvent: {}
+[10.486523] (-) TimerEvent: {}
+[10.588895] (-) TimerEvent: {}
+[10.691620] (-) TimerEvent: {}
+[10.795599] (-) TimerEvent: {}
+[10.901201] (-) TimerEvent: {}
+[10.945691] (fleet_manager) JobEnded: {'identifier': 'fleet_manager', 'rc': 0}
+[10.962820] (-) EventReactorShutdown: {}

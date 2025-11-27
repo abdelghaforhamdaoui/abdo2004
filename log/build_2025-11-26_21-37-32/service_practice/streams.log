@@ -1,0 +1,25 @@
+[15.300s] Invoking command in '/home/abdelghafour/ros2_ws/src/service_practice': PYTHONPATH=/home/abdelghafour/ros2_ws/build/service_practice/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abdelghafour/ros2_ws/install/service_practice/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/service_practice build --build-base /home/abdelghafour/ros2_ws/build/service_practice/build install --record /home/abdelghafour/ros2_ws/build/service_practice/install.log --single-version-externally-managed install_data
+[16.659s] running egg_info
+[16.670s] writing ../../build/service_practice/service_practice.egg-info/PKG-INFO
+[17.601s] writing dependency_links to ../../build/service_practice/service_practice.egg-info/dependency_links.txt
+[17.606s] writing entry points to ../../build/service_practice/service_practice.egg-info/entry_points.txt
+[17.634s] writing requirements to ../../build/service_practice/service_practice.egg-info/requires.txt
+[17.646s] writing top-level names to ../../build/service_practice/service_practice.egg-info/top_level.txt
+[17.978s] reading manifest file '../../build/service_practice/service_practice.egg-info/SOURCES.txt'
+[17.988s] writing manifest file '../../build/service_practice/service_practice.egg-info/SOURCES.txt'
+[17.993s] running build
+[17.993s] running build_py
+[17.995s] copying service_practice/add_client.py -> /home/abdelghafour/ros2_ws/build/service_practice/build/lib/service_practice
+[18.001s] running install
+[18.004s] running install_lib
+[18.005s] copying /home/abdelghafour/ros2_ws/build/service_practice/build/lib/service_practice/add_client.py -> /home/abdelghafour/ros2_ws/install/service_practice/lib/python3.10/site-packages/service_practice
+[18.013s] byte-compiling /home/abdelghafour/ros2_ws/install/service_practice/lib/python3.10/site-packages/service_practice/add_client.py to add_client.cpython-310.pyc
+[18.016s] running install_data
+[18.016s] running install_egg_info
+[18.029s] removing '/home/abdelghafour/ros2_ws/install/service_practice/lib/python3.10/site-packages/service_practice-0.0.0-py3.10.egg-info' (and everything under it)
+[18.030s] Copying ../../build/service_practice/service_practice.egg-info to /home/abdelghafour/ros2_ws/install/service_practice/lib/python3.10/site-packages/service_practice-0.0.0-py3.10.egg-info
+[18.032s] running install_scripts
+[18.146s] Installing add_client script to /home/abdelghafour/ros2_ws/install/service_practice/lib/service_practice
+[18.146s] Installing add_server script to /home/abdelghafour/ros2_ws/install/service_practice/lib/service_practice
+[18.151s] writing list of installed files to '/home/abdelghafour/ros2_ws/build/service_practice/install.log'
+[18.301s] Invoked command in '/home/abdelghafour/ros2_ws/src/service_practice' returned '0': PYTHONPATH=/home/abdelghafour/ros2_ws/build/service_practice/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abdelghafour/ros2_ws/install/service_practice/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/service_practice build --build-base /home/abdelghafour/ros2_ws/build/service_practice/build install --record /home/abdelghafour/ros2_ws/build/service_practice/install.log --single-version-externally-managed install_data
